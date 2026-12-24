@@ -2661,3 +2661,300 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Value Distribution in ZIP Code 60625 (Chicago, IL)](home-value-distribution-60625.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/60625>
 - [Home Value Distribution in ZIP Code 63031 (Florissant, MO)](home-value-distribution-63031.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/63031>
 - [Home Value Distribution in ZIP Code 64055 (Independence, MO)](home-value-distribution-64055.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/64055>
+- [Home Value Distribution in ZIP Code 65807 (Springfield, MO)](home-value-distribution-65807.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/65807>
+- [Home Value Distribution in ZIP Code 66224 (Overland Park, KS)](home-value-distribution-66224.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/66224>
+- [Home Value Distribution in ZIP Code 67301 (Independence, KS)](home-value-distribution-67301.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/67301>
+- [Home Value Distribution in ZIP Code 68128 (La Vista, NE)](home-value-distribution-68128.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/68128>
+- [Home Value Distribution in ZIP Code 68661 (Schuyler, NE)](home-value-distribution-68661.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/68661>
+- [Home Value Distribution in ZIP Code 70126 (New Orleans, LA)](home-value-distribution-70126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/70126>
+- [Home Value Distribution in ZIP Code 70785 (Walker, LA)](home-value-distribution-70785.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/70785>
+- [Home Value Distribution in ZIP Code 71909 (Hot Springs Village, AR)](home-value-distribution-71909.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/71909>
+- [Home Value Distribution in ZIP Code 72396 (Wynne, AR)](home-value-distribution-72396.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/72396>
+- [Home Value Distribution in ZIP Code 73010 (Blanchard, OK)](home-value-distribution-73010.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/73010>
+- [Home Value Distribution in ZIP Code 73507 (Lawton, OK)](home-value-distribution-73507.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/73507>
+- [Home Value Distribution in ZIP Code 74501 (Mcalester, OK)](home-value-distribution-74501.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/74501>
+- [Home Value Distribution in ZIP Code 77373 (Spring, TX)](home-value-distribution-77373.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/77373>
+- [Home Value Distribution in ZIP Code 78577 (Pharr, TX)](home-value-distribution-78577.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/78577>
+- [Home Value Distribution in ZIP Code 80126 (Littleton, CO)](home-value-distribution-80126.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80126>
+- [Home Value Distribution in ZIP Code 80550 (Windsor, CO)](home-value-distribution-80550.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/80550>
+- [Home Value Distribution in ZIP Code 82426 (Greybull, WY)](home-value-distribution-82426.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/82426>
+- [Home Value Distribution in ZIP Code 83201 (Pocatello, ID)](home-value-distribution-83201.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83201>
+- [Home Value Distribution in ZIP Code 83607 (Caldwell, ID)](home-value-distribution-83607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83607>
+- [Home Value Distribution in ZIP Code 83843 (Moscow, ID)](home-value-distribution-83843.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/83843>
+- [Home Value Distribution in ZIP Code 84084 (West Jordan, UT)](home-value-distribution-84084.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84084>
+- [Home Value Distribution in ZIP Code 84404 (Ogden, UT)](home-value-distribution-84404.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/84404>
+- [Home Value Distribution in ZIP Code 85138 (Maricopa, AZ)](home-value-distribution-85138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85138>
+- [Home Value Distribution in ZIP Code 85338 (Goodyear, AZ)](home-value-distribution-85338.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/85338>
+- [Home Value Distribution in ZIP Code 87104 (Albuquerque, NM)](home-value-distribution-87104.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/87104>
+- [Home Value Distribution in ZIP Code 87544 (Los Alamos, NM)](home-value-distribution-87544.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/87544>
+- [Home Value Distribution in ZIP Code 89014 (Henderson, NV)](home-value-distribution-89014.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/89014>
+- [Home Value Distribution in ZIP Code 89138 (Las Vegas, NV)](home-value-distribution-89138.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/89138>
+- [Home Value Distribution in ZIP Code 89701 (Carson City, NV)](home-value-distribution-89701.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/89701>
+- [Home Value Distribution in ZIP Code 92407 (San Bernardino, CA)](home-value-distribution-92407.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/92407>
+- [Home Value Distribution in ZIP Code 94568 (Dublin, CA)](home-value-distribution-94568.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/94568>
+- [Home Value Distribution in ZIP Code 96746 (Kapaa, HI)](home-value-distribution-96746.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/96746>
+- [Home Value Distribution in ZIP Code 96821 (Honolulu, HI)](home-value-distribution-96821.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/96821>
+- [Home Value Distribution in ZIP Code 97217 (Portland, OR)](home-value-distribution-97217.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/97217>
+- [Home Value Distribution in ZIP Code 97504 (Medford, OR)](home-value-distribution-97504.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/97504>
+- [Home Value Distribution in ZIP Code 98105 (Seattle, WA)](home-value-distribution-98105.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/98105>
+- [Home Value Distribution in ZIP Code 98607 (Camas, WA)](home-value-distribution-98607.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/98607>
+- [Home Value Distribution in ZIP Code 99603 (Homer, AK)](home-value-distribution-99603.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/99603>
+- [Home Value Distribution in Accomack County, VA: 1.7% Worth $1 Million or More](home-value-distribution-accomack-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/accomack-county-va>
+- [Home Value Distribution in Alamance County, NC: 1.0% Worth $1 Million or More](home-value-distribution-alamance-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/alamance-county-nc>
+- [Home Value Distribution in Allen County, OH: 0.5% Worth $1 Million or More](home-value-distribution-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/allen-county-oh>
+- [Home Value Distribution in Anderson County, SC: 1.6% Worth $1 Million or More](home-value-distribution-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/anderson-county-sc>
+- [Home Value Distribution in Archer County, TX: 1.8% Worth $1 Million or More](home-value-distribution-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/archer-county-tx>
+- [Home Value Distribution in Aspen, CO: 47.1% Worth $1 Million or More](home-value-distribution-aspen-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/aspen-co>
+- [Home Value Distribution in Austin County, TX: 7.5% Worth $1 Million or More](home-value-distribution-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/austin-county-tx>
+- [Home Value Distribution in Bangor, ME: 0.1% Worth $1 Million or More](home-value-distribution-bangor-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bangor-me>
+- [Home Value Distribution in Bath County, KY: 0.9% Worth $1 Million or More](home-value-distribution-bath-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bath-county-ky>
+- [Home Value Distribution in Beaverton, OR: 2.3% Worth $1 Million or More](home-value-distribution-beaverton-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/beaverton-or>
+- [Home Value Distribution in Bend, OR: 20.7% Worth $1 Million or More](home-value-distribution-bend-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bend-or>
+- [Home Value Distribution in Bessemer, AL: 0.2% Worth $1 Million or More](home-value-distribution-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bessemer-al>
+- [Home Value Distribution in Bladen County, NC: 1.2% Worth $1 Million or More](home-value-distribution-bladen-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bladen-county-nc>
+- [Home Value Distribution in Bon Homme County, SD: 1.0% Worth $1 Million or More](home-value-distribution-bon-homme-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bon-homme-county-sd>
+- [Home Value Distribution in Bowling Green, KY: 1.0% Worth $1 Million or More](home-value-distribution-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/bowling-green-ky>
+- [Home Value Distribution in Brentwood, TN: 52.6% Worth $1 Million or More](home-value-distribution-brentwood-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/brentwood-tn>
+- [Home Value Distribution in Broomfield, CO: 12.4% Worth $1 Million or More](home-value-distribution-broomfield-co.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/broomfield-co>
+- [Home Value Distribution in Butler County, MO: 0.5% Worth $1 Million or More](home-value-distribution-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/butler-county-mo>
+- [Home Value Distribution in Calhoun County, MS: 0.3% Worth $1 Million or More](home-value-distribution-calhoun-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/calhoun-county-ms>
+- [Home Value Distribution in Cannon County, TN: 1.1% Worth $1 Million or More](home-value-distribution-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cannon-county-tn>
+- [Home Value Distribution in Carroll County, AR: 1.2% Worth $1 Million or More](home-value-distribution-carroll-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/carroll-county-ar>
+- [Home Value Distribution in Cass County, IL: 0.3% Worth $1 Million or More](home-value-distribution-cass-county-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cass-county-il>
+- [Home Value Distribution in Cedar Rapids, IA: 0.5% Worth $1 Million or More](home-value-distribution-cedar-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cedar-rapids-ia>
+- [Home Value Distribution in Charles Mix County, SD](home-value-distribution-charles-mix-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/charles-mix-county-sd>
+- [Home Value Distribution in Cherokee County, IA: 0.7% Worth $1 Million or More](home-value-distribution-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cherokee-county-ia>
+- [Home Value Distribution in Chino Valley, AZ: 1.7% Worth $1 Million or More](home-value-distribution-chino-valley-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/chino-valley-az>
+- [Home Value Distribution in Clarendon County, SC: 0.5% Worth $1 Million or More](home-value-distribution-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/clarendon-county-sc>
+- [Home Value Distribution in Clay County, MN: 0.8% Worth $1 Million or More](home-value-distribution-clay-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/clay-county-mn>
+- [Home Value Distribution in Clifton, NJ: 2.6% Worth $1 Million or More](home-value-distribution-clifton-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/clifton-nj>
+- [Home Value Distribution in Coffeyville, KS: 0.0% Worth $1 Million or More](home-value-distribution-coffeyville-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/coffeyville-ks>
+- [Home Value Distribution in Columbia, MD: 3.6% Worth $1 Million or More](home-value-distribution-columbia-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/columbia-md>
+- [Home Value Distribution in Cook County, GA: 0.9% Worth $1 Million or More](home-value-distribution-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cook-county-ga>
+- [Home Value Distribution in Crenshaw County, AL: 0.3% Worth $1 Million or More](home-value-distribution-crenshaw-county-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/crenshaw-county-al>
+- [Home Value Distribution in Cumberland County, PA](home-value-distribution-cumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/cumberland-county-pa>
+- [Home Value Distribution in Damascus, OR: 10.0% Worth $1 Million or More](home-value-distribution-damascus-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/damascus-or>
+- [Home Value Distribution in De Baca County, NM: 0.0% Worth $1 Million or More](home-value-distribution-de-baca-county-nm.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/de-baca-county-nm>
+- [Home Value Distribution in Delaware County, NY: 2.0% Worth $1 Million or More](home-value-distribution-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/delaware-county-ny>
+- [Home Value Distribution in Detroit, MI: 0.4% Worth $1 Million or More](home-value-distribution-detroit-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/detroit-mi>
+- [Home Value Distribution in Doniphan County, KS: 0.6% Worth $1 Million or More](home-value-distribution-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/doniphan-county-ks>
+- [Home Value Distribution in Dubuque, IA: 1.0% Worth $1 Million or More](home-value-distribution-dubuque-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/dubuque-ia>
+- [Home Value Distribution in East Baton Rouge Parish, LA](home-value-distribution-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/east-baton-rouge-parish-la>
+- [Home Value Distribution in Edgemoor, DE: 0.0% Worth $1 Million or More](home-value-distribution-edgemoor-de.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/edgemoor-de>
+- [Home Value Distribution in Elk City, OK: 1.4% Worth $1 Million or More](home-value-distribution-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/elk-city-ok>
+- [Home Value Distribution in Emmett, ID: 0.0% Worth $1 Million or More](home-value-distribution-emmett-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/emmett-id>
+- [Home Value Distribution in Etowah County, AL: 0.6% Worth $1 Million or More](home-value-distribution-etowah-county-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/etowah-county-al>
+- [Home Value Distribution in Fairmont, WV: 0.4% Worth $1 Million or More](home-value-distribution-fairmont-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/fairmont-wv>
+- [Home Value Distribution in Fayette County, TN: 3.2% Worth $1 Million or More](home-value-distribution-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/fayette-county-tn>
+- [Home Value Distribution in Florence, SC: 0.7% Worth $1 Million or More](home-value-distribution-florence-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/florence-sc>
+- [Home Value Distribution in Fort Lee, NJ: 10.5% Worth $1 Million or More](home-value-distribution-fort-lee-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/fort-lee-nj>
+- [Home Value Distribution in Franklin County, AR: 0.2% Worth $1 Million or More](home-value-distribution-franklin-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/franklin-county-ar>
+- [Home Value Distribution in Frederick County, VA: 1.4% Worth $1 Million or More](home-value-distribution-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/frederick-county-va>
+- [Home Value Distribution in Furnas County, NE: 0.3% Worth $1 Million or More](home-value-distribution-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/furnas-county-ne>
+- [Home Value Distribution in Garfield County, UT: 3.6% Worth $1 Million or More](home-value-distribution-garfield-county-ut.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/garfield-county-ut>
+- [Home Value Distribution in Gibson County, TN: 0.8% Worth $1 Million or More](home-value-distribution-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/gibson-county-tn>
+- [Home Value Distribution in Gloucester County, VA](home-value-distribution-gloucester-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/gloucester-county-va>
+- [Home Value Distribution in Graham, NC: 1.1% Worth $1 Million or More](home-value-distribution-graham-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/graham-nc>
+- [Home Value Distribution in Grants Pass, OR: 1.1% Worth $1 Million or More](home-value-distribution-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/grants-pass-or>
+- [Home Value Distribution in Greene County, NC: 0.5% Worth $1 Million or More](home-value-distribution-greene-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/greene-county-nc>
+- [Home Value Distribution in Gretna, NE: 0.7% Worth $1 Million or More](home-value-distribution-gretna-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/gretna-ne>
+- [Home Value Distribution in Hailey, ID: 8.7% Worth $1 Million or More](home-value-distribution-hailey-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/hailey-id>
+- [Home Value Distribution in Hanahan, SC: 0.7% Worth $1 Million or More](home-value-distribution-hanahan-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/hanahan-sc>
+- [Home Value Distribution in Harlan County, NE: 0.2% Worth $1 Million or More](home-value-distribution-harlan-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/harlan-county-ne>
+- [Home Value Distribution in Harvey County, KS: 0.4% Worth $1 Million or More](home-value-distribution-harvey-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/harvey-county-ks>
+- [Home Value Distribution in Helena, AL: 0.4% Worth $1 Million or More](home-value-distribution-helena-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/helena-al>
+- [Home Value Distribution in Hernando County, FL: 1.3% Worth $1 Million or More](home-value-distribution-hernando-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/hernando-county-fl>
+- [Home Value Distribution in Hillview, KY: 0.0% Worth $1 Million or More](home-value-distribution-hillview-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/hillview-ky>
+- [Home Value Distribution in Homewood, AL: 11.2% Worth $1 Million or More](home-value-distribution-homewood-al.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/homewood-al>
+- [Home Value Distribution in Howard County, AR: 0.3% Worth $1 Million or More](home-value-distribution-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/howard-county-ar>
+- [Home Value Distribution in Huron County, OH: 1.0% Worth $1 Million or More](home-value-distribution-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/huron-county-oh>
+- [Home Value Distribution in Inyo County, CA: 0.8% Worth $1 Million or More](home-value-distribution-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/inyo-county-ca>
+- [Home Value Distribution in Jackson County, FL: 0.5% Worth $1 Million or More](home-value-distribution-jackson-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/jackson-county-fl>
+- [Home Value Distribution in Jasper County, GA: 1.1% Worth $1 Million or More](home-value-distribution-jasper-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/jasper-county-ga>
+- [Home Value Distribution in Jefferson County, WI: 2.0% Worth $1 Million or More](home-value-distribution-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/jefferson-county-wi>
+- [Home Value Distribution in Johnson Lane, NV: 15.4% Worth $1 Million or More](home-value-distribution-johnson-lane-nv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/johnson-lane-nv>
+- [Home Value Distribution in Kanawha County, WV: 1.3% Worth $1 Million or More](home-value-distribution-kanawha-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/kanawha-county-wv>
+- [Home Value Distribution in Kennesaw, GA: 0.5% Worth $1 Million or More](home-value-distribution-kennesaw-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/kennesaw-ga>
+- [Home Value Distribution in Kimberly, ID: 0.0% Worth $1 Million or More](home-value-distribution-kimberly-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/kimberly-id>
+- [Home Value Distribution in Klickitat County, WA: 9.6% Worth $1 Million or More](home-value-distribution-klickitat-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/klickitat-county-wa>
+- [Home Value Distribution in La Vergne, TN: 0.5% Worth $1 Million or More](home-value-distribution-la-vergne-tn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/la-vergne-tn>
+- [Home Value Distribution in Lake County, OR: 1.2% Worth $1 Million or More](home-value-distribution-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/lake-county-or>
+- [Home Value Distribution in Lancaster, CA: 2.0% Worth $1 Million or More](home-value-distribution-lancaster-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/lancaster-ca>
+- [Home Value Distribution in Latimer, MS: 0.3% Worth $1 Million or More](home-value-distribution-latimer-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/latimer-ms>
+- [Home Value Distribution in Le Sueur County, MN: 2.0% Worth $1 Million or More](home-value-distribution-le-sueur-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/le-sueur-county-mn>
+- [Home Value Distribution in Leland, MS: 0.0% Worth $1 Million or More](home-value-distribution-leland-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/leland-ms>
+- [Home Value Distribution in Lexington, MA: 69.1% Worth $1 Million or More](home-value-distribution-lexington-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/lexington-ma>
+- [Home Value Distribution in Lincoln County, WA: 0.9% Worth $1 Million or More](home-value-distribution-lincoln-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/lincoln-county-wa>
+- [Home Value Distribution in Livonia, MI: 0.4% Worth $1 Million or More](home-value-distribution-livonia-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/livonia-mi>
+- [Home Value Distribution in Longview, TX: 0.7% Worth $1 Million or More](home-value-distribution-longview-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/longview-tx>
+- [Home Value Distribution in Lucas, TX: 43.6% Worth $1 Million or More](home-value-distribution-lucas-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/lucas-tx>
+- [Home Value Distribution in Madera County, CA: 3.5% Worth $1 Million or More](home-value-distribution-madera-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/madera-county-ca>
+- [Home Value Distribution in Maize, KS: 0.0% Worth $1 Million or More](home-value-distribution-maize-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/maize-ks>
+- [Home Value Distribution in Maricopa, AZ: 1.5% Worth $1 Million or More](home-value-distribution-maricopa-az.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/maricopa-az>
+- [Home Value Distribution in Marrero, LA: 0.2% Worth $1 Million or More](home-value-distribution-marrero-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/marrero-la>
+- [Home Value Distribution in Mason County, WA: 3.9% Worth $1 Million or More](home-value-distribution-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mason-county-wa>
+- [Home Value Distribution in McDonough, GA: 0.0% Worth $1 Million or More](home-value-distribution-mcdonough-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mcdonough-ga>
+- [Home Value Distribution in Mebane, NC: 1.5% Worth $1 Million or More](home-value-distribution-mebane-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mebane-nc>
+- [Home Value Distribution in Mercer County, ND: 1.8% Worth $1 Million or More](home-value-distribution-mercer-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mercer-county-nd>
+- [Home Value Distribution in Middlesex County, NJ: 3.3% Worth $1 Million or More](home-value-distribution-middlesex-county-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/middlesex-county-nj>
+- [Home Value Distribution in Miller County, GA: 0.6% Worth $1 Million or More](home-value-distribution-miller-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/miller-county-ga>
+- [Home Value Distribution in Mission Hills, KS: 68.7% Worth $1 Million or More](home-value-distribution-mission-hills-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mission-hills-ks>
+- [Home Value Distribution in Monroe County, IL: 1.2% Worth $1 Million or More](home-value-distribution-monroe-county-il.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/monroe-county-il>
+- [Home Value Distribution in Montgomery County, MO](home-value-distribution-montgomery-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/montgomery-county-mo>
+- [Home Value Distribution in Morgan County, GA: 3.7% Worth $1 Million or More](home-value-distribution-morgan-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/morgan-county-ga>
+- [Home Value Distribution in Mount Pleasant, SC: 27.9% Worth $1 Million or More](home-value-distribution-mount-pleasant-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/mount-pleasant-sc>
+- [Home Value Distribution in Muskingum County, OH: 0.6% Worth $1 Million or More](home-value-distribution-muskingum-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/muskingum-county-oh>
+- [Home Value Distribution in Nelson County, KY: 1.0% Worth $1 Million or More](home-value-distribution-nelson-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/nelson-county-ky>
+- [Home Value Distribution in New Madrid County, MO](home-value-distribution-new-madrid-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/new-madrid-county-mo>
+- [Home Value Distribution in Newton County, MO: 1.5% Worth $1 Million or More](home-value-distribution-newton-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/newton-county-mo>
+- [Home Value Distribution in Norman County, MN: 0.5% Worth $1 Million or More](home-value-distribution-norman-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/norman-county-mn>
+- [Home Value Distribution in North Windham, ME: 0.0% Worth $1 Million or More](home-value-distribution-north-windham-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/north-windham-me>
+- [Home Value Distribution in Oak Grove, SC: 0.0% Worth $1 Million or More](home-value-distribution-oak-grove-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/oak-grove-sc>
+- [Home Value Distribution in Odenton, MD: 0.8% Worth $1 Million or More](home-value-distribution-odenton-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/odenton-md>
+- [Home Value Distribution in Olney, MD: 8.3% Worth $1 Million or More](home-value-distribution-olney-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/olney-md>
+- [Home Value Distribution in Oregon County, MO: 0.1% Worth $1 Million or More](home-value-distribution-oregon-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/oregon-county-mo>
+- [Home Value Distribution in Ottawa, KS: 0.0% Worth $1 Million or More](home-value-distribution-ottawa-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/ottawa-ks>
+- [Home Value Distribution in Palm Coast, FL: 1.3% Worth $1 Million or More](home-value-distribution-palm-coast-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/palm-coast-fl>
+- [Home Value Distribution in Parmer County, TX: 0.3% Worth $1 Million or More](home-value-distribution-parmer-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/parmer-county-tx>
+- [Home Value Distribution in Pearl, MS: 0.0% Worth $1 Million or More](home-value-distribution-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/pearl-ms>
+- [Home Value Distribution in Perry County, IN: 0.6% Worth $1 Million or More](home-value-distribution-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/perry-county-in>
+- [Home Value Distribution in Phoenix, OR: 0.0% Worth $1 Million or More](home-value-distribution-phoenix-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/phoenix-or>
+- [Home Value Distribution in Pinch, WV: 0.0% Worth $1 Million or More](home-value-distribution-pinch-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/pinch-wv>
+- [Home Value Distribution in Pleasant Prairie, WI: 1.7% Worth $1 Million or More](home-value-distribution-pleasant-prairie-wi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/pleasant-prairie-wi>
+- [Home Value Distribution in Pomona, CA: 3.1% Worth $1 Million or More](home-value-distribution-pomona-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/pomona-ca>
+- [Home Value Distribution in Post Falls, ID: 2.5% Worth $1 Million or More](home-value-distribution-post-falls-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/post-falls-id>
+- [Home Value Distribution in Presque Isle, ME: 0.6% Worth $1 Million or More](home-value-distribution-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/presque-isle-me>
+- [Home Value Distribution in Pulaski County, VA: 1.4% Worth $1 Million or More](home-value-distribution-pulaski-county-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/pulaski-county-va>
+- [Home Value Distribution in Raleigh Hills, OR: 41.2% Worth $1 Million or More](home-value-distribution-raleigh-hills-or.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/raleigh-hills-or>
+- [Home Value Distribution in Raymond, WA: 0.0% Worth $1 Million or More](home-value-distribution-raymond-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/raymond-wa>
+- [Home Value Distribution in Rexburg, ID: 1.9% Worth $1 Million or More](home-value-distribution-rexburg-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/rexburg-id>
+- [Home Value Distribution in Riley County, KS: 1.2% Worth $1 Million or More](home-value-distribution-riley-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/riley-county-ks>
+- [Home Value Distribution in Rocky Mount, VA: 0.0% Worth $1 Million or More](home-value-distribution-rocky-mount-va.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/rocky-mount-va>
+- [Home Value Distribution in Royal Kunia, HI: 21.6% Worth $1 Million or More](home-value-distribution-royal-kunia-hi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/royal-kunia-hi>
+- [Home Value Distribution in Saginaw County, MI: 0.5% Worth $1 Million or More](home-value-distribution-saginaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/saginaw-county-mi>
+- [Home Value Distribution in San Jacinto County, TX](home-value-distribution-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/san-jacinto-county-tx>
+- [Home Value Distribution in Sans Souci, SC: 0.0% Worth $1 Million or More](home-value-distribution-sans-souci-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sans-souci-sc>
+- [Home Value Distribution in Schenectady, NY: 1.0% Worth $1 Million or More](home-value-distribution-schenectady-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/schenectady-ny>
+- [Home Value Distribution in Sea Isle City, NJ: 60.6% Worth $1 Million or More](home-value-distribution-sea-isle-city-nj.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sea-isle-city-nj>
+- [Home Value Distribution in Sevier County, UT: 0.7% Worth $1 Million or More](home-value-distribution-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sevier-county-ut>
+- [Home Value Distribution in Shelby County, OH: 0.4% Worth $1 Million or More](home-value-distribution-shelby-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/shelby-county-oh>
+- [Home Value Distribution in Shively, KY: 0.5% Worth $1 Million or More](home-value-distribution-shively-ky.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/shively-ky>
+- [Home Value Distribution in Sioux County, IA: 1.5% Worth $1 Million or More](home-value-distribution-sioux-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sioux-county-ia>
+- [Home Value Distribution in Snyderville, UT: 55.9% Worth $1 Million or More](home-value-distribution-snyderville-ut.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/snyderville-ut>
+- [Home Value Distribution in South Laurel, MD: 0.6% Worth $1 Million or More](home-value-distribution-south-laurel-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/south-laurel-md>
+- [Home Value Distribution in Spartanburg, SC: 1.0% Worth $1 Million or More](home-value-distribution-spartanburg-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/spartanburg-sc>
+- [Home Value Distribution in St. Albans, VT: 0.7% Worth $1 Million or More](home-value-distribution-st-albans-vt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/st-albans-vt>
+- [Home Value Distribution in St. Joseph, MO: 0.4% Worth $1 Million or More](home-value-distribution-st-joseph-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/st-joseph-mo>
+- [Home Value Distribution in Stark County, OH: 0.9% Worth $1 Million or More](home-value-distribution-stark-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/stark-county-oh>
+- [Home Value Distribution in Stillwater County, MT](home-value-distribution-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/stillwater-county-mt>
+- [Home Value Distribution in Sullivan County, PA: 1.2% Worth $1 Million or More](home-value-distribution-sullivan-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sullivan-county-pa>
+- [Home Value Distribution in Sunnyvale, CA: 78.5% Worth $1 Million or More](home-value-distribution-sunnyvale-ca.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/sunnyvale-ca>
+- [Home Value Distribution in Syracuse, NY: 0.7% Worth $1 Million or More](home-value-distribution-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/syracuse-ny>
+- [Home Value Distribution in Taylor County, TX: 1.0% Worth $1 Million or More](home-value-distribution-taylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/taylor-county-tx>
+- [Home Value Distribution in Teton County, ID: 25.7% Worth $1 Million or More](home-value-distribution-teton-county-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/teton-county-id>
+- [Home Value Distribution in Tift County, GA: 0.0% Worth $1 Million or More](home-value-distribution-tift-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/tift-county-ga>
+- [Home Value Distribution in Topeka, KS: 0.6% Worth $1 Million or More](home-value-distribution-topeka-ks.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/topeka-ks>
+- [Home Value Distribution in Troy, OH: 0.3% Worth $1 Million or More](home-value-distribution-troy-oh.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/troy-oh>
+- [Home Value Distribution in Tyler County, WV: 1.0% Worth $1 Million or More](home-value-distribution-tyler-county-wv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/tyler-county-wv>
+- [Home Value Distribution in Union Hill-Novelty Hill, WA](home-value-distribution-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/union-hill-novelty-hill-wa>
+- [Home Value Distribution in Valley County, ID: 14.0% Worth $1 Million or More](home-value-distribution-valley-county-id.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/valley-county-id>
+- [Home Value Distribution in Vernon Parish, LA: 0.2% Worth $1 Million or More](home-value-distribution-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/vernon-parish-la>
+- [Home Value Distribution in Volusia County, FL: 2.2% Worth $1 Million or More](home-value-distribution-volusia-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/volusia-county-fl>
+- [Home Value Distribution in Wakefield-Peace Dale, RI](home-value-distribution-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wakefield-peace-dale-ri>
+- [Home Value Distribution in Warr Acres, OK: 2.8% Worth $1 Million or More](home-value-distribution-warr-acres-ok.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/warr-acres-ok>
+- [Home Value Distribution in Washington County, IA](home-value-distribution-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/washington-county-ia>
+- [Home Value Distribution in Washoe Valley, NV: 9.1% Worth $1 Million or More](home-value-distribution-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/washoe-valley-nv>
+- [Home Value Distribution in Wayland, MI: 0.0% Worth $1 Million or More](home-value-distribution-wayland-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wayland-mi>
+- [Home Value Distribution in Webster Groves, MO: 5.7% Worth $1 Million or More](home-value-distribution-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/webster-groves-mo>
+- [Home Value Distribution in West DeLand, FL: 0.0% Worth $1 Million or More](home-value-distribution-west-deland-fl.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/west-deland-fl>
+- [Home Value Distribution in West Springfield Town, MA](home-value-distribution-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/west-springfield-town-ma>
+- [Home Value Distribution in Wexford County, MI: 0.3% Worth $1 Million or More](home-value-distribution-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wexford-county-mi>
+- [Home Value Distribution in Whitehouse, TX: 0.0% Worth $1 Million or More](home-value-distribution-whitehouse-tx.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/whitehouse-tx>
+- [Home Value Distribution in Willard, MO: 0.0% Worth $1 Million or More](home-value-distribution-willard-mo.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/willard-mo>
+- [Home Value Distribution in Winchester, IN: 0.0% Worth $1 Million or More](home-value-distribution-winchester-in.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winchester-in>
+- [Home Value Distribution in Winterville, NC: 0.0% Worth $1 Million or More](home-value-distribution-winterville-nc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/winterville-nc>
+- [Home Value Distribution in Woodlawn CDP (Prince George's County), MD](home-value-distribution-woodlawn-cdp-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/woodlawn-cdp-prince-georges-county-md>
+- [Home Value Distribution in Wyboo, SC: 0.0% Worth $1 Million or More](home-value-distribution-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/wyboo-sc>
+- [Home Value Distribution in York County, SC: 2.7% Worth $1 Million or More](home-value-distribution-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-value-distribution/york-county-sc>
+- [Homeowner Cost Burden in ZIP Code 01108 (Springfield, MA)](homeowner-cost-burden-01108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/01108>
+- [Homeowner Cost Burden in ZIP Code 02062 (Norwood, MA): 20.9% Spend 30% or More](homeowner-cost-burden-02062.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02062>
+- [Homeowner Cost Burden in ZIP Code 02720 (Fall River, MA)](homeowner-cost-burden-02720.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02720>
+- [Homeowner Cost Burden in ZIP Code 02878 (Tiverton, RI)](homeowner-cost-burden-02878.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/02878>
+- [Homeowner Cost Burden in ZIP Code 03049 (Hollis, NH): 19.1% Spend 30% or More](homeowner-cost-burden-03049.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03049>
+- [Homeowner Cost Burden in ZIP Code 03290 (Nottingham, NH)](homeowner-cost-burden-03290.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03290>
+- [Homeowner Cost Burden in ZIP Code 03894 (Wolfeboro, NH)](homeowner-cost-burden-03894.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/03894>
+- [Homeowner Cost Burden in ZIP Code 04106 (South Portland, ME)](homeowner-cost-burden-04106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04106>
+- [Homeowner Cost Burden in ZIP Code 04843 (Camden, ME): 34.8% Spend 30% or More](homeowner-cost-burden-04843.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/04843>
+- [Homeowner Cost Burden in ZIP Code 05443 (Bristol, VT): 25.5% Spend 30% or More](homeowner-cost-burden-05443.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/05443>
+- [Homeowner Cost Burden in ZIP Code 05733 (Brandon, VT): 28.1% Spend 30% or More](homeowner-cost-burden-05733.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/05733>
+- [Homeowner Cost Burden in ZIP Code 06108 (East Hartford, CT)](homeowner-cost-burden-06108.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/06108>
+- [Homeowner Cost Burden in ZIP Code 06611 (Trumbull, CT)](homeowner-cost-burden-06611.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/06611>
+- [Homeowner Cost Burden in ZIP Code 07052 (West Orange, NJ)](homeowner-cost-burden-07052.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/07052>
+- [Homeowner Cost Burden in ZIP Code 08054 (Mount Laurel, NJ)](homeowner-cost-burden-08054.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/08054>
+- [Homeowner Cost Burden in ZIP Code 10023 (New York, NY)](homeowner-cost-burden-10023.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/10023>
+- [Homeowner Cost Burden in ZIP Code 11209 (Brooklyn, NY)](homeowner-cost-burden-11209.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11209>
+- [Homeowner Cost Burden in ZIP Code 11758 (Massapequa, NY)](homeowner-cost-burden-11758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/11758>
+- [Homeowner Cost Burden in ZIP Code 18102 (Allentown, PA)](homeowner-cost-burden-18102.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/18102>
+- [Homeowner Cost Burden in ZIP Code 19154 (Philadelphia, PA)](homeowner-cost-burden-19154.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19154>
+- [Homeowner Cost Burden in ZIP Code 19933 (Bridgeville, DE)](homeowner-cost-burden-19933.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/19933>
+- [Homeowner Cost Burden in ZIP Code 20009 (Washington, DC)](homeowner-cost-burden-20009.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20009>
+- [Homeowner Cost Burden in ZIP Code 20743 (Capitol Heights, MD)](homeowner-cost-burden-20743.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/20743>
+- [Homeowner Cost Burden in ZIP Code 21117 (Owings Mills, MD)](homeowner-cost-burden-21117.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21117>
+- [Homeowner Cost Burden in ZIP Code 21921 (Elkton, MD): 22.4% Spend 30% or More](homeowner-cost-burden-21921.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/21921>
+- [Homeowner Cost Burden in ZIP Code 23228 (Henrico, VA): 18.1% Spend 30% or More](homeowner-cost-burden-23228.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/23228>
+- [Homeowner Cost Burden in ZIP Code 25143 (Nitro, WV): 15.4% Spend 30% or More](homeowner-cost-burden-25143.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25143>
+- [Homeowner Cost Burden in ZIP Code 25701 (Huntington, WV)](homeowner-cost-burden-25701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/25701>
+- [Homeowner Cost Burden in ZIP Code 26753 (Ridgeley, WV)](homeowner-cost-burden-26753.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/26753>
+- [Homeowner Cost Burden in ZIP Code 27703 (Durham, NC): 16.7% Spend 30% or More](homeowner-cost-burden-27703.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/27703>
+- [Homeowner Cost Burden in ZIP Code 28403 (Wilmington, NC)](homeowner-cost-burden-28403.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/28403>
+- [Homeowner Cost Burden in ZIP Code 29420 (North Charleston, SC)](homeowner-cost-burden-29420.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29420>
+- [Homeowner Cost Burden in ZIP Code 29681 (Simpsonville, SC)](homeowner-cost-burden-29681.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/29681>
+- [Homeowner Cost Burden in ZIP Code 30058 (Lithonia, GA)](homeowner-cost-burden-30058.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/30058>
+- [Homeowner Cost Burden in ZIP Code 30281 (Stockbridge, GA)](homeowner-cost-burden-30281.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/30281>
+- [Homeowner Cost Burden in ZIP Code 32256 (Jacksonville, FL)](homeowner-cost-burden-32256.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/32256>
+- [Homeowner Cost Burden in ZIP Code 33157 (Miami, FL): 34.1% Spend 30% or More](homeowner-cost-burden-33157.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/33157>
+- [Homeowner Cost Burden in ZIP Code 35020 (Bessemer, AL)](homeowner-cost-burden-35020.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/35020>
+- [Homeowner Cost Burden in ZIP Code 35758 (Madison, AL): 14.5% Spend 30% or More](homeowner-cost-burden-35758.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/35758>
+- [Homeowner Cost Burden in ZIP Code 36801 (Opelika, AL): 13.9% Spend 30% or More](homeowner-cost-burden-36801.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/36801>
+- [Homeowner Cost Burden in ZIP Code 37221 (Nashville, TN)](homeowner-cost-burden-37221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/37221>
+- [Homeowner Cost Burden in ZIP Code 38111 (Memphis, TN): 22.2% Spend 30% or More](homeowner-cost-burden-38111.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/38111>
+- [Homeowner Cost Burden in ZIP Code 39046 (Canton, MS): 22.3% Spend 30% or More](homeowner-cost-burden-39046.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39046>
+- [Homeowner Cost Burden in ZIP Code 39475 (Purvis, MS): 18.9% Spend 30% or More](homeowner-cost-burden-39475.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/39475>
+- [Homeowner Cost Burden in ZIP Code 40216 (Louisville, KY)](homeowner-cost-burden-40216.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40216>
+- [Homeowner Cost Burden in ZIP Code 40744 (London, KY): 21.4% Spend 30% or More](homeowner-cost-burden-40744.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/40744>
+- [Homeowner Cost Burden in ZIP Code 43055 (Newark, OH): 15.3% Spend 30% or More](homeowner-cost-burden-43055.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/43055>
+- [Homeowner Cost Burden in ZIP Code 44122 (Beachwood, OH)](homeowner-cost-burden-44122.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/44122>
+- [Homeowner Cost Burden in ZIP Code 45701 (Athens, OH): 13.3% Spend 30% or More](homeowner-cost-burden-45701.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/45701>
+- [Homeowner Cost Burden in ZIP Code 46254 (Indianapolis, IN)](homeowner-cost-burden-46254.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/46254>
+- [Homeowner Cost Burden in ZIP Code 47421 (Bedford, IN): 15.2% Spend 30% or More](homeowner-cost-burden-47421.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/47421>
+- [Homeowner Cost Burden in ZIP Code 48187 (Canton, MI): 15.9% Spend 30% or More](homeowner-cost-burden-48187.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/48187>
+- [Homeowner Cost Burden in ZIP Code 49221 (Adrian, MI): 21.7% Spend 30% or More](homeowner-cost-burden-49221.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/49221>
+- [Homeowner Cost Burden in ZIP Code 50265 (West Des Moines, IA)](homeowner-cost-burden-50265.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/50265>
+- [Homeowner Cost Burden in ZIP Code 52003 (Dubuque, IA): 15.9% Spend 30% or More](homeowner-cost-burden-52003.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/52003>
+- [Homeowner Cost Burden in ZIP Code 53150 (Muskego, WI): 20.0% Spend 30% or More](homeowner-cost-burden-53150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53150>
+- [Homeowner Cost Burden in ZIP Code 53704 (Madison, WI): 19.4% Spend 30% or More](homeowner-cost-burden-53704.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/53704>
+- [Homeowner Cost Burden in ZIP Code 55021 (Faribault, MN)](homeowner-cost-burden-55021.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55021>
+- [Homeowner Cost Burden in ZIP Code 55347 (Eden Prairie, MN)](homeowner-cost-burden-55347.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/55347>
+- [Homeowner Cost Burden in ZIP Code 56301 (Saint Cloud, MN)](homeowner-cost-burden-56301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/56301>
+- [Homeowner Cost Burden in ZIP Code 57106 (Sioux Falls, SD)](homeowner-cost-burden-57106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57106>
+- [Homeowner Cost Burden in ZIP Code 57718 (Black Hawk, SD)](homeowner-cost-burden-57718.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/57718>
+- [Homeowner Cost Burden in ZIP Code 58278 (Thompson, ND)](homeowner-cost-burden-58278.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/58278>
+- [Homeowner Cost Burden in ZIP Code 59041 (Joliet, MT): 20.3% Spend 30% or More](homeowner-cost-burden-59041.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59041>
+- [Homeowner Cost Burden in ZIP Code 59714 (Belgrade, MT)](homeowner-cost-burden-59714.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59714>
+- [Homeowner Cost Burden in ZIP Code 59922 (Lakeside, MT)](homeowner-cost-burden-59922.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/59922>
+- [Homeowner Cost Burden in ZIP Code 60543 (Oswego, IL): 21.5% Spend 30% or More](homeowner-cost-burden-60543.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60543>
+- [Homeowner Cost Burden in ZIP Code 60652 (Chicago, IL): 31.9% Spend 30% or More](homeowner-cost-burden-60652.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/60652>
+- [Homeowner Cost Burden in ZIP Code 63301 (Saint Charles, MO)](homeowner-cost-burden-63301.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/63301>
+- [Homeowner Cost Burden in ZIP Code 64836 (Carthage, MO)](homeowner-cost-burden-64836.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/64836>
+- [Homeowner Cost Burden in ZIP Code 66106 (Kansas City, KS)](homeowner-cost-burden-66106.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/66106>
+- [Homeowner Cost Burden in ZIP Code 67203 (Wichita, KS): 21.1% Spend 30% or More](homeowner-cost-burden-67203.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/67203>
+- [Homeowner Cost Burden in ZIP Code 68066 (Wahoo, NE): 15.7% Spend 30% or More](homeowner-cost-burden-68066.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68066>
+- [Homeowner Cost Burden in ZIP Code 68434 (Seward, NE): 7.1% Spend 30% or More](homeowner-cost-burden-68434.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/68434>
+- [Homeowner Cost Burden in ZIP Code 70001 (Metairie, LA)](homeowner-cost-burden-70001.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70001>
+- [Homeowner Cost Burden in ZIP Code 70503 (Lafayette, LA)](homeowner-cost-burden-70503.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/70503>
+- [Homeowner Cost Burden in ZIP Code 71202 (Monroe, LA): 27.9% Spend 30% or More](homeowner-cost-burden-71202.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/71202>
+- [Homeowner Cost Burden in ZIP Code 72116 (North Little Rock, AR)](homeowner-cost-burden-72116.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/72116>
+- [Homeowner Cost Burden in ZIP Code 72745 (Lowell, AR): 13.3% Spend 30% or More](homeowner-cost-burden-72745.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/72745>
+- [Homeowner Cost Burden in ZIP Code 73114 (Oklahoma City, OK)](homeowner-cost-burden-73114.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/73114>
+- [Homeowner Cost Burden in ZIP Code 74075 (Stillwater, OK)](homeowner-cost-burden-74075.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/74075>
+- [Homeowner Cost Burden in ZIP Code 75150 (Mesquite, TX)](homeowner-cost-burden-75150.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/75150>
