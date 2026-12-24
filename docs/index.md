@@ -6242,3 +6242,293 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Rent by Number of Bedrooms in Farmingdale, NY: $2,520](median-rent-by-bedrooms-farmingdale-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farmingdale-ny>
 - [Median Rent by Number of Bedrooms in Fillmore County, MN: $797](median-rent-by-bedrooms-fillmore-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fillmore-county-mn>
 - [Median Rent by Number of Bedrooms in Fond du Lac, WI: $913](median-rent-by-bedrooms-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fond-du-lac-wi>
+- [Median Rent by Number of Bedrooms in Fort Riley, KS: $1,234](median-rent-by-bedrooms-fort-riley-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-riley-ks>
+- [Median Rent by Number of Bedrooms in Franklin County, MS: $725](median-rent-by-bedrooms-franklin-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-county-ms>
+- [Median Rent by Number of Bedrooms in Fresno, CA: $1,421](median-rent-by-bedrooms-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fresno-ca>
+- [Median Rent by Number of Bedrooms in Gallatin, TN: $1,395](median-rent-by-bedrooms-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gallatin-tn>
+- [Median Rent by Number of Bedrooms in Gautier, MS: $1,040](median-rent-by-bedrooms-gautier-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gautier-ms>
+- [Median Rent by Number of Bedrooms in Grant County, SD: $763](median-rent-by-bedrooms-grant-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grant-county-sd>
+- [Median Rent by Number of Bedrooms in Greene County, IN: $797](median-rent-by-bedrooms-greene-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-in>
+- [Median Rent by Number of Bedrooms in Grenada, MS: $802](median-rent-by-bedrooms-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grenada-ms>
+- [Median Rent by Number of Bedrooms in Hancock County, GA: $938](median-rent-by-bedrooms-hancock-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hancock-county-ga>
+- [Median Rent by Number of Bedrooms in Harlingen, TX: $928](median-rent-by-bedrooms-harlingen-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harlingen-tx>
+- [Median Rent by Number of Bedrooms in Hastings, MN: $1,183](median-rent-by-bedrooms-hastings-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hastings-mn>
+- [Median Rent by Number of Bedrooms in Henderson County, TX: $1,048](median-rent-by-bedrooms-henderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henderson-county-tx>
+- [Median Rent by Number of Bedrooms in Hicksville, NY: $3,113](median-rent-by-bedrooms-hicksville-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hicksville-ny>
+- [Median Rent by Number of Bedrooms in Holland, MI: $1,193](median-rent-by-bedrooms-holland-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/holland-mi>
+- [Median Rent by Number of Bedrooms in Hot Springs, AR: $914](median-rent-by-bedrooms-hot-springs-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hot-springs-ar>
+- [Median Rent by Number of Bedrooms in Hunt County, TX: $1,222](median-rent-by-bedrooms-hunt-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hunt-county-tx>
+- [Median Rent by Number of Bedrooms in Indian River County, FL: $1,357](median-rent-by-bedrooms-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/indian-river-county-fl>
+- [Median Rent by Number of Bedrooms in Issaquah, WA: $2,590](median-rent-by-bedrooms-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/issaquah-wa>
+- [Median Rent by Number of Bedrooms in Jackson Parish, LA: $736](median-rent-by-bedrooms-jackson-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-parish-la>
+- [Median Rent by Number of Bedrooms in Jefferson County, KY: $1,149](median-rent-by-bedrooms-jefferson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-ky>
+- [Median Rent by Number of Bedrooms in Jo Daviess County, IL: $825](median-rent-by-bedrooms-jo-daviess-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jo-daviess-county-il>
+- [Median Rent by Number of Bedrooms in Kahului, HI: $1,488](median-rent-by-bedrooms-kahului-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kahului-hi>
+- [Median Rent by Number of Bedrooms in Kemper County, MS: $677](median-rent-by-bedrooms-kemper-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kemper-county-ms>
+- [Median Rent by Number of Bedrooms in Keyser, WV: $648](median-rent-by-bedrooms-keyser-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/keyser-wv>
+- [Median Rent by Number of Bedrooms in Lake County, OH: $1,113](median-rent-by-bedrooms-lake-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-oh>
+- [Median Rent by Number of Bedrooms in Lancaster, OH: $1,083](median-rent-by-bedrooms-lancaster-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lancaster-oh>
+- [Median Rent by Number of Bedrooms in Laurel, MD: $1,873](median-rent-by-bedrooms-laurel-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laurel-md>
+- [Median Rent by Number of Bedrooms in Leawood, KS: $1,983](median-rent-by-bedrooms-leawood-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leawood-ks>
+- [Median Rent by Number of Bedrooms in Lenoir City, TN: $932](median-rent-by-bedrooms-lenoir-city-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lenoir-city-tn>
+- [Median Rent by Number of Bedrooms in Lindsay, CA: $1,009](median-rent-by-bedrooms-lindsay-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lindsay-ca>
+- [Median Rent by Number of Bedrooms in Logan County, WV: $710](median-rent-by-bedrooms-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/logan-county-wv>
+- [Median Rent by Number of Bedrooms in Lowell, MA: $1,625](median-rent-by-bedrooms-lowell-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lowell-ma>
+- [Median Rent by Number of Bedrooms in Macon County, MO: $672](median-rent-by-bedrooms-macon-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/macon-county-mo>
+- [Median Rent by Number of Bedrooms in Magoffin County, KY: $730](median-rent-by-bedrooms-magoffin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/magoffin-county-ky>
+- [Median Rent by Number of Bedrooms in Marana, AZ: $1,818](median-rent-by-bedrooms-marana-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marana-az>
+- [Median Rent by Number of Bedrooms in Mariposa County, CA: $1,305](median-rent-by-bedrooms-mariposa-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mariposa-county-ca>
+- [Median Rent by Number of Bedrooms in Maryland City, MD: $2,421](median-rent-by-bedrooms-maryland-city-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maryland-city-md>
+- [Median Rent by Number of Bedrooms in McCracken County, KY: $898](median-rent-by-bedrooms-mccracken-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mccracken-county-ky>
+- [Median Rent by Number of Bedrooms in Mequon, WI: $2,157](median-rent-by-bedrooms-mequon-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mequon-wi>
+- [Median Rent by Number of Bedrooms in Miami, OK: $835](median-rent-by-bedrooms-miami-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/miami-ok>
+- [Median Rent by Number of Bedrooms in Miller County, MO: $763](median-rent-by-bedrooms-miller-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/miller-county-mo>
+- [Median Rent by Number of Bedrooms in Mitchell County, GA: $797](median-rent-by-bedrooms-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mitchell-county-ga>
+- [Median Rent by Number of Bedrooms in Monroe County, TN: $714](median-rent-by-bedrooms-monroe-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/monroe-county-tn>
+- [Median Rent by Number of Bedrooms in Monticello, KY: $779](median-rent-by-bedrooms-monticello-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/monticello-ky>
+- [Median Rent by Number of Bedrooms in Morris County, TX: $859](median-rent-by-bedrooms-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/morris-county-tx>
+- [Median Rent by Number of Bedrooms in Multnomah County, OR: $1,646](median-rent-by-bedrooms-multnomah-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/multnomah-county-or>
+- [Median Rent by Number of Bedrooms in Nashville-Davidson, TN: $1,586](median-rent-by-bedrooms-nashville-davidson-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/nashville-davidson-tn>
+- [Median Rent by Number of Bedrooms in New Brunswick, NJ: $1,814](median-rent-by-bedrooms-new-brunswick-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/new-brunswick-nj>
+- [Median Rent by Number of Bedrooms in Newport News city, VA: $1,339](median-rent-by-bedrooms-newport-news-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/newport-news-city-va>
+- [Median Rent by Number of Bedrooms in Norfolk, NE: $875](median-rent-by-bedrooms-norfolk-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/norfolk-ne>
+- [Median Rent by Number of Bedrooms in North Valley, NM: $893](median-rent-by-bedrooms-north-valley-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/north-valley-nm>
+- [Median Rent by Number of Bedrooms in Oak Ridge, TN: $1,131](median-rent-by-bedrooms-oak-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/oak-ridge-tn>
+- [Median Rent by Number of Bedrooms in Okemos, MI: $1,298](median-rent-by-bedrooms-okemos-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/okemos-mi>
+- [Median Rent by Number of Bedrooms in Orange County, IN: $855](median-rent-by-bedrooms-orange-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/orange-county-in>
+- [Median Rent by Number of Bedrooms in Otoe County, NE: $914](median-rent-by-bedrooms-otoe-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/otoe-county-ne>
+- [Median Rent by Number of Bedrooms in Page County, IA: $705](median-rent-by-bedrooms-page-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/page-county-ia>
+- [Median Rent by Number of Bedrooms in Parkland, FL: $3,157](median-rent-by-bedrooms-parkland-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/parkland-fl>
+- [Median Rent by Number of Bedrooms in Peachtree Corners, GA: $1,701](median-rent-by-bedrooms-peachtree-corners-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/peachtree-corners-ga>
+- [Median Rent by Number of Bedrooms in Perry County, MS: $755](median-rent-by-bedrooms-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/perry-county-ms>
+- [Median Rent by Number of Bedrooms in Pickens County, SC: $972](median-rent-by-bedrooms-pickens-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/pickens-county-sc>
+- [Median Rent by Number of Bedrooms in Pittsburgh, PA: $1,261](median-rent-by-bedrooms-pittsburgh-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/pittsburgh-pa>
+- [Median Rent by Number of Bedrooms in Polk County, NC: $1,178](median-rent-by-bedrooms-polk-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/polk-county-nc>
+- [Median Rent by Number of Bedrooms in Portsmouth city, VA: $1,300](median-rent-by-bedrooms-portsmouth-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/portsmouth-city-va>
+- [Median Rent by Number of Bedrooms in Preston County, WV: $750](median-rent-by-bedrooms-preston-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/preston-county-wv>
+- [Median Rent by Number of Bedrooms in Pushmataha County, OK: $667](median-rent-by-bedrooms-pushmataha-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/pushmataha-county-ok>
+- [Median Rent by Number of Bedrooms in Rancho Cucamonga, CA: $2,357](median-rent-by-bedrooms-rancho-cucamonga-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/rancho-cucamonga-ca>
+- [Median Rent by Number of Bedrooms in Redmond, WA: $2,409](median-rent-by-bedrooms-redmond-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/redmond-wa>
+- [Median Rent by Number of Bedrooms in Richmond, CA: $1,960](median-rent-by-bedrooms-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/richmond-ca>
+- [Median Rent by Number of Bedrooms in Roane County, WV: $614](median-rent-by-bedrooms-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/roane-county-wv>
+- [Median Rent by Number of Bedrooms in Rockwall County, TX: $1,992](median-rent-by-bedrooms-rockwall-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/rockwall-county-tx>
+- [Median Rent by Number of Bedrooms in Royal Oak, MI: $1,381](median-rent-by-bedrooms-royal-oak-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/royal-oak-mi>
+- [Median Rent by Number of Bedrooms in Salem County, NJ: $1,253](median-rent-by-bedrooms-salem-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/salem-county-nj>
+- [Median Rent by Number of Bedrooms in Santa Fe, NM: $1,463](median-rent-by-bedrooms-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/santa-fe-nm>
+- [Median Rent by Number of Bedrooms in Schuylkill County, PA: $876](median-rent-by-bedrooms-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/schuylkill-county-pa>
+- [Median Rent by Number of Bedrooms in Selma, AL: $713](median-rent-by-bedrooms-selma-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/selma-al>
+- [Median Rent by Number of Bedrooms in Sheboygan County, WI: $934](median-rent-by-bedrooms-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/sheboygan-county-wi>
+- [Median Rent by Number of Bedrooms in Shoreline, WA: $1,985](median-rent-by-bedrooms-shoreline-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/shoreline-wa>
+- [Median Rent by Number of Bedrooms in Slidell, LA: $1,375](median-rent-by-bedrooms-slidell-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/slidell-la>
+- [Median Rent by Number of Bedrooms in South Fulton, GA: $1,702](median-rent-by-bedrooms-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/south-fulton-ga>
+- [Median Rent by Number of Bedrooms in Spokane County, WA: $1,283](median-rent-by-bedrooms-spokane-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/spokane-county-wa>
+- [Median Rent by Number of Bedrooms in St. Helena Parish, LA: $870](median-rent-by-bedrooms-st-helena-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/st-helena-parish-la>
+- [Median Rent by Number of Bedrooms in Stoddard County, MO: $760](median-rent-by-bedrooms-stoddard-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/stoddard-county-mo>
+- [Median Rent by Number of Bedrooms in Summit County, CO: $1,928](median-rent-by-bedrooms-summit-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/summit-county-co>
+- [Median Rent by Number of Bedrooms in Suwannee County, FL: $884](median-rent-by-bedrooms-suwannee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/suwannee-county-fl>
+- [Median Rent by Number of Bedrooms in Taylor County, IA: $765](median-rent-by-bedrooms-taylor-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/taylor-county-ia>
+- [Median Rent by Number of Bedrooms in Thibodaux, LA: $960](median-rent-by-bedrooms-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/thibodaux-la>
+- [Median Rent by Number of Bedrooms in Toms River, NJ: $1,731](median-rent-by-bedrooms-toms-river-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/toms-river-nj>
+- [Median Rent by Number of Bedrooms in Troy, MI: $1,602](median-rent-by-bedrooms-troy-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/troy-mi>
+- [Median Rent by Number of Bedrooms in Uinta County, WY: $900](median-rent-by-bedrooms-uinta-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/uinta-county-wy>
+- [Median Rent by Number of Bedrooms in Vermillion, SD: $764](median-rent-by-bedrooms-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/vermillion-sd>
+- [Median Rent by Number of Bedrooms in Wadena County, MN: $746](median-rent-by-bedrooms-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/wadena-county-mn>
+- [Median Rent by Number of Bedrooms in Walworth County, WI: $1,150](median-rent-by-bedrooms-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/walworth-county-wi>
+- [Median Rent by Number of Bedrooms in Washington County, CO: $947](median-rent-by-bedrooms-washington-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/washington-county-co>
+- [Median Rent by Number of Bedrooms in Washoe County, NV: $1,608](median-rent-by-bedrooms-washoe-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/washoe-county-nv>
+- [Median Rent by Number of Bedrooms in Wayne County, NC: $965](median-rent-by-bedrooms-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/wayne-county-nc>
+- [Median Rent by Number of Bedrooms in Wentzville, MO: $1,345](median-rent-by-bedrooms-wentzville-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/wentzville-mo>
+- [Median Rent by Number of Bedrooms in Westerly, RI: $1,260](median-rent-by-bedrooms-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/westerly-ri>
+- [Median Rent by Number of Bedrooms in White County, TN: $849](median-rent-by-bedrooms-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/white-county-tn>
+- [Median Rent by Number of Bedrooms in Williams County, OH: $791](median-rent-by-bedrooms-williams-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/williams-county-oh>
+- [Median Rent by Number of Bedrooms in Winnebago County, IA: $717](median-rent-by-bedrooms-winnebago-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/winnebago-county-ia>
+- [Median Rent by Number of Bedrooms in Woodruff County, AR: $613](median-rent-by-bedrooms-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/woodruff-county-ar>
+- [Median Rent by Number of Bedrooms in Yamhill County, OR: $1,480](median-rent-by-bedrooms-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/yamhill-county-or>
+- [Median Rent by Number of Bedrooms in Zionsville, IN: $1,792](median-rent-by-bedrooms-zionsville-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/zionsville-in>
+- [Mortgage-Free Homes in ZIP Code 01923 (Danvers, MA): 31.7% Have No Mortgage](mortgage-free-homes-01923.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/01923>
+- [Mortgage-Free Homes in ZIP Code 02453 (Waltham, MA): 35.5% Have No Mortgage](mortgage-free-homes-02453.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/02453>
+- [Mortgage-Free Homes in ZIP Code 02863 (Central Falls, RI)](mortgage-free-homes-02863.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/02863>
+- [Mortgage-Free Homes in ZIP Code 03033 (Brookline, NH): 39.0% Have No Mortgage](mortgage-free-homes-03033.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/03033>
+- [Mortgage-Free Homes in ZIP Code 03254 (Moultonborough, NH)](mortgage-free-homes-03254.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/03254>
+- [Mortgage-Free Homes in ZIP Code 03870 (Rye, NH): 44.7% Have No Mortgage](mortgage-free-homes-03870.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/03870>
+- [Mortgage-Free Homes in ZIP Code 04096 (Yarmouth, ME): 26.7% Have No Mortgage](mortgage-free-homes-04096.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/04096>
+- [Mortgage-Free Homes in ZIP Code 04730 (Houlton, ME): 39.4% Have No Mortgage](mortgage-free-homes-04730.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/04730>
+- [Mortgage-Free Homes in ZIP Code 05363 (Wilmington, VT): 48.5% Have No Mortgage](mortgage-free-homes-05363.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/05363>
+- [Mortgage-Free Homes in ZIP Code 05676 (Waterbury, VT): 25.8% Have No Mortgage](mortgage-free-homes-05676.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/05676>
+- [Mortgage-Free Homes in ZIP Code 06082 (Enfield, CT): 35.5% Have No Mortgage](mortgage-free-homes-06082.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/06082>
+- [Mortgage-Free Homes in ZIP Code 06518 (Hamden, CT): 35.1% Have No Mortgage](mortgage-free-homes-06518.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/06518>
+- [Mortgage-Free Homes in ZIP Code 07030 (Hoboken, NJ): 22.8% Have No Mortgage](mortgage-free-homes-07030.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/07030>
+- [Mortgage-Free Homes in ZIP Code 07960 (Morristown, NJ): 35.1% Have No Mortgage](mortgage-free-homes-07960.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/07960>
+- [Mortgage-Free Homes in ZIP Code 08901 (New Brunswick, NJ)](mortgage-free-homes-08901.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/08901>
+- [Mortgage-Free Homes in ZIP Code 11203 (Brooklyn, NY): 38.5% Have No Mortgage](mortgage-free-homes-11203.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/11203>
+- [Mortgage-Free Homes in ZIP Code 11435 (Jamaica, NY): 40.4% Have No Mortgage](mortgage-free-homes-11435.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/11435>
+- [Mortgage-Free Homes in ZIP Code 17603 (Lancaster, PA): 37.3% Have No Mortgage](mortgage-free-homes-17603.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/17603>
+- [Mortgage-Free Homes in ZIP Code 19146 (Philadelphia, PA)](mortgage-free-homes-19146.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/19146>
+- [Mortgage-Free Homes in ZIP Code 19809 (Wilmington, DE): 30.5% Have No Mortgage](mortgage-free-homes-19809.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/19809>
+- [Mortgage-Free Homes in ZIP Code 20003 (Washington, DC): 22.6% Have No Mortgage](mortgage-free-homes-20003.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/20003>
+- [Mortgage-Free Homes in ZIP Code 20707 (Laurel, MD): 22.6% Have No Mortgage](mortgage-free-homes-20707.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/20707>
+- [Mortgage-Free Homes in ZIP Code 21060 (Glen Burnie, MD)](mortgage-free-homes-21060.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/21060>
+- [Mortgage-Free Homes in ZIP Code 21740 (Hagerstown, MD): 35.0% Have No Mortgage](mortgage-free-homes-21740.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/21740>
+- [Mortgage-Free Homes in ZIP Code 23188 (Williamsburg, VA)](mortgage-free-homes-23188.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/23188>
+- [Mortgage-Free Homes in ZIP Code 24739 (Princeton, WV): 66.4% Have No Mortgage](mortgage-free-homes-24739.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/24739>
+- [Mortgage-Free Homes in ZIP Code 25530 (Kenova, WV): 53.0% Have No Mortgage](mortgage-free-homes-25530.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/25530>
+- [Mortgage-Free Homes in ZIP Code 26508 (Morgantown, WV): 37.0% Have No Mortgage](mortgage-free-homes-26508.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/26508>
+- [Mortgage-Free Homes in ZIP Code 27610 (Raleigh, NC): 21.0% Have No Mortgage](mortgage-free-homes-27610.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/27610>
+- [Mortgage-Free Homes in ZIP Code 28273 (Charlotte, NC): 20.0% Have No Mortgage](mortgage-free-homes-28273.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/28273>
+- [Mortgage-Free Homes in ZIP Code 29406 (Charleston, SC): 35.6% Have No Mortgage](mortgage-free-homes-29406.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/29406>
+- [Mortgage-Free Homes in ZIP Code 29649 (Greenwood, SC): 44.6% Have No Mortgage](mortgage-free-homes-29649.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/29649>
+- [Mortgage-Free Homes in ZIP Code 30044 (Lawrenceville, GA)](mortgage-free-homes-30044.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/30044>
+- [Mortgage-Free Homes in ZIP Code 30236 (Jonesboro, GA): 33.0% Have No Mortgage](mortgage-free-homes-30236.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/30236>
+- [Mortgage-Free Homes in ZIP Code 32210 (Jacksonville, FL)](mortgage-free-homes-32210.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/32210>
+- [Mortgage-Free Homes in ZIP Code 33065 (Pompano Beach, FL)](mortgage-free-homes-33065.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/33065>
+- [Mortgage-Free Homes in ZIP Code 34746 (Kissimmee, FL): 33.7% Have No Mortgage](mortgage-free-homes-34746.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/34746>
+- [Mortgage-Free Homes in ZIP Code 35640 (Hartselle, AL): 44.7% Have No Mortgage](mortgage-free-homes-35640.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/35640>
+- [Mortgage-Free Homes in ZIP Code 36605 (Mobile, AL): 47.9% Have No Mortgage](mortgage-free-homes-36605.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/36605>
+- [Mortgage-Free Homes in ZIP Code 37207 (Nashville, TN): 28.1% Have No Mortgage](mortgage-free-homes-37207.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/37207>
+- [Mortgage-Free Homes in ZIP Code 38002 (Arlington, TN): 26.9% Have No Mortgage](mortgage-free-homes-38002.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/38002>
+- [Mortgage-Free Homes in ZIP Code 38834 (Corinth, MS): 53.3% Have No Mortgage](mortgage-free-homes-38834.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/38834>
+- [Mortgage-Free Homes in ZIP Code 39443 (Laurel, MS): 60.0% Have No Mortgage](mortgage-free-homes-39443.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/39443>
+- [Mortgage-Free Homes in ZIP Code 40206 (Louisville, KY): 34.4% Have No Mortgage](mortgage-free-homes-40206.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/40206>
+- [Mortgage-Free Homes in ZIP Code 40515 (Lexington, KY): 28.8% Have No Mortgage](mortgage-free-homes-40515.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/40515>
+- [Mortgage-Free Homes in ZIP Code 43016 (Dublin, OH): 30.9% Have No Mortgage](mortgage-free-homes-43016.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/43016>
+- [Mortgage-Free Homes in ZIP Code 44107 (Lakewood, OH): 34.0% Have No Mortgage](mortgage-free-homes-44107.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/44107>
+- [Mortgage-Free Homes in ZIP Code 45373 (Troy, OH): 31.3% Have No Mortgage](mortgage-free-homes-45373.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/45373>
+- [Mortgage-Free Homes in ZIP Code 46234 (Indianapolis, IN)](mortgage-free-homes-46234.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/46234>
+- [Mortgage-Free Homes in ZIP Code 47304 (Muncie, IN): 38.7% Have No Mortgage](mortgage-free-homes-47304.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/47304>
+- [Mortgage-Free Homes in ZIP Code 48178 (South Lyon, MI): 33.1% Have No Mortgage](mortgage-free-homes-48178.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/48178>
+- [Mortgage-Free Homes in ZIP Code 48917 (Lansing, MI): 39.9% Have No Mortgage](mortgage-free-homes-48917.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/48917>
+- [Mortgage-Free Homes in ZIP Code 50158 (Marshalltown, IA)](mortgage-free-homes-50158.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/50158>
+- [Mortgage-Free Homes in ZIP Code 51401 (Carroll, IA): 49.0% Have No Mortgage](mortgage-free-homes-51401.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/51401>
+- [Mortgage-Free Homes in ZIP Code 53105 (Burlington, WI): 34.9% Have No Mortgage](mortgage-free-homes-53105.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/53105>
+- [Mortgage-Free Homes in ZIP Code 53546 (Janesville, WI): 40.3% Have No Mortgage](mortgage-free-homes-53546.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/53546>
+- [Mortgage-Free Homes in ZIP Code 54935 (Fond Du Lac, WI)](mortgage-free-homes-54935.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/54935>
+- [Mortgage-Free Homes in ZIP Code 55313 (Buffalo, MN): 28.1% Have No Mortgage](mortgage-free-homes-55313.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/55313>
+- [Mortgage-Free Homes in ZIP Code 55904 (Rochester, MN): 38.7% Have No Mortgage](mortgage-free-homes-55904.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/55904>
+- [Mortgage-Free Homes in ZIP Code 57071 (Volga, SD): 49.2% Have No Mortgage](mortgage-free-homes-57071.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/57071>
+- [Mortgage-Free Homes in ZIP Code 57638 (Lemmon, SD): 74.4% Have No Mortgage](mortgage-free-homes-57638.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/57638>
+- [Mortgage-Free Homes in ZIP Code 58220 (Cavalier, ND): 59.0% Have No Mortgage](mortgage-free-homes-58220.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/58220>
+- [Mortgage-Free Homes in ZIP Code 58854 (Watford City, ND)](mortgage-free-homes-58854.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/58854>
+- [Mortgage-Free Homes in ZIP Code 59634 (Clancy, MT): 30.2% Have No Mortgage](mortgage-free-homes-59634.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/59634>
+- [Mortgage-Free Homes in ZIP Code 59875 (Victor, MT): 47.9% Have No Mortgage](mortgage-free-homes-59875.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/59875>
+- [Mortgage-Free Homes in ZIP Code 60462 (Orland Park, IL)](mortgage-free-homes-60462.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/60462>
+- [Mortgage-Free Homes in ZIP Code 60644 (Chicago, IL): 32.8% Have No Mortgage](mortgage-free-homes-60644.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/60644>
+- [Mortgage-Free Homes in ZIP Code 63128 (Saint Louis, MO)](mortgage-free-homes-63128.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/63128>
+- [Mortgage-Free Homes in ZIP Code 64152 (Kansas City, MO)](mortgage-free-homes-64152.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/64152>
+- [Mortgage-Free Homes in ZIP Code 66083 (Spring Hill, KS)](mortgage-free-homes-66083.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/66083>
+- [Mortgage-Free Homes in ZIP Code 67037 (Derby, KS): 37.0% Have No Mortgage](mortgage-free-homes-67037.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/67037>
+- [Mortgage-Free Homes in ZIP Code 68022 (Elkhorn, NE): 21.3% Have No Mortgage](mortgage-free-homes-68022.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/68022>
+- [Mortgage-Free Homes in ZIP Code 68154 (Omaha, NE): 39.1% Have No Mortgage](mortgage-free-homes-68154.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/68154>
+- [Mortgage-Free Homes in ZIP Code 69162 (Sidney, NE): 45.8% Have No Mortgage](mortgage-free-homes-69162.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/69162>
+- [Mortgage-Free Homes in ZIP Code 70458 (Slidell, LA): 36.8% Have No Mortgage](mortgage-free-homes-70458.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/70458>
+- [Mortgage-Free Homes in ZIP Code 71107 (Shreveport, LA): 54.5% Have No Mortgage](mortgage-free-homes-71107.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/71107>
+- [Mortgage-Free Homes in ZIP Code 72076 (Jacksonville, AR)](mortgage-free-homes-72076.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/72076>
+- [Mortgage-Free Homes in ZIP Code 72712 (Bentonville, AR)](mortgage-free-homes-72712.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/72712>
+- [Mortgage-Free Homes in ZIP Code 73099 (Yukon, OK): 29.8% Have No Mortgage](mortgage-free-homes-73099.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/73099>
+- [Mortgage-Free Homes in ZIP Code 74037 (Jenks, OK): 33.1% Have No Mortgage](mortgage-free-homes-74037.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/74037>
+- [Mortgage-Free Homes in ZIP Code 75068 (Little Elm, TX): 21.0% Have No Mortgage](mortgage-free-homes-75068.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/75068>
+- [Mortgage-Free Homes in ZIP Code 77479 (Sugar Land, TX): 40.1% Have No Mortgage](mortgage-free-homes-77479.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/77479>
+- [Mortgage-Free Homes in ZIP Code 79938 (El Paso, TX): 30.1% Have No Mortgage](mortgage-free-homes-79938.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/79938>
+- [Mortgage-Free Homes in ZIP Code 80221 (Denver, CO): 28.2% Have No Mortgage](mortgage-free-homes-80221.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/80221>
+- [Mortgage-Free Homes in ZIP Code 80918 (Colorado Springs, CO)](mortgage-free-homes-80918.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/80918>
+- [Mortgage-Free Homes in ZIP Code 82644 (Mills, WY): 42.3% Have No Mortgage](mortgage-free-homes-82644.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/82644>
+- [Mortgage-Free Homes in ZIP Code 83330 (Gooding, ID): 47.9% Have No Mortgage](mortgage-free-homes-83330.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/83330>
+- [Mortgage-Free Homes in ZIP Code 83655 (New Plymouth, ID)](mortgage-free-homes-83655.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/83655>
+- [Mortgage-Free Homes in ZIP Code 84015 (Clearfield, UT): 23.2% Have No Mortgage](mortgage-free-homes-84015.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/84015>
+- [Mortgage-Free Homes in ZIP Code 84105 (Salt Lake City, UT)](mortgage-free-homes-84105.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/84105>
+- [Mortgage-Free Homes in ZIP Code 84770 (Saint George, UT)](mortgage-free-homes-84770.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/84770>
+- [Mortgage-Free Homes in ZIP Code 85224 (Chandler, AZ): 32.3% Have No Mortgage](mortgage-free-homes-85224.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/85224>
+- [Mortgage-Free Homes in ZIP Code 85396 (Buckeye, AZ): 24.6% Have No Mortgage](mortgage-free-homes-85396.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/85396>
+- [Mortgage-Free Homes in ZIP Code 87122 (Albuquerque, NM)](mortgage-free-homes-87122.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/87122>
+- [Mortgage-Free Homes in ZIP Code 88012 (Las Cruces, NM): 37.0% Have No Mortgage](mortgage-free-homes-88012.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/88012>
+- [Mortgage-Free Homes in ZIP Code 89101 (Las Vegas, NV): 35.1% Have No Mortgage](mortgage-free-homes-89101.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/89101>
+- [Mortgage-Free Homes in ZIP Code 89169 (Las Vegas, NV): 47.0% Have No Mortgage](mortgage-free-homes-89169.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/89169>
+- [Mortgage-Free Homes in ZIP Code 90706 (Bellflower, CA): 33.9% Have No Mortgage](mortgage-free-homes-90706.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/90706>
+- [Mortgage-Free Homes in ZIP Code 92882 (Corona, CA): 28.9% Have No Mortgage](mortgage-free-homes-92882.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/92882>
+- [Mortgage-Free Homes in ZIP Code 96703 (Anahola, HI): 56.2% Have No Mortgage](mortgage-free-homes-96703.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/96703>
+- [Mortgage-Free Homes in ZIP Code 96768 (Makawao, HI): 35.0% Have No Mortgage](mortgage-free-homes-96768.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/96768>
+- [Mortgage-Free Homes in ZIP Code 97045 (Oregon City, OR)](mortgage-free-homes-97045.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/97045>
+- [Mortgage-Free Homes in ZIP Code 97301 (Salem, OR): 31.5% Have No Mortgage](mortgage-free-homes-97301.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/97301>
+- [Mortgage-Free Homes in ZIP Code 98002 (Auburn, WA): 38.4% Have No Mortgage](mortgage-free-homes-98002.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/98002>
+- [Mortgage-Free Homes in ZIP Code 98204 (Everett, WA): 28.0% Have No Mortgage](mortgage-free-homes-98204.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/98204>
+- [Mortgage-Free Homes in ZIP Code 99206 (Spokane, WA): 34.9% Have No Mortgage](mortgage-free-homes-99206.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/99206>
+- [Mortgage-Free Homes in ZIP Code 99688 (Willow, AK): 51.5% Have No Mortgage](mortgage-free-homes-99688.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/99688>
+- [Mortgage-Free Homes in Adams County, CO: 28.1% Have No Mortgage](mortgage-free-homes-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/adams-county-co>
+- [Mortgage-Free Homes in Albany County, NY: 39.6% Have No Mortgage](mortgage-free-homes-albany-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/albany-county-ny>
+- [Mortgage-Free Homes in Allen Parish, LA: 71.0% Have No Mortgage](mortgage-free-homes-allen-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/allen-parish-la>
+- [Mortgage-Free Homes in Anderson County, SC: 45.3% Have No Mortgage](mortgage-free-homes-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/anderson-county-sc>
+- [Mortgage-Free Homes in Appomattox County, VA: 47.4% Have No Mortgage](mortgage-free-homes-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/appomattox-county-va>
+- [Mortgage-Free Homes in Ashtabula County, OH: 48.4% Have No Mortgage](mortgage-free-homes-ashtabula-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ashtabula-county-oh>
+- [Mortgage-Free Homes in Augusta-Richmond County, GA: 40.3% Have No Mortgage](mortgage-free-homes-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/augusta-richmond-county-ga>
+- [Mortgage-Free Homes in Ballard County, KY: 51.2% Have No Mortgage](mortgage-free-homes-ballard-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ballard-county-ky>
+- [Mortgage-Free Homes in Bartholomew County, IN: 34.7% Have No Mortgage](mortgage-free-homes-bartholomew-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/bartholomew-county-in>
+- [Mortgage-Free Homes in Beatrice, NE: 51.3% Have No Mortgage](mortgage-free-homes-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/beatrice-ne>
+- [Mortgage-Free Homes in Belleville, IL: 38.7% Have No Mortgage](mortgage-free-homes-belleville-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/belleville-il>
+- [Mortgage-Free Homes in Berkeley County, WV: 32.3% Have No Mortgage](mortgage-free-homes-berkeley-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/berkeley-county-wv>
+- [Mortgage-Free Homes in Bingham County, ID: 42.2% Have No Mortgage](mortgage-free-homes-bingham-county-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/bingham-county-id>
+- [Mortgage-Free Homes in Blue Earth County, MN: 40.0% Have No Mortgage](mortgage-free-homes-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/blue-earth-county-mn>
+- [Mortgage-Free Homes in Bossier City, LA: 36.1% Have No Mortgage](mortgage-free-homes-bossier-city-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/bossier-city-la>
+- [Mortgage-Free Homes in Brandon, MS: 34.7% Have No Mortgage](mortgage-free-homes-brandon-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/brandon-ms>
+- [Mortgage-Free Homes in Broadlands, VA: 11.9% Have No Mortgage](mortgage-free-homes-broadlands-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/broadlands-va>
+- [Mortgage-Free Homes in Brownsburg, IN: 26.6% Have No Mortgage](mortgage-free-homes-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/brownsburg-in>
+- [Mortgage-Free Homes in Bullhead City, AZ: 53.1% Have No Mortgage](mortgage-free-homes-bullhead-city-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/bullhead-city-az>
+- [Mortgage-Free Homes in Butte County, SD: 48.3% Have No Mortgage](mortgage-free-homes-butte-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/butte-county-sd>
+- [Mortgage-Free Homes in Calhoun County, TX: 52.8% Have No Mortgage](mortgage-free-homes-calhoun-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/calhoun-county-tx>
+- [Mortgage-Free Homes in Canal Winchester, OH: 22.6% Have No Mortgage](mortgage-free-homes-canal-winchester-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/canal-winchester-oh>
+- [Mortgage-Free Homes in Carolina Forest, SC: 33.9% Have No Mortgage](mortgage-free-homes-carolina-forest-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/carolina-forest-sc>
+- [Mortgage-Free Homes in Carver County, MN: 28.7% Have No Mortgage](mortgage-free-homes-carver-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/carver-county-mn>
+- [Mortgage-Free Homes in Cecil County, MD: 31.6% Have No Mortgage](mortgage-free-homes-cecil-county-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/cecil-county-md>
+- [Mortgage-Free Homes in Chanhassen, MN: 26.9% Have No Mortgage](mortgage-free-homes-chanhassen-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/chanhassen-mn>
+- [Mortgage-Free Homes in Cheboygan County, MI: 49.9% Have No Mortgage](mortgage-free-homes-cheboygan-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/cheboygan-county-mi>
+- [Mortgage-Free Homes in Cheyenne County, KS: 61.5% Have No Mortgage](mortgage-free-homes-cheyenne-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/cheyenne-county-ks>
+- [Mortgage-Free Homes in Chula Vista CDP (Maverick County), TX](mortgage-free-homes-chula-vista-cdp-maverick-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/chula-vista-cdp-maverick-county-tx>
+- [Mortgage-Free Homes in Clarke County, IA: 40.1% Have No Mortgage](mortgage-free-homes-clarke-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/clarke-county-ia>
+- [Mortgage-Free Homes in Clear Lake, IA: 45.5% Have No Mortgage](mortgage-free-homes-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/clear-lake-ia>
+- [Mortgage-Free Homes in Clinton, MD: 22.0% Have No Mortgage](mortgage-free-homes-clinton-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/clinton-md>
+- [Mortgage-Free Homes in College Station, TX: 39.8% Have No Mortgage](mortgage-free-homes-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/college-station-tx>
+- [Mortgage-Free Homes in Columbus, NE: 48.8% Have No Mortgage](mortgage-free-homes-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/columbus-ne>
+- [Mortgage-Free Homes in Coos County, NH: 59.5% Have No Mortgage](mortgage-free-homes-coos-county-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/coos-county-nh>
+- [Mortgage-Free Homes in Covington County, MS: 57.5% Have No Mortgage](mortgage-free-homes-covington-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/covington-county-ms>
+- [Mortgage-Free Homes in Creve Coeur, MO: 47.8% Have No Mortgage](mortgage-free-homes-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/creve-coeur-mo>
+- [Mortgage-Free Homes in Cumberland Hill, RI: 34.2% Have No Mortgage](mortgage-free-homes-cumberland-hill-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/cumberland-hill-ri>
+- [Mortgage-Free Homes in Damascus, OR: 34.2% Have No Mortgage](mortgage-free-homes-damascus-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/damascus-or>
+- [Mortgage-Free Homes in Dayton, KY: 28.4% Have No Mortgage](mortgage-free-homes-dayton-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/dayton-ky>
+- [Mortgage-Free Homes in Del Norte County, CA: 49.8% Have No Mortgage](mortgage-free-homes-del-norte-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/del-norte-county-ca>
+- [Mortgage-Free Homes in Desert Edge, CA: 88.9% Have No Mortgage](mortgage-free-homes-desert-edge-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/desert-edge-ca>
+- [Mortgage-Free Homes in Doddridge County, WV: 72.4% Have No Mortgage](mortgage-free-homes-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/doddridge-county-wv>
+- [Mortgage-Free Homes in Downey, CA: 31.9% Have No Mortgage](mortgage-free-homes-downey-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/downey-ca>
+- [Mortgage-Free Homes in Duval County, TX: 69.9% Have No Mortgage](mortgage-free-homes-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/duval-county-tx>
+- [Mortgage-Free Homes in East St. Louis, IL: 73.7% Have No Mortgage](mortgage-free-homes-east-st-louis-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/east-st-louis-il>
+- [Mortgage-Free Homes in El Cerro Mission, NM: 58.3% Have No Mortgage](mortgage-free-homes-el-cerro-mission-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/el-cerro-mission-nm>
+- [Mortgage-Free Homes in Elliott County, KY: 55.8% Have No Mortgage](mortgage-free-homes-elliott-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/elliott-county-ky>
+- [Mortgage-Free Homes in Erath County, TX: 52.0% Have No Mortgage](mortgage-free-homes-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/erath-county-tx>
+- [Mortgage-Free Homes in Evans, GA: 34.5% Have No Mortgage](mortgage-free-homes-evans-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/evans-ga>
+- [Mortgage-Free Homes in Fall River County, SD: 57.7% Have No Mortgage](mortgage-free-homes-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/fall-river-county-sd>
+- [Mortgage-Free Homes in Fayette County, PA: 53.1% Have No Mortgage](mortgage-free-homes-fayette-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/fayette-county-pa>
+- [Mortgage-Free Homes in Florence, AL: 49.2% Have No Mortgage](mortgage-free-homes-florence-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/florence-al>
+- [Mortgage-Free Homes in Forsyth County, GA: 25.3% Have No Mortgage](mortgage-free-homes-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/forsyth-county-ga>
+- [Mortgage-Free Homes in Frankfort, IN: 48.0% Have No Mortgage](mortgage-free-homes-frankfort-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/frankfort-in>
+- [Mortgage-Free Homes in Franklin, WI: 38.7% Have No Mortgage](mortgage-free-homes-franklin-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/franklin-wi>
+- [Mortgage-Free Homes in Fulton County, OH: 40.9% Have No Mortgage](mortgage-free-homes-fulton-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/fulton-county-oh>
+- [Mortgage-Free Homes in Gardnerville, NV: 48.3% Have No Mortgage](mortgage-free-homes-gardnerville-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/gardnerville-nv>
+- [Mortgage-Free Homes in Georgetown, IN: 16.1% Have No Mortgage](mortgage-free-homes-georgetown-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/georgetown-in>
+- [Mortgage-Free Homes in Glen Ridge, NJ: 21.3% Have No Mortgage](mortgage-free-homes-glen-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/glen-ridge-nj>
+- [Mortgage-Free Homes in Gothenburg, NE: 44.8% Have No Mortgage](mortgage-free-homes-gothenburg-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/gothenburg-ne>
+- [Mortgage-Free Homes in Grant County, OR: 62.6% Have No Mortgage](mortgage-free-homes-grant-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/grant-county-or>
+- [Mortgage-Free Homes in Greenbrier, TN: 25.7% Have No Mortgage](mortgage-free-homes-greenbrier-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/greenbrier-tn>
+- [Mortgage-Free Homes in Greenwood, SC: 52.4% Have No Mortgage](mortgage-free-homes-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/greenwood-sc>
+- [Mortgage-Free Homes in Guthrie, OK: 57.7% Have No Mortgage](mortgage-free-homes-guthrie-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/guthrie-ok>
+- [Mortgage-Free Homes in Hammond, IN: 40.9% Have No Mortgage](mortgage-free-homes-hammond-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hammond-in>
+- [Mortgage-Free Homes in Hardeeville, SC: 36.0% Have No Mortgage](mortgage-free-homes-hardeeville-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hardeeville-sc>
+- [Mortgage-Free Homes in Harrison County, WV: 53.3% Have No Mortgage](mortgage-free-homes-harrison-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/harrison-county-wv>
+- [Mortgage-Free Homes in Hawaiian Beaches, HI: 48.4% Have No Mortgage](mortgage-free-homes-hawaiian-beaches-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hawaiian-beaches-hi>
+- [Mortgage-Free Homes in Henderson County, NC: 46.5% Have No Mortgage](mortgage-free-homes-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/henderson-county-nc>
+- [Mortgage-Free Homes in Hialeah, FL: 46.8% Have No Mortgage](mortgage-free-homes-hialeah-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hialeah-fl>
+- [Mortgage-Free Homes in Hinesville, GA: 28.3% Have No Mortgage](mortgage-free-homes-hinesville-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hinesville-ga>
+- [Mortgage-Free Homes in Hood County, TX: 44.3% Have No Mortgage](mortgage-free-homes-hood-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/hood-county-tx>
+- [Mortgage-Free Homes in Howard County, IN: 36.3% Have No Mortgage](mortgage-free-homes-howard-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/howard-county-in>
+- [Mortgage-Free Homes in Huntington, WV: 52.5% Have No Mortgage](mortgage-free-homes-huntington-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/huntington-wv>
+- [Mortgage-Free Homes in Indiana, PA: 41.8% Have No Mortgage](mortgage-free-homes-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/indiana-pa>
+- [Mortgage-Free Homes in Islandia, NY: 23.0% Have No Mortgage](mortgage-free-homes-islandia-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/islandia-ny>
+- [Mortgage-Free Homes in Jackson, MS: 47.8% Have No Mortgage](mortgage-free-homes-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/jackson-ms>
+- [Mortgage-Free Homes in Jefferson County, KS: 43.6% Have No Mortgage](mortgage-free-homes-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/jefferson-county-ks>
+- [Mortgage-Free Homes in Johns Creek, GA: 30.6% Have No Mortgage](mortgage-free-homes-johns-creek-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/johns-creek-ga>
