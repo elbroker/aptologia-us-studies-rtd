@@ -6532,3 +6532,303 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Mortgage-Free Homes in Jackson, MS: 47.8% Have No Mortgage](mortgage-free-homes-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/jackson-ms>
 - [Mortgage-Free Homes in Jefferson County, KS: 43.6% Have No Mortgage](mortgage-free-homes-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/jefferson-county-ks>
 - [Mortgage-Free Homes in Johns Creek, GA: 30.6% Have No Mortgage](mortgage-free-homes-johns-creek-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/johns-creek-ga>
+- [Mortgage-Free Homes in Juneau City and Borough, AK: 40.5% Have No Mortgage](mortgage-free-homes-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/juneau-city-and-borough-ak>
+- [Mortgage-Free Homes in Kearny, NJ: 41.7% Have No Mortgage](mortgage-free-homes-kearny-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/kearny-nj>
+- [Mortgage-Free Homes in Ketchikan, AK: 37.0% Have No Mortgage](mortgage-free-homes-ketchikan-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ketchikan-ak>
+- [Mortgage-Free Homes in Kiowa County, OK: 64.2% Have No Mortgage](mortgage-free-homes-kiowa-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/kiowa-county-ok>
+- [Mortgage-Free Homes in Krum, TX: 13.2% Have No Mortgage](mortgage-free-homes-krum-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/krum-tx>
+- [Mortgage-Free Homes in Lafayette Parish, LA: 41.9% Have No Mortgage](mortgage-free-homes-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lafayette-parish-la>
+- [Mortgage-Free Homes in Lakeview, NY: 22.7% Have No Mortgage](mortgage-free-homes-lakeview-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lakeview-ny>
+- [Mortgage-Free Homes in LaPorte County, IN: 40.7% Have No Mortgage](mortgage-free-homes-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/laporte-county-in>
+- [Mortgage-Free Homes in Lawrence County, KY: 59.9% Have No Mortgage](mortgage-free-homes-lawrence-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lawrence-county-ky>
+- [Mortgage-Free Homes in Lee County, FL: 48.1% Have No Mortgage](mortgage-free-homes-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lee-county-fl>
+- [Mortgage-Free Homes in Lesslie, SC: 23.6% Have No Mortgage](mortgage-free-homes-lesslie-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lesslie-sc>
+- [Mortgage-Free Homes in Lihue, HI: 34.2% Have No Mortgage](mortgage-free-homes-lihue-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lihue-hi>
+- [Mortgage-Free Homes in Lindenwold, NJ: 40.3% Have No Mortgage](mortgage-free-homes-lindenwold-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lindenwold-nj>
+- [Mortgage-Free Homes in Logan County, KY: 45.7% Have No Mortgage](mortgage-free-homes-logan-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/logan-county-ky>
+- [Mortgage-Free Homes in Los Ranchos de Albuquerque, NM: 40.1% Have No Mortgage](mortgage-free-homes-los-ranchos-de-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/los-ranchos-de-albuquerque-nm>
+- [Mortgage-Free Homes in Lynchburg city, VA: 39.4% Have No Mortgage](mortgage-free-homes-lynchburg-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/lynchburg-city-va>
+- [Mortgage-Free Homes in Madison County, NC: 58.4% Have No Mortgage](mortgage-free-homes-madison-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/madison-county-nc>
+- [Mortgage-Free Homes in Manchester, NH: 33.1% Have No Mortgage](mortgage-free-homes-manchester-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/manchester-nh>
+- [Mortgage-Free Homes in Marion County, IA: 41.2% Have No Mortgage](mortgage-free-homes-marion-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/marion-county-ia>
+- [Mortgage-Free Homes in Marshall County, MS: 47.6% Have No Mortgage](mortgage-free-homes-marshall-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/marshall-county-ms>
+- [Mortgage-Free Homes in Matthews, NC: 32.0% Have No Mortgage](mortgage-free-homes-matthews-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/matthews-nc>
+- [Mortgage-Free Homes in McIntosh County, ND: 77.1% Have No Mortgage](mortgage-free-homes-mcintosh-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mcintosh-county-nd>
+- [Mortgage-Free Homes in Mecosta County, MI: 49.9% Have No Mortgage](mortgage-free-homes-mecosta-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mecosta-county-mi>
+- [Mortgage-Free Homes in Mercer County, NJ: 37.7% Have No Mortgage](mortgage-free-homes-mercer-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mercer-county-nj>
+- [Mortgage-Free Homes in Middlesex County, NJ: 36.9% Have No Mortgage](mortgage-free-homes-middlesex-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/middlesex-county-nj>
+- [Mortgage-Free Homes in Millcreek, UT: 36.4% Have No Mortgage](mortgage-free-homes-millcreek-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/millcreek-ut>
+- [Mortgage-Free Homes in Minot, ND: 44.2% Have No Mortgage](mortgage-free-homes-minot-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/minot-nd>
+- [Mortgage-Free Homes in Monongalia County, WV: 43.8% Have No Mortgage](mortgage-free-homes-monongalia-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monongalia-county-wv>
+- [Mortgage-Free Homes in Montgomery County, IN: 35.5% Have No Mortgage](mortgage-free-homes-montgomery-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-in>
+- [Mortgage-Free Homes in Moreno Valley, CA: 22.4% Have No Mortgage](mortgage-free-homes-moreno-valley-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moreno-valley-ca>
+- [Mortgage-Free Homes in Mount Holly, NC: 21.6% Have No Mortgage](mortgage-free-homes-mount-holly-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-holly-nc>
+- [Mortgage-Free Homes in Muscatine, IA: 40.0% Have No Mortgage](mortgage-free-homes-muscatine-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/muscatine-ia>
+- [Mortgage-Free Homes in Navajo County, AZ: 66.2% Have No Mortgage](mortgage-free-homes-navajo-county-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/navajo-county-az>
+- [Mortgage-Free Homes in New Holstein, WI: 51.8% Have No Mortgage](mortgage-free-homes-new-holstein-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-holstein-wi>
+- [Mortgage-Free Homes in Newport, OR: 51.3% Have No Mortgage](mortgage-free-homes-newport-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newport-or>
+- [Mortgage-Free Homes in Norfolk city, VA: 28.0% Have No Mortgage](mortgage-free-homes-norfolk-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/norfolk-city-va>
+- [Mortgage-Free Homes in North Richland Hills, TX: 41.0% Have No Mortgage](mortgage-free-homes-north-richland-hills-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-richland-hills-tx>
+- [Mortgage-Free Homes in Nottoway County, VA: 41.2% Have No Mortgage](mortgage-free-homes-nottoway-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nottoway-county-va>
+- [Mortgage-Free Homes in Ocean County, NJ: 41.3% Have No Mortgage](mortgage-free-homes-ocean-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-county-nj>
+- [Mortgage-Free Homes in Okmulgee, OK: 53.6% Have No Mortgage](mortgage-free-homes-okmulgee-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/okmulgee-ok>
+- [Mortgage-Free Homes in Orange County, FL: 32.6% Have No Mortgage](mortgage-free-homes-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orange-county-fl>
+- [Mortgage-Free Homes in Osceola, IA: 29.6% Have No Mortgage](mortgage-free-homes-osceola-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/osceola-ia>
+- [Mortgage-Free Homes in Oxford County, ME: 48.3% Have No Mortgage](mortgage-free-homes-oxford-county-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oxford-county-me>
+- [Mortgage-Free Homes in Paradise, NV: 36.8% Have No Mortgage](mortgage-free-homes-paradise-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/paradise-nv>
+- [Mortgage-Free Homes in Patrick County, VA: 59.7% Have No Mortgage](mortgage-free-homes-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/patrick-county-va>
+- [Mortgage-Free Homes in Pend Oreille County, WA: 49.3% Have No Mortgage](mortgage-free-homes-pend-oreille-county-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pend-oreille-county-wa>
+- [Mortgage-Free Homes in Petal, MS: 41.6% Have No Mortgage](mortgage-free-homes-petal-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/petal-ms>
+- [Mortgage-Free Homes in Pike County, AL: 48.6% Have No Mortgage](mortgage-free-homes-pike-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pike-county-al>
+- [Mortgage-Free Homes in Pittsburg, KS: 41.0% Have No Mortgage](mortgage-free-homes-pittsburg-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pittsburg-ks>
+- [Mortgage-Free Homes in Pocahontas County, IA: 57.7% Have No Mortgage](mortgage-free-homes-pocahontas-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pocahontas-county-ia>
+- [Mortgage-Free Homes in Port Angeles East, WA: 48.9% Have No Mortgage](mortgage-free-homes-port-angeles-east-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/port-angeles-east-wa>
+- [Mortgage-Free Homes in Pottstown, PA: 34.4% Have No Mortgage](mortgage-free-homes-pottstown-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pottstown-pa>
+- [Mortgage-Free Homes in Prince William County, VA: 21.4% Have No Mortgage](mortgage-free-homes-prince-william-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/prince-william-county-va>
+- [Mortgage-Free Homes in Putnam County, WV: 48.1% Have No Mortgage](mortgage-free-homes-putnam-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/putnam-county-wv>
+- [Mortgage-Free Homes in Randolph County, NC: 44.9% Have No Mortgage](mortgage-free-homes-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/randolph-county-nc>
+- [Mortgage-Free Homes in Redlands, CO: 45.3% Have No Mortgage](mortgage-free-homes-redlands-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/redlands-co>
+- [Mortgage-Free Homes in Richland, MS: 43.9% Have No Mortgage](mortgage-free-homes-richland-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richland-ms>
+- [Mortgage-Free Homes in Riverside County, CA: 31.4% Have No Mortgage](mortgage-free-homes-riverside-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/riverside-county-ca>
+- [Mortgage-Free Homes in Rockingham County, NH: 33.5% Have No Mortgage](mortgage-free-homes-rockingham-county-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockingham-county-nh>
+- [Mortgage-Free Homes in Roseville, CA: 26.2% Have No Mortgage](mortgage-free-homes-roseville-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roseville-ca>
+- [Mortgage-Free Homes in Rutland, VT: 43.1% Have No Mortgage](mortgage-free-homes-rutland-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rutland-vt>
+- [Mortgage-Free Homes in Sammamish, WA: 24.6% Have No Mortgage](mortgage-free-homes-sammamish-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sammamish-wa>
+- [Mortgage-Free Homes in Sandy Hook, CT: 23.5% Have No Mortgage](mortgage-free-homes-sandy-hook-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sandy-hook-ct>
+- [Mortgage-Free Homes in Saunders County, NE: 42.1% Have No Mortgage](mortgage-free-homes-saunders-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saunders-county-ne>
+- [Mortgage-Free Homes in Scottsbluff, NE: 45.6% Have No Mortgage](mortgage-free-homes-scottsbluff-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scottsbluff-ne>
+- [Mortgage-Free Homes in Sevier County, UT: 41.8% Have No Mortgage](mortgage-free-homes-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sevier-county-ut>
+- [Mortgage-Free Homes in Shelbyville, IN: 35.4% Have No Mortgage](mortgage-free-homes-shelbyville-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelbyville-in>
+- [Mortgage-Free Homes in Sibley County, MN: 43.3% Have No Mortgage](mortgage-free-homes-sibley-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sibley-county-mn>
+- [Mortgage-Free Homes in Skiatook, OK: 33.7% Have No Mortgage](mortgage-free-homes-skiatook-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/skiatook-ok>
+- [Mortgage-Free Homes in Somerville, NJ: 21.4% Have No Mortgage](mortgage-free-homes-somerville-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/somerville-nj>
+- [Mortgage-Free Homes in Spanish Fort, AL: 25.7% Have No Mortgage](mortgage-free-homes-spanish-fort-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spanish-fort-al>
+- [Mortgage-Free Homes in St. Albans, WV: 44.9% Have No Mortgage](mortgage-free-homes-st-albans-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-albans-wv>
+- [Mortgage-Free Homes in St. Louis Park, MN: 28.4% Have No Mortgage](mortgage-free-homes-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-louis-park-mn>
+- [Mortgage-Free Homes in Ste. Genevieve County, MO: 46.1% Have No Mortgage](mortgage-free-homes-ste-genevieve-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ste-genevieve-county-mo>
+- [Mortgage-Free Homes in Stone Ridge, VA: 16.1% Have No Mortgage](mortgage-free-homes-stone-ridge-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stone-ridge-va>
+- [Mortgage-Free Homes in Summerville, SC: 27.8% Have No Mortgage](mortgage-free-homes-summerville-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/summerville-sc>
+- [Mortgage-Free Homes in Sussex County, VA: 48.1% Have No Mortgage](mortgage-free-homes-sussex-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sussex-county-va>
+- [Mortgage-Free Homes in Taos, NM: 46.5% Have No Mortgage](mortgage-free-homes-taos-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/taos-nm>
+- [Mortgage-Free Homes in Teton County, MT: 51.4% Have No Mortgage](mortgage-free-homes-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/teton-county-mt>
+- [Mortgage-Free Homes in Tioga County, NY: 51.8% Have No Mortgage](mortgage-free-homes-tioga-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tioga-county-ny>
+- [Mortgage-Free Homes in Traverse County, MN: 59.6% Have No Mortgage](mortgage-free-homes-traverse-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/traverse-county-mn>
+- [Mortgage-Free Homes in Tulare County, CA: 34.9% Have No Mortgage](mortgage-free-homes-tulare-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tulare-county-ca>
+- [Mortgage-Free Homes in Union City, NJ: 38.3% Have No Mortgage](mortgage-free-homes-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-city-nj>
+- [Mortgage-Free Homes in Uvalde County, TX: 69.5% Have No Mortgage](mortgage-free-homes-uvalde-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/uvalde-county-tx>
+- [Mortgage-Free Homes in Vermilion Parish, LA: 58.8% Have No Mortgage](mortgage-free-homes-vermilion-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vermilion-parish-la>
+- [Mortgage-Free Homes in Wade Hampton, SC: 41.6% Have No Mortgage](mortgage-free-homes-wade-hampton-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wade-hampton-sc>
+- [Mortgage-Free Homes in Walker, MI: 43.3% Have No Mortgage](mortgage-free-homes-walker-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/walker-mi>
+- [Mortgage-Free Homes in Warren County, PA: 58.3% Have No Mortgage](mortgage-free-homes-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warren-county-pa>
+- [Mortgage-Free Homes in Washington County, PA: 44.4% Have No Mortgage](mortgage-free-homes-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-pa>
+- [Mortgage-Free Homes in Waunakee, WI: 23.7% Have No Mortgage](mortgage-free-homes-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waunakee-wi>
+- [Mortgage-Free Homes in Webster City, IA: 40.8% Have No Mortgage](mortgage-free-homes-webster-city-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-city-ia>
+- [Mortgage-Free Homes in West Falls Church, VA: 27.0% Have No Mortgage](mortgage-free-homes-west-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-falls-church-va>
+- [Mortgage-Free Homes in Western Connecticut Planning Region, CT](mortgage-free-homes-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/western-connecticut-planning-region-ct>
+- [Mortgage-Free Homes in Whetstone, AZ: 56.9% Have No Mortgage](mortgage-free-homes-whetstone-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/whetstone-az>
+- [Mortgage-Free Homes in Wilder, VT: 48.7% Have No Mortgage](mortgage-free-homes-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilder-vt>
+- [Mortgage-Free Homes in Winchester, NV: 47.3% Have No Mortgage](mortgage-free-homes-winchester-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winchester-nv>
+- [Mortgage-Free Homes in Wonder Lake, IL: 20.0% Have No Mortgage](mortgage-free-homes-wonder-lake-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wonder-lake-il>
+- [Mortgage-Free Homes in Wrangell City and Borough, AK: 59.4% Have No Mortgage](mortgage-free-homes-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wrangell-city-and-borough-ak>
+- [Mortgage-Free Homes in Yellowstone County, MT: 41.3% Have No Mortgage](mortgage-free-homes-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yellowstone-county-mt>
+- [What People Do for Work in ZIP Code 01020 (Chicopee, MA)](occupations-01020.md) — source: <https://www.aptologia.com/us/studies/occupations/01020>
+- [What People Do for Work in ZIP Code 01930 (Gloucester, MA)](occupations-01930.md) — source: <https://www.aptologia.com/us/studies/occupations/01930>
+- [What People Do for Work in ZIP Code 02472 (Watertown, MA)](occupations-02472.md) — source: <https://www.aptologia.com/us/studies/occupations/02472>
+- [What People Do for Work in ZIP Code 02861 (Pawtucket, RI)](occupations-02861.md) — source: <https://www.aptologia.com/us/studies/occupations/02861>
+- [What People Do for Work in ZIP Code 02919 (Johnston, RI)](occupations-02919.md) — source: <https://www.aptologia.com/us/studies/occupations/02919>
+- [What People Do for Work in ZIP Code 03242 (Henniker, NH)](occupations-03242.md) — source: <https://www.aptologia.com/us/studies/occupations/03242>
+- [What People Do for Work in ZIP Code 03848 (Kingston, NH)](occupations-03848.md) — source: <https://www.aptologia.com/us/studies/occupations/03848>
+- [What People Do for Work in ZIP Code 04084 (Standish, ME)](occupations-04084.md) — source: <https://www.aptologia.com/us/studies/occupations/04084>
+- [What People Do for Work in ZIP Code 04530 (Bath, ME)](occupations-04530.md) — source: <https://www.aptologia.com/us/studies/occupations/04530>
+- [What People Do for Work in ZIP Code 05261 (Pownal, VT)](occupations-05261.md) — source: <https://www.aptologia.com/us/studies/occupations/05261>
+- [What People Do for Work in ZIP Code 05661 (Morrisville, VT)](occupations-05661.md) — source: <https://www.aptologia.com/us/studies/occupations/05661>
+- [What People Do for Work in ZIP Code 06053 (New Britain, CT)](occupations-06053.md) — source: <https://www.aptologia.com/us/studies/occupations/06053>
+- [What People Do for Work in ZIP Code 06512 (New Haven, CT)](occupations-06512.md) — source: <https://www.aptologia.com/us/studies/occupations/06512>
+- [What People Do for Work in ZIP Code 07003 (Bloomfield, NJ)](occupations-07003.md) — source: <https://www.aptologia.com/us/studies/occupations/07003>
+- [What People Do for Work in ZIP Code 07728 (Freehold, NJ)](occupations-07728.md) — source: <https://www.aptologia.com/us/studies/occupations/07728>
+- [What People Do for Work in ZIP Code 08844 (Hillsborough, NJ)](occupations-08844.md) — source: <https://www.aptologia.com/us/studies/occupations/08844>
+- [What People Do for Work in ZIP Code 10701 (Yonkers, NY)](occupations-10701.md) — source: <https://www.aptologia.com/us/studies/occupations/10701>
+- [What People Do for Work in ZIP Code 11375 (Forest Hills, NY)](occupations-11375.md) — source: <https://www.aptologia.com/us/studies/occupations/11375>
+- [What People Do for Work in ZIP Code 17404 (York, PA)](occupations-17404.md) — source: <https://www.aptologia.com/us/studies/occupations/17404>
+- [What People Do for Work in ZIP Code 19139 (Philadelphia, PA)](occupations-19139.md) — source: <https://www.aptologia.com/us/studies/occupations/19139>
+- [What People Do for Work in ZIP Code 19803 (Wilmington, DE)](occupations-19803.md) — source: <https://www.aptologia.com/us/studies/occupations/19803>
+- [What People Do for Work in ZIP Code 19971 (Rehoboth Beach, DE)](occupations-19971.md) — source: <https://www.aptologia.com/us/studies/occupations/19971>
+- [What People Do for Work in ZIP Code 20152 (Chantilly, VA)](occupations-20152.md) — source: <https://www.aptologia.com/us/studies/occupations/20152>
+- [What People Do for Work in ZIP Code 20902 (Silver Spring, MD)](occupations-20902.md) — source: <https://www.aptologia.com/us/studies/occupations/20902>
+- [What People Do for Work in ZIP Code 21234 (Parkville, MD)](occupations-21234.md) — source: <https://www.aptologia.com/us/studies/occupations/21234>
+- [What People Do for Work in ZIP Code 22701 (Culpeper, VA)](occupations-22701.md) — source: <https://www.aptologia.com/us/studies/occupations/22701>
+- [What People Do for Work in ZIP Code 23669 (Hampton, VA)](occupations-23669.md) — source: <https://www.aptologia.com/us/studies/occupations/23669>
+- [What People Do for Work in ZIP Code 25419 (Falling Waters, WV)](occupations-25419.md) — source: <https://www.aptologia.com/us/studies/occupations/25419>
+- [What People Do for Work in ZIP Code 26241 (Elkins, WV)](occupations-26241.md) — source: <https://www.aptologia.com/us/studies/occupations/26241>
+- [What People Do for Work in ZIP Code 27519 (Cary, NC)](occupations-27519.md) — source: <https://www.aptologia.com/us/studies/occupations/27519>
+- [What People Do for Work in ZIP Code 28210 (Charlotte, NC)](occupations-28210.md) — source: <https://www.aptologia.com/us/studies/occupations/28210>
+- [What People Do for Work in ZIP Code 29209 (Columbia, SC)](occupations-29209.md) — source: <https://www.aptologia.com/us/studies/occupations/29209>
+- [What People Do for Work in ZIP Code 29607 (Greenville, SC)](occupations-29607.md) — source: <https://www.aptologia.com/us/studies/occupations/29607>
+- [What People Do for Work in ZIP Code 30019 (Dacula, GA)](occupations-30019.md) — source: <https://www.aptologia.com/us/studies/occupations/30019>
+- [What People Do for Work in ZIP Code 30134 (Douglasville, GA)](occupations-30134.md) — source: <https://www.aptologia.com/us/studies/occupations/30134>
+- [What People Do for Work in ZIP Code 31061 (Milledgeville, GA)](occupations-31061.md) — source: <https://www.aptologia.com/us/studies/occupations/31061>
+- [What People Do for Work in ZIP Code 33015 (Hialeah, FL)](occupations-33015.md) — source: <https://www.aptologia.com/us/studies/occupations/33015>
+- [What People Do for Work in ZIP Code 33578 (Riverview, FL)](occupations-33578.md) — source: <https://www.aptologia.com/us/studies/occupations/33578>
+- [What People Do for Work in ZIP Code 35404 (Tuscaloosa, AL)](occupations-35404.md) — source: <https://www.aptologia.com/us/studies/occupations/35404>
+- [What People Do for Work in ZIP Code 36330 (Enterprise, AL)](occupations-36330.md) — source: <https://www.aptologia.com/us/studies/occupations/36330>
+- [What People Do for Work in ZIP Code 37115 (Madison, TN)](occupations-37115.md) — source: <https://www.aptologia.com/us/studies/occupations/37115>
+- [What People Do for Work in ZIP Code 37849 (Powell, TN)](occupations-37849.md) — source: <https://www.aptologia.com/us/studies/occupations/37849>
+- [What People Do for Work in ZIP Code 38654 (Olive Branch, MS)](occupations-38654.md) — source: <https://www.aptologia.com/us/studies/occupations/38654>
+- [What People Do for Work in ZIP Code 39305 (Meridian, MS)](occupations-39305.md) — source: <https://www.aptologia.com/us/studies/occupations/39305>
+- [What People Do for Work in ZIP Code 39773 (West Point, MS)](occupations-39773.md) — source: <https://www.aptologia.com/us/studies/occupations/39773>
+- [What People Do for Work in ZIP Code 40403 (Berea, KY)](occupations-40403.md) — source: <https://www.aptologia.com/us/studies/occupations/40403>
+- [What People Do for Work in ZIP Code 42141 (Glasgow, KY)](occupations-42141.md) — source: <https://www.aptologia.com/us/studies/occupations/42141>
+- [What People Do for Work in ZIP Code 43551 (Perrysburg, OH)](occupations-43551.md) — source: <https://www.aptologia.com/us/studies/occupations/43551>
+- [What People Do for Work in ZIP Code 45044 (Middletown, OH)](occupations-45044.md) — source: <https://www.aptologia.com/us/studies/occupations/45044>
+- [What People Do for Work in ZIP Code 46205 (Indianapolis, IN)](occupations-46205.md) — source: <https://www.aptologia.com/us/studies/occupations/46205>
+- [What People Do for Work in ZIP Code 46825 (Fort Wayne, IN)](occupations-46825.md) — source: <https://www.aptologia.com/us/studies/occupations/46825>
+- [What People Do for Work in ZIP Code 48104 (Ann Arbor, MI)](occupations-48104.md) — source: <https://www.aptologia.com/us/studies/occupations/48104>
+- [What People Do for Work in ZIP Code 48439 (Grand Blanc, MI)](occupations-48439.md) — source: <https://www.aptologia.com/us/studies/occupations/48439>
+- [What People Do for Work in ZIP Code 50014 (Ames, IA)](occupations-50014.md) — source: <https://www.aptologia.com/us/studies/occupations/50014>
+- [What People Do for Work in ZIP Code 50701 (Waterloo, IA)](occupations-50701.md) — source: <https://www.aptologia.com/us/studies/occupations/50701>
+- [What People Do for Work in ZIP Code 52761 (Muscatine, IA)](occupations-52761.md) — source: <https://www.aptologia.com/us/studies/occupations/52761>
+- [What People Do for Work in ZIP Code 53221 (Milwaukee, WI)](occupations-53221.md) — source: <https://www.aptologia.com/us/studies/occupations/53221>
+- [What People Do for Work in ZIP Code 54701 (Eau Claire, WI)](occupations-54701.md) — source: <https://www.aptologia.com/us/studies/occupations/54701>
+- [What People Do for Work in ZIP Code 55122 (Saint Paul, MN)](occupations-55122.md) — source: <https://www.aptologia.com/us/studies/occupations/55122>
+- [What People Do for Work in ZIP Code 55432 (Minneapolis, MN)](occupations-55432.md) — source: <https://www.aptologia.com/us/studies/occupations/55432>
+- [What People Do for Work in ZIP Code 57042 (Madison, SD)](occupations-57042.md) — source: <https://www.aptologia.com/us/studies/occupations/57042>
+- [What People Do for Work in ZIP Code 57451 (Ipswich, SD)](occupations-57451.md) — source: <https://www.aptologia.com/us/studies/occupations/57451>
+- [What People Do for Work in ZIP Code 58053 (Lidgerwood, ND)](occupations-58053.md) — source: <https://www.aptologia.com/us/studies/occupations/58053>
+- [What People Do for Work in ZIP Code 58433 (Edgeley, ND)](occupations-58433.md) — source: <https://www.aptologia.com/us/studies/occupations/58433>
+- [What People Do for Work in ZIP Code 58854 (Watford City, ND)](occupations-58854.md) — source: <https://www.aptologia.com/us/studies/occupations/58854>
+- [What People Do for Work in ZIP Code 59602 (Helena, MT)](occupations-59602.md) — source: <https://www.aptologia.com/us/studies/occupations/59602>
+- [What People Do for Work in ZIP Code 59875 (Victor, MT)](occupations-59875.md) — source: <https://www.aptologia.com/us/studies/occupations/59875>
+- [What People Do for Work in ZIP Code 60462 (Orland Park, IL)](occupations-60462.md) — source: <https://www.aptologia.com/us/studies/occupations/60462>
+- [What People Do for Work in ZIP Code 60644 (Chicago, IL)](occupations-60644.md) — source: <https://www.aptologia.com/us/studies/occupations/60644>
+- [What People Do for Work in ZIP Code 63128 (Saint Louis, MO)](occupations-63128.md) — source: <https://www.aptologia.com/us/studies/occupations/63128>
+- [What People Do for Work in ZIP Code 64152 (Kansas City, MO)](occupations-64152.md) — source: <https://www.aptologia.com/us/studies/occupations/64152>
+- [What People Do for Work in ZIP Code 66101 (Kansas City, KS)](occupations-66101.md) — source: <https://www.aptologia.com/us/studies/occupations/66101>
+- [What People Do for Work in ZIP Code 67037 (Derby, KS)](occupations-67037.md) — source: <https://www.aptologia.com/us/studies/occupations/67037>
+- [What People Do for Work in ZIP Code 68022 (Elkhorn, NE)](occupations-68022.md) — source: <https://www.aptologia.com/us/studies/occupations/68022>
+- [What People Do for Work in ZIP Code 68154 (Omaha, NE)](occupations-68154.md) — source: <https://www.aptologia.com/us/studies/occupations/68154>
+- [What People Do for Work in ZIP Code 69162 (Sidney, NE)](occupations-69162.md) — source: <https://www.aptologia.com/us/studies/occupations/69162>
+- [What People Do for Work in ZIP Code 70458 (Slidell, LA)](occupations-70458.md) — source: <https://www.aptologia.com/us/studies/occupations/70458>
+- [What People Do for Work in ZIP Code 71107 (Shreveport, LA)](occupations-71107.md) — source: <https://www.aptologia.com/us/studies/occupations/71107>
+- [What People Do for Work in ZIP Code 72076 (Jacksonville, AR)](occupations-72076.md) — source: <https://www.aptologia.com/us/studies/occupations/72076>
+- [What People Do for Work in ZIP Code 72712 (Bentonville, AR)](occupations-72712.md) — source: <https://www.aptologia.com/us/studies/occupations/72712>
+- [What People Do for Work in ZIP Code 73099 (Yukon, OK)](occupations-73099.md) — source: <https://www.aptologia.com/us/studies/occupations/73099>
+- [What People Do for Work in ZIP Code 74037 (Jenks, OK)](occupations-74037.md) — source: <https://www.aptologia.com/us/studies/occupations/74037>
+- [What People Do for Work in ZIP Code 75068 (Little Elm, TX)](occupations-75068.md) — source: <https://www.aptologia.com/us/studies/occupations/75068>
+- [What People Do for Work in ZIP Code 77479 (Sugar Land, TX)](occupations-77479.md) — source: <https://www.aptologia.com/us/studies/occupations/77479>
+- [What People Do for Work in ZIP Code 79938 (El Paso, TX)](occupations-79938.md) — source: <https://www.aptologia.com/us/studies/occupations/79938>
+- [What People Do for Work in ZIP Code 80221 (Denver, CO)](occupations-80221.md) — source: <https://www.aptologia.com/us/studies/occupations/80221>
+- [What People Do for Work in ZIP Code 80918 (Colorado Springs, CO)](occupations-80918.md) — source: <https://www.aptologia.com/us/studies/occupations/80918>
+- [What People Do for Work in ZIP Code 82636 (Evansville, WY)](occupations-82636.md) — source: <https://www.aptologia.com/us/studies/occupations/82636>
+- [What People Do for Work in ZIP Code 83204 (Pocatello, ID)](occupations-83204.md) — source: <https://www.aptologia.com/us/studies/occupations/83204>
+- [What People Do for Work in ZIP Code 83617 (Emmett, ID)](occupations-83617.md) — source: <https://www.aptologia.com/us/studies/occupations/83617>
+- [What People Do for Work in ZIP Code 83856 (Priest River, ID)](occupations-83856.md) — source: <https://www.aptologia.com/us/studies/occupations/83856>
+- [What People Do for Work in ZIP Code 84088 (West Jordan, UT)](occupations-84088.md) — source: <https://www.aptologia.com/us/studies/occupations/84088>
+- [What People Do for Work in ZIP Code 84414 (Ogden, UT)](occupations-84414.md) — source: <https://www.aptologia.com/us/studies/occupations/84414>
+- [What People Do for Work in ZIP Code 85142 (Queen Creek, AZ)](occupations-85142.md) — source: <https://www.aptologia.com/us/studies/occupations/85142>
+- [What People Do for Work in ZIP Code 85340 (Litchfield Park, AZ)](occupations-85340.md) — source: <https://www.aptologia.com/us/studies/occupations/85340>
+- [What People Do for Work in ZIP Code 87106 (Albuquerque, NM)](occupations-87106.md) — source: <https://www.aptologia.com/us/studies/occupations/87106>
+- [What People Do for Work in ZIP Code 87557 (Ranchos De Taos, NM)](occupations-87557.md) — source: <https://www.aptologia.com/us/studies/occupations/87557>
+- [What People Do for Work in ZIP Code 89027 (Mesquite, NV)](occupations-89027.md) — source: <https://www.aptologia.com/us/studies/occupations/89027>
+- [What People Do for Work in ZIP Code 89141 (Las Vegas, NV)](occupations-89141.md) — source: <https://www.aptologia.com/us/studies/occupations/89141>
+- [What People Do for Work in ZIP Code 89801 (Elko, NV)](occupations-89801.md) — source: <https://www.aptologia.com/us/studies/occupations/89801>
+- [What People Do for Work in ZIP Code 92509 (Riverside, CA)](occupations-92509.md) — source: <https://www.aptologia.com/us/studies/occupations/92509>
+- [What People Do for Work in ZIP Code 95020 (Gilroy, CA)](occupations-95020.md) — source: <https://www.aptologia.com/us/studies/occupations/95020>
+- [What People Do for Work in ZIP Code 96744 (Kaneohe, HI)](occupations-96744.md) — source: <https://www.aptologia.com/us/studies/occupations/96744>
+- [What People Do for Work in ZIP Code 96813 (Honolulu, HI)](occupations-96813.md) — source: <https://www.aptologia.com/us/studies/occupations/96813>
+- [What People Do for Work in ZIP Code 97203 (Portland, OR)](occupations-97203.md) — source: <https://www.aptologia.com/us/studies/occupations/97203>
+- [What People Do for Work in ZIP Code 97405 (Eugene, OR)](occupations-97405.md) — source: <https://www.aptologia.com/us/studies/occupations/97405>
+- [What People Do for Work in ZIP Code 98052 (Redmond, WA)](occupations-98052.md) — source: <https://www.aptologia.com/us/studies/occupations/98052>
+- [What People Do for Work in ZIP Code 98445 (Tacoma, WA)](occupations-98445.md) — source: <https://www.aptologia.com/us/studies/occupations/98445>
+- [What People Do for Work in ZIP Code 99516 (Anchorage, AK)](occupations-99516.md) — source: <https://www.aptologia.com/us/studies/occupations/99516>
+- [What People Do for Work in ZIP Code 99712 (Fairbanks, AK)](occupations-99712.md) — source: <https://www.aptologia.com/us/studies/occupations/99712>
+- [What People Do for Work in Adair County, OK: 29.6% In Management and Science](occupations-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/adair-county-ok>
+- [What People Do for Work in Albany, GA: 32.7% In Management and Science](occupations-albany-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/albany-ga>
+- [What People Do for Work in Allen Park, MI: 42.0% In Management and Science](occupations-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/allen-park-mi>
+- [What People Do for Work in Anderson County, SC](occupations-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/anderson-county-sc>
+- [What People Do for Work in Aransas County, TX: 41.2% In Management and Science](occupations-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/aransas-county-tx>
+- [What People Do for Work in Asheville, NC: 49.5% In Management and Science](occupations-asheville-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/asheville-nc>
+- [What People Do for Work in Audrain County, MO: 31.1% In Management and Science](occupations-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/audrain-county-mo>
+- [What People Do for Work in Baker County, FL: 35.2% In Management and Science](occupations-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/baker-county-fl>
+- [What People Do for Work in Barren County, KY: 30.1% In Management and Science](occupations-barren-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/barren-county-ky>
+- [What People Do for Work in Baylor County, TX: 43.0% In Management and Science](occupations-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/baylor-county-tx>
+- [What People Do for Work in Bel Air South, MD: 55.6% In Management and Science](occupations-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/occupations/bel-air-south-md>
+- [What People Do for Work in Bensley, VA: 19.4% In Management and Science](occupations-bensley-va.md) — source: <https://www.aptologia.com/us/studies/occupations/bensley-va>
+- [What People Do for Work in Bertie County, NC: 33.6% In Management and Science](occupations-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/bertie-county-nc>
+- [What People Do for Work in Bixby, OK: 48.7% In Management and Science](occupations-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/bixby-ok>
+- [What People Do for Work in Blytheville, AR: 26.8% In Management and Science](occupations-blytheville-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/blytheville-ar>
+- [What People Do for Work in Bossier Parish, LA: 41.9% In Management and Science](occupations-bossier-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/bossier-parish-la>
+- [What People Do for Work in Branch County, MI: 27.3% In Management and Science](occupations-branch-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/branch-county-mi>
+- [What People Do for Work in Bristol, NH: 38.7% In Management and Science](occupations-bristol-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-nh>
+- [What People Do for Work in Brown County, OH: 32.0% In Management and Science](occupations-brown-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/brown-county-oh>
+- [What People Do for Work in Buhl, ID: 24.5% In Management and Science](occupations-buhl-id.md) — source: <https://www.aptologia.com/us/studies/occupations/buhl-id>
+- [What People Do for Work in Butler County, PA: 45.3% In Management and Science](occupations-butler-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/butler-county-pa>
+- [What People Do for Work in Calhoun County, SC: 35.4% In Management and Science](occupations-calhoun-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/calhoun-county-sc>
+- [What People Do for Work in Cannon County, TN: 37.7% In Management and Science](occupations-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/cannon-county-tn>
+- [What People Do for Work in Carrboro, NC: 69.2% In Management and Science](occupations-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/carrboro-nc>
+- [What People Do for Work in Casas Adobes, AZ: 51.4% In Management and Science](occupations-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/occupations/casas-adobes-az>
+- [What People Do for Work in Cedar City, UT: 35.6% In Management and Science](occupations-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/cedar-city-ut>
+- [What People Do for Work in Chanhassen, MN: 57.7% In Management and Science](occupations-chanhassen-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/chanhassen-mn>
+- [What People Do for Work in Cheatham County, TN](occupations-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/cheatham-county-tn>
+- [What People Do for Work in Cheswold, DE: 37.1% In Management and Science](occupations-cheswold-de.md) — source: <https://www.aptologia.com/us/studies/occupations/cheswold-de>
+- [What People Do for Work in Chugach Census Area, AK](occupations-chugach-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/chugach-census-area-ak>
+- [What People Do for Work in Clarke County, MS: 28.0% In Management and Science](occupations-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/clarke-county-ms>
+- [What People Do for Work in Clearfield County, PA](occupations-clearfield-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/clearfield-county-pa>
+- [What People Do for Work in Clive, IA: 57.8% In Management and Science](occupations-clive-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/clive-ia>
+- [What People Do for Work in Collegedale, TN: 48.8% In Management and Science](occupations-collegedale-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/collegedale-tn>
+- [What People Do for Work in Columbus, MT: 24.9% In Management and Science](occupations-columbus-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-mt>
+- [What People Do for Work in Coon Rapids, MN: 36.4% In Management and Science](occupations-coon-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/coon-rapids-mn>
+- [What People Do for Work in Cottonwood County, MN](occupations-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/cottonwood-county-mn>
+- [What People Do for Work in Crete, NE: 29.6% In Management and Science](occupations-crete-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/crete-ne>
+- [What People Do for Work in Cumberland County, NC](occupations-cumberland-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-county-nc>
+- [What People Do for Work in Dallas County, AL: 26.9% In Management and Science](occupations-dallas-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/dallas-county-al>
+- [What People Do for Work in Daviess County, MO: 31.5% In Management and Science](occupations-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/daviess-county-mo>
+- [What People Do for Work in Deer Lodge County, MT](occupations-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/deer-lodge-county-mt>
+- [What People Do for Work in Dent County, MO: 30.7% In Management and Science](occupations-dent-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/dent-county-mo>
+- [What People Do for Work in Dickinson County, KS](occupations-dickinson-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/dickinson-county-ks>
+- [What People Do for Work in Douglas County, CO: 58.9% In Management and Science](occupations-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-co>
+- [What People Do for Work in Dulce, NM: 35.8% In Management and Science](occupations-dulce-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/dulce-nm>
+- [What People Do for Work in Earlimart, CA: 8.7% In Management and Science](occupations-earlimart-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/earlimart-ca>
+- [What People Do for Work in Easton, PA: 32.6% In Management and Science](occupations-easton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/easton-pa>
+- [What People Do for Work in El Mirage, AZ: 28.4% In Management and Science](occupations-el-mirage-az.md) — source: <https://www.aptologia.com/us/studies/occupations/el-mirage-az>
+- [What People Do for Work in Ellis County, OK: 29.1% In Management and Science](occupations-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/ellis-county-ok>
+- [What People Do for Work in Erie, CO: 63.9% In Management and Science](occupations-erie-co.md) — source: <https://www.aptologia.com/us/studies/occupations/erie-co>
+- [What People Do for Work in Evanston, IL: 65.3% In Management and Science](occupations-evanston-il.md) — source: <https://www.aptologia.com/us/studies/occupations/evanston-il>
+- [What People Do for Work in Fairview, OR: 29.4% In Management and Science](occupations-fairview-or.md) — source: <https://www.aptologia.com/us/studies/occupations/fairview-or>
+- [What People Do for Work in Fayette County, KY: 47.4% In Management and Science](occupations-fayette-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-ky>
+- [What People Do for Work in Flathead County, MT](occupations-flathead-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/flathead-county-mt>
+- [What People Do for Work in Forest Hills, MI: 64.5% In Management and Science](occupations-forest-hills-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-hills-mi>
+- [What People Do for Work in Fortuna Foothills, AZ](occupations-fortuna-foothills-az.md) — source: <https://www.aptologia.com/us/studies/occupations/fortuna-foothills-az>
+- [What People Do for Work in Franklin County, OH](occupations-franklin-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-oh>
+- [What People Do for Work in French Island, WI: 22.1% In Management and Science](occupations-french-island-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/french-island-wi>
+- [What People Do for Work in Gallatin County, IL](occupations-gallatin-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/gallatin-county-il>
+- [What People Do for Work in Garrett, IN: 19.1% In Management and Science](occupations-garrett-in.md) — source: <https://www.aptologia.com/us/studies/occupations/garrett-in>
+- [What People Do for Work in Gilchrist County, FL](occupations-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/gilchrist-county-fl>
+- [What People Do for Work in Glenpool, OK: 41.2% In Management and Science](occupations-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/glenpool-ok>
+- [What People Do for Work in Gosper County, NE: 38.6% In Management and Science](occupations-gosper-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/gosper-county-ne>
+- [What People Do for Work in Grant County, IN: 33.5% In Management and Science](occupations-grant-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-in>
+- [What People Do for Work in Green Acres, CA: 5.6% In Management and Science](occupations-green-acres-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/green-acres-ca>
+- [What People Do for Work in Greenville CDP (Westchester County), NY](occupations-greenville-cdp-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/greenville-cdp-westchester-county-ny>
+- [What People Do for Work in Grundy County, IL: 33.9% In Management and Science](occupations-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/grundy-county-il>
+- [What People Do for Work in Hall County, TX: 37.2% In Management and Science](occupations-hall-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hall-county-tx>
+- [What People Do for Work in Hancock County, KY: 24.5% In Management and Science](occupations-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hancock-county-ky>
+- [What People Do for Work in Harmon County, OK: 39.8% In Management and Science](occupations-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/harmon-county-ok>
+- [What People Do for Work in Haskell County, KS: 30.8% In Management and Science](occupations-haskell-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/haskell-county-ks>
+- [What People Do for Work in Heard County, GA: 34.9% In Management and Science](occupations-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/heard-county-ga>
+- [What People Do for Work in Henry County, MO: 32.7% In Management and Science](occupations-henry-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-mo>
+- [What People Do for Work in Highlands Ranch, CO](occupations-highlands-ranch-co.md) — source: <https://www.aptologia.com/us/studies/occupations/highlands-ranch-co>
+- [What People Do for Work in Holly Springs, NC: 65.8% In Management and Science](occupations-holly-springs-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/holly-springs-nc>
+- [What People Do for Work in Horry County, SC: 35.3% In Management and Science](occupations-horry-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/horry-county-sc>
+- [What People Do for Work in Hughes County, SD: 48.2% In Management and Science](occupations-hughes-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/hughes-county-sd>
+- [What People Do for Work in Hyde Park, UT: 57.5% In Management and Science](occupations-hyde-park-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/hyde-park-ut>
+- [What People Do for Work in Ionia County, MI: 32.0% In Management and Science](occupations-ionia-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/ionia-county-mi>
+- [What People Do for Work in Jackson County, GA: 40.3% In Management and Science](occupations-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-ga>
+- [What People Do for Work in Jasper, AL: 37.1% In Management and Science](occupations-jasper-al.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-al>
+- [What People Do for Work in Jefferson County, WA](occupations-jefferson-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-wa>
+- [What People Do for Work in Johnson County, TX: 34.0% In Management and Science](occupations-johnson-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-tx>
+- [What People Do for Work in Kalamazoo County, MI](occupations-kalamazoo-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/kalamazoo-county-mi>
+- [What People Do for Work in Keizer, OR: 38.7% In Management and Science](occupations-keizer-or.md) — source: <https://www.aptologia.com/us/studies/occupations/keizer-or>
+- [What People Do for Work in Kerr County, TX: 36.5% In Management and Science](occupations-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/kerr-county-tx>
+- [What People Do for Work in Kingston, PA: 41.9% In Management and Science](occupations-kingston-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/kingston-pa>
+- [What People Do for Work in Knoxville, IA: 35.4% In Management and Science](occupations-knoxville-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/knoxville-ia>
+- [What People Do for Work in Lafayette, CO: 59.7% In Management and Science](occupations-lafayette-co.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-co>
+- [What People Do for Work in Lake Murray of Richland, SC](occupations-lake-murray-of-richland-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-murray-of-richland-sc>
