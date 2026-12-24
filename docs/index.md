@@ -4454,3 +4454,301 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Industries People Work In in ZIP Code 99508 (Anchorage, AK)](industries-people-work-in-99508.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99508>
 - [Industries People Work In in ZIP Code 99705 (North Pole, AK)](industries-people-work-in-99705.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99705>
 - [Industries People Work In in Adair County, OK: 26.6% In Education and Health](industries-people-work-in-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/adair-county-ok>
+- [Industries People Work In in Alamosa County, CO: 32.8% In Education and Health](industries-people-work-in-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/alamosa-county-co>
+- [Industries People Work In in Allen County, KS: 27.5% In Education and Health](industries-people-work-in-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/allen-county-ks>
+- [Industries People Work In in Anchorage Municipality, AK](industries-people-work-in-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/anchorage-municipality-ak>
+- [Industries People Work In in Apple Valley, MN: 24.4% In Education and Health](industries-people-work-in-apple-valley-mn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/apple-valley-mn>
+- [Industries People Work In in Arvada, CO: 20.0% In Education and Health](industries-people-work-in-arvada-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/arvada-co>
+- [Industries People Work In in Atoka County, OK: 21.7% In Education and Health](industries-people-work-in-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/atoka-county-ok>
+- [Industries People Work In in Baca County, CO: 28.9% In Education and Health](industries-people-work-in-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/baca-county-co>
+- [Industries People Work In in Barbour County, WV: 26.9% In Education and Health](industries-people-work-in-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/barbour-county-wv>
+- [Industries People Work In in Baxter County, AR: 22.7% In Education and Health](industries-people-work-in-baxter-county-ar.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/baxter-county-ar>
+- [Industries People Work In in Bedford County, VA: 25.7% In Education and Health](industries-people-work-in-bedford-county-va.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/bedford-county-va>
+- [Industries People Work In in Benewah County, ID: 18.4% In Education and Health](industries-people-work-in-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/benewah-county-id>
+- [Industries People Work In in Berrien County, GA: 20.4% In Education and Health](industries-people-work-in-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/berrien-county-ga>
+- [Industries People Work In in Birmingham, AL: 26.3% In Education and Health](industries-people-work-in-birmingham-al.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/birmingham-al>
+- [Industries People Work In in Blount County, AL: 20.1% In Education and Health](industries-people-work-in-blount-county-al.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/blount-county-al>
+- [Industries People Work In in Boone County, KY: 20.2% In Education and Health](industries-people-work-in-boone-county-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/boone-county-ky>
+- [Industries People Work In in Boyle County, KY: 26.0% In Education and Health](industries-people-work-in-boyle-county-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/boyle-county-ky>
+- [Industries People Work In in Bridgeton, NJ: 15.0% In Education and Health](industries-people-work-in-bridgeton-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/bridgeton-nj>
+- [Industries People Work In in Brooklyn Park, MN: 25.4% In Education and Health](industries-people-work-in-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/brooklyn-park-mn>
+- [Industries People Work In in Buchanan, MI: 9.1% In Education and Health](industries-people-work-in-buchanan-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/buchanan-mi>
+- [Industries People Work In in Burlington County, NJ](industries-people-work-in-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/burlington-county-nj>
+- [Industries People Work In in Caddo County, OK: 19.0% In Education and Health](industries-people-work-in-caddo-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/caddo-county-ok>
+- [Industries People Work In in Camas, WA: 24.0% In Education and Health](industries-people-work-in-camas-wa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/camas-wa>
+- [Industries People Work In in Cape May County, NJ](industries-people-work-in-cape-may-county-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cape-may-county-nj>
+- [Industries People Work In in Carroll County, OH: 21.8% In Education and Health](industries-people-work-in-carroll-county-oh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/carroll-county-oh>
+- [Industries People Work In in Cass County, TX: 24.7% In Education and Health](industries-people-work-in-cass-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cass-county-tx>
+- [Industries People Work In in Centennial, CO: 24.4% In Education and Health](industries-people-work-in-centennial-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/centennial-co>
+- [Industries People Work In in Chariton County, MO](industries-people-work-in-chariton-county-mo.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/chariton-county-mo>
+- [Industries People Work In in Chelsea, MA: 21.4% In Education and Health](industries-people-work-in-chelsea-ma.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/chelsea-ma>
+- [Industries People Work In in Cheyenne, WY: 23.2% In Education and Health](industries-people-work-in-cheyenne-wy.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cheyenne-wy>
+- [Industries People Work In in Cimarron County, OK: 6.4% In Education and Health](industries-people-work-in-cimarron-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cimarron-county-ok>
+- [Industries People Work In in Clarke County, VA: 18.6% In Education and Health](industries-people-work-in-clarke-county-va.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/clarke-county-va>
+- [Industries People Work In in Clearfield, UT: 21.4% In Education and Health](industries-people-work-in-clearfield-ut.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/clearfield-ut>
+- [Industries People Work In in Clinton, MS: 32.3% In Education and Health](industries-people-work-in-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/clinton-ms>
+- [Industries People Work In in College, AK: 33.6% In Education and Health](industries-people-work-in-college-ak.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/college-ak>
+- [Industries People Work In in Columbia, SC: 27.5% In Education and Health](industries-people-work-in-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/columbia-sc>
+- [Industries People Work In in Conway County, AR: 24.0% In Education and Health](industries-people-work-in-conway-county-ar.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/conway-county-ar>
+- [Industries People Work In in Cos Cob, CT: 17.9% In Education and Health](industries-people-work-in-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cos-cob-ct>
+- [Industries People Work In in Crawford County, MO](industries-people-work-in-crawford-county-mo.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/crawford-county-mo>
+- [Industries People Work In in Cullman, AL: 19.6% In Education and Health](industries-people-work-in-cullman-al.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/cullman-al>
+- [Industries People Work In in David City, NE: 29.7% In Education and Health](industries-people-work-in-david-city-ne.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/david-city-ne>
+- [Industries People Work In in Decatur County, IA: 30.7% In Education and Health](industries-people-work-in-decatur-county-ia.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/decatur-county-ia>
+- [Industries People Work In in Deltona, FL: 22.3% In Education and Health](industries-people-work-in-deltona-fl.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/deltona-fl>
+- [Industries People Work In in DeWitt County, TX: 26.8% In Education and Health](industries-people-work-in-dewitt-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/dewitt-county-tx>
+- [Industries People Work In in Dorchester County, MD](industries-people-work-in-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/dorchester-county-md>
+- [Industries People Work In in Dubois County, IN: 16.5% In Education and Health](industries-people-work-in-dubois-county-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/dubois-county-in>
+- [Industries People Work In in Eagle Mountain, UT: 23.7% In Education and Health](industries-people-work-in-eagle-mountain-ut.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/eagle-mountain-ut>
+- [Industries People Work In in Eaton County, MI: 21.7% In Education and Health](industries-people-work-in-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/eaton-county-mi>
+- [Industries People Work In in El Jebel, CO: 10.5% In Education and Health](industries-people-work-in-el-jebel-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/el-jebel-co>
+- [Industries People Work In in Ellis County, KS: 33.6% In Education and Health](industries-people-work-in-ellis-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ellis-county-ks>
+- [Industries People Work In in Ephraim, UT: 41.3% In Education and Health](industries-people-work-in-ephraim-ut.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ephraim-ut>
+- [Industries People Work In in Fairfield, OH: 22.3% In Education and Health](industries-people-work-in-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/fairfield-oh>
+- [Industries People Work In in Faulkner County, AR](industries-people-work-in-faulkner-county-ar.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/faulkner-county-ar>
+- [Industries People Work In in Fitchburg, WI: 23.9% In Education and Health](industries-people-work-in-fitchburg-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/fitchburg-wi>
+- [Industries People Work In in Fontana, CA: 19.5% In Education and Health](industries-people-work-in-fontana-ca.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/fontana-ca>
+- [Industries People Work In in Fort Mohave, AZ: 21.9% In Education and Health](industries-people-work-in-fort-mohave-az.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/fort-mohave-az>
+- [Industries People Work In in Franklin County, KS](industries-people-work-in-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/franklin-county-ks>
+- [Industries People Work In in Fremont, CA: 17.7% In Education and Health](industries-people-work-in-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/fremont-ca>
+- [Industries People Work In in Gaines County, TX: 15.0% In Education and Health](industries-people-work-in-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/gaines-county-tx>
+- [Industries People Work In in Garfield, NJ: 21.8% In Education and Health](industries-people-work-in-garfield-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/garfield-nj>
+- [Industries People Work In in Germantown, MD: 23.9% In Education and Health](industries-people-work-in-germantown-md.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/germantown-md>
+- [Industries People Work In in Glendale Heights, IL](industries-people-work-in-glendale-heights-il.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/glendale-heights-il>
+- [Industries People Work In in Goodlettsville, TN: 22.7% In Education and Health](industries-people-work-in-goodlettsville-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/goodlettsville-tn>
+- [Industries People Work In in Granger, IN: 33.9% In Education and Health](industries-people-work-in-granger-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/granger-in>
+- [Industries People Work In in Greater Bridgeport Planning Region, CT](industries-people-work-in-greater-bridgeport-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/greater-bridgeport-planning-region-ct>
+- [Industries People Work In in Greensville County, VA](industries-people-work-in-greensville-county-va.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/greensville-county-va>
+- [Industries People Work In in Grundy County, IA: 28.0% In Education and Health](industries-people-work-in-grundy-county-ia.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/grundy-county-ia>
+- [Industries People Work In in Hall County, NE: 18.9% In Education and Health](industries-people-work-in-hall-county-ne.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hall-county-ne>
+- [Industries People Work In in Hancock County, GA: 22.2% In Education and Health](industries-people-work-in-hancock-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hancock-county-ga>
+- [Industries People Work In in Hardy County, WV: 18.3% In Education and Health](industries-people-work-in-hardy-county-wv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hardy-county-wv>
+- [Industries People Work In in Hartford, WI: 17.9% In Education and Health](industries-people-work-in-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hartford-wi>
+- [Industries People Work In in Haywood County, TN: 23.8% In Education and Health](industries-people-work-in-haywood-county-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/haywood-county-tn>
+- [Industries People Work In in Henniker, NH: 14.0% In Education and Health](industries-people-work-in-henniker-nh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/henniker-nh>
+- [Industries People Work In in Hidalgo County, TX: 27.4% In Education and Health](industries-people-work-in-hidalgo-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hidalgo-county-tx>
+- [Industries People Work In in Hinton, OK: 12.7% In Education and Health](industries-people-work-in-hinton-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/hinton-ok>
+- [Industries People Work In in Honolulu County, HI](industries-people-work-in-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/honolulu-county-hi>
+- [Industries People Work In in Houston County, TN: 16.3% In Education and Health](industries-people-work-in-houston-county-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/houston-county-tn>
+- [Industries People Work In in Huntingdon, TN: 36.4% In Education and Health](industries-people-work-in-huntingdon-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/huntingdon-tn>
+- [Industries People Work In in Indian Hills, NV: 16.5% In Education and Health](industries-people-work-in-indian-hills-nv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/indian-hills-nv>
+- [Industries People Work In in Irwin County, GA: 25.4% In Education and Health](industries-people-work-in-irwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/irwin-county-ga>
+- [Industries People Work In in Jackson, MI: 24.8% In Education and Health](industries-people-work-in-jackson-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/jackson-mi>
+- [Industries People Work In in Jefferson County, GA](industries-people-work-in-jefferson-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/jefferson-county-ga>
+- [Industries People Work In in Jersey County, IL: 25.1% In Education and Health](industries-people-work-in-jersey-county-il.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/jersey-county-il>
+- [Industries People Work In in Jonesboro, LA: 15.9% In Education and Health](industries-people-work-in-jonesboro-la.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/jonesboro-la>
+- [Industries People Work In in Kapaa, HI: 21.9% In Education and Health](industries-people-work-in-kapaa-hi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/kapaa-hi>
+- [Industries People Work In in Kenosha County, WI: 21.8% In Education and Health](industries-people-work-in-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/kenosha-county-wi>
+- [Industries People Work In in Kimball County, NE: 16.1% In Education and Health](industries-people-work-in-kimball-county-ne.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/kimball-county-ne>
+- [Industries People Work In in Kiryas Joel, NY: 32.3% In Education and Health](industries-people-work-in-kiryas-joel-ny.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/kiryas-joel-ny>
+- [Industries People Work In in Kotzebue, AK: 35.3% In Education and Health](industries-people-work-in-kotzebue-ak.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/kotzebue-ak>
+- [Industries People Work In in Lafayette County, WI](industries-people-work-in-lafayette-county-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lafayette-county-wi>
+- [Industries People Work In in Lake Oswego, OR: 26.3% In Education and Health](industries-people-work-in-lake-oswego-or.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lake-oswego-or>
+- [Industries People Work In in Landisville, PA: 47.5% In Education and Health](industries-people-work-in-landisville-pa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/landisville-pa>
+- [Industries People Work In in Lauderhill, FL: 24.8% In Education and Health](industries-people-work-in-lauderhill-fl.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lauderhill-fl>
+- [Industries People Work In in Lead, SD: 11.8% In Education and Health](industries-people-work-in-lead-sd.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lead-sd>
+- [Industries People Work In in Leland, NC: 24.1% In Education and Health](industries-people-work-in-leland-nc.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/leland-nc>
+- [Industries People Work In in Lexington County, SC](industries-people-work-in-lexington-county-sc.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lexington-county-sc>
+- [Industries People Work In in Lincoln County, NV: 18.9% In Education and Health](industries-people-work-in-lincoln-county-nv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lincoln-county-nv>
+- [Industries People Work In in Littleton, NH: 24.1% In Education and Health](industries-people-work-in-littleton-nh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/littleton-nh>
+- [Industries People Work In in Long Beach, NY: 37.0% In Education and Health](industries-people-work-in-long-beach-ny.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/long-beach-ny>
+- [Industries People Work In in Lubbock County, TX: 29.7% In Education and Health](industries-people-work-in-lubbock-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/lubbock-county-tx>
+- [Industries People Work In in Macon County, TN: 18.9% In Education and Health](industries-people-work-in-macon-county-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/macon-county-tn>
+- [Industries People Work In in Magoffin County, KY](industries-people-work-in-magoffin-county-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/magoffin-county-ky>
+- [Industries People Work In in Manitowoc, WI: 18.3% In Education and Health](industries-people-work-in-manitowoc-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/manitowoc-wi>
+- [Industries People Work In in Marion County, OH: 23.8% In Education and Health](industries-people-work-in-marion-county-oh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/marion-county-oh>
+- [Industries People Work In in Martin County, MN: 23.2% In Education and Health](industries-people-work-in-martin-county-mn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/martin-county-mn>
+- [Industries People Work In in Maverick County, TX](industries-people-work-in-maverick-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/maverick-county-tx>
+- [Industries People Work In in McKinley, PA: 45.6% In Education and Health](industries-people-work-in-mckinley-pa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/mckinley-pa>
+- [Industries People Work In in Medina County, TX: 23.4% In Education and Health](industries-people-work-in-medina-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/medina-county-tx>
+- [Industries People Work In in Meriden, CT: 27.7% In Education and Health](industries-people-work-in-meriden-ct.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/meriden-ct>
+- [Industries People Work In in Middleton, WI: 30.2% In Education and Health](industries-people-work-in-middleton-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/middleton-wi>
+- [Industries People Work In in Millington, TN: 26.7% In Education and Health](industries-people-work-in-millington-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/millington-tn>
+- [Industries People Work In in Missaukee County, MI](industries-people-work-in-missaukee-county-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/missaukee-county-mi>
+- [Industries People Work In in Monroe County, FL: 15.4% In Education and Health](industries-people-work-in-monroe-county-fl.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/monroe-county-fl>
+- [Industries People Work In in Montgomery County, IN](industries-people-work-in-montgomery-county-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/montgomery-county-in>
+- [Industries People Work In in Moreno Valley, CA: 19.5% In Education and Health](industries-people-work-in-moreno-valley-ca.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/moreno-valley-ca>
+- [Industries People Work In in Motley County, TX: 27.9% In Education and Health](industries-people-work-in-motley-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/motley-county-tx>
+- [Industries People Work In in Murray County, OK: 19.7% In Education and Health](industries-people-work-in-murray-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/murray-county-ok>
+- [Industries People Work In in National Harbor, MD](industries-people-work-in-national-harbor-md.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/national-harbor-md>
+- [Industries People Work In in New Castle, PA: 27.1% In Education and Health](industries-people-work-in-new-castle-pa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/new-castle-pa>
+- [Industries People Work In in Newnan, GA: 21.8% In Education and Health](industries-people-work-in-newnan-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/newnan-ga>
+- [Industries People Work In in Noble, OK: 30.5% In Education and Health](industries-people-work-in-noble-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/noble-ok>
+- [Industries People Work In in North Myrtle Beach, SC](industries-people-work-in-north-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/north-myrtle-beach-sc>
+- [Industries People Work In in Northumberland County, VA](industries-people-work-in-northumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/northumberland-county-va>
+- [Industries People Work In in Oak Ridge, TN: 19.7% In Education and Health](industries-people-work-in-oak-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/oak-ridge-tn>
+- [Industries People Work In in Ogemaw County, MI: 25.5% In Education and Health](industries-people-work-in-ogemaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ogemaw-county-mi>
+- [Industries People Work In in Oneida County, NY: 28.3% In Education and Health](industries-people-work-in-oneida-county-ny.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/oneida-county-ny>
+- [Industries People Work In in Oro Valley, AZ: 27.4% In Education and Health](industries-people-work-in-oro-valley-az.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/oro-valley-az>
+- [Industries People Work In in Overland, MO: 29.1% In Education and Health](industries-people-work-in-overland-mo.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/overland-mo>
+- [Industries People Work In in Palo Alto County, IA](industries-people-work-in-palo-alto-county-ia.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/palo-alto-county-ia>
+- [Industries People Work In in Parsons, KS: 38.8% In Education and Health](industries-people-work-in-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/parsons-ks>
+- [Industries People Work In in Pelham, AL: 24.2% In Education and Health](industries-people-work-in-pelham-al.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/pelham-al>
+- [Industries People Work In in Perry County, MS: 29.7% In Education and Health](industries-people-work-in-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/perry-county-ms>
+- [Industries People Work In in Piatt County, IL: 29.5% In Education and Health](industries-people-work-in-piatt-county-il.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/piatt-county-il>
+- [Industries People Work In in Pine County, MN: 25.1% In Education and Health](industries-people-work-in-pine-county-mn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/pine-county-mn>
+- [Industries People Work In in Plantation, FL: 22.1% In Education and Health](industries-people-work-in-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/plantation-fl>
+- [Industries People Work In in Polk County, MO: 27.2% In Education and Health](industries-people-work-in-polk-county-mo.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/polk-county-mo>
+- [Industries People Work In in Porter County, IN: 22.1% In Education and Health](industries-people-work-in-porter-county-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/porter-county-in>
+- [Industries People Work In in Pratt County, KS: 27.7% In Education and Health](industries-people-work-in-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/pratt-county-ks>
+- [Industries People Work In in Prudhoe Bay, AK: 0.7% In Education and Health](industries-people-work-in-prudhoe-bay-ak.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/prudhoe-bay-ak>
+- [Industries People Work In in Rabun County, GA: 18.6% In Education and Health](industries-people-work-in-rabun-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/rabun-county-ga>
+- [Industries People Work In in Rathdrum, ID: 20.3% In Education and Health](industries-people-work-in-rathdrum-id.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/rathdrum-id>
+- [Industries People Work In in Renville County, ND](industries-people-work-in-renville-county-nd.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/renville-county-nd>
+- [Industries People Work In in Ridgewood, NJ: 24.1% In Education and Health](industries-people-work-in-ridgewood-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ridgewood-nj>
+- [Industries People Work In in Robertson County, KY](industries-people-work-in-robertson-county-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/robertson-county-ky>
+- [Industries People Work In in Rogers, AR: 17.6% In Education and Health](industries-people-work-in-rogers-ar.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/rogers-ar>
+- [Industries People Work In in Ruidoso, NM: 17.0% In Education and Health](industries-people-work-in-ruidoso-nm.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ruidoso-nm>
+- [Industries People Work In in Salem, AR: 34.3% In Education and Health](industries-people-work-in-salem-ar-0562210.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/salem-ar-0562210>
+- [Industries People Work In in San Jacinto County, TX](industries-people-work-in-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/san-jacinto-county-tx>
+- [Industries People Work In in Santa Barbara County, CA](industries-people-work-in-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/santa-barbara-county-ca>
+- [Industries People Work In in Schley County, GA: 22.3% In Education and Health](industries-people-work-in-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/schley-county-ga>
+- [Industries People Work In in SeaTac, WA: 14.2% In Education and Health](industries-people-work-in-seatac-wa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/seatac-wa>
+- [Industries People Work In in Shaker Heights, OH: 38.2% In Education and Health](industries-people-work-in-shaker-heights-oh.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/shaker-heights-oh>
+- [Industries People Work In in Shepherdsville, KY: 15.7% In Education and Health](industries-people-work-in-shepherdsville-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/shepherdsville-ky>
+- [Industries People Work In in Sierra Vista, AZ: 24.5% In Education and Health](industries-people-work-in-sierra-vista-az.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/sierra-vista-az>
+- [Industries People Work In in Slidell, LA: 25.7% In Education and Health](industries-people-work-in-slidell-la.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/slidell-la>
+- [Industries People Work In in South Bend, IN: 27.2% In Education and Health](industries-people-work-in-south-bend-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/south-bend-in>
+- [Industries People Work In in Southfield, MI: 26.3% In Education and Health](industries-people-work-in-southfield-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/southfield-mi>
+- [Industries People Work In in Springfield, OR: 24.4% In Education and Health](industries-people-work-in-springfield-or.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/springfield-or>
+- [Industries People Work In in St. Joseph County, IN](industries-people-work-in-st-joseph-county-in.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/st-joseph-county-in>
+- [Industries People Work In in Stanton, KY: 15.3% In Education and Health](industries-people-work-in-stanton-ky.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/stanton-ky>
+- [Industries People Work In in Stevens Point, WI: 23.5% In Education and Health](industries-people-work-in-stevens-point-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/stevens-point-wi>
+- [Industries People Work In in Sugar Hill, GA: 19.0% In Education and Health](industries-people-work-in-sugar-hill-ga.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/sugar-hill-ga>
+- [Industries People Work In in Sunflower County, MS](industries-people-work-in-sunflower-county-ms.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/sunflower-county-ms>
+- [Industries People Work In in Talbot County, MD: 24.1% In Education and Health](industries-people-work-in-talbot-county-md.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/talbot-county-md>
+- [Industries People Work In in Teays Valley, WV: 26.7% In Education and Health](industries-people-work-in-teays-valley-wv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/teays-valley-wv>
+- [Industries People Work In in Thomas County, KS: 29.8% In Education and Health](industries-people-work-in-thomas-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/thomas-county-ks>
+- [Industries People Work In in Todd County, SD: 39.7% In Education and Health](industries-people-work-in-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/todd-county-sd>
+- [Industries People Work In in Trempealeau, WI: 35.4% In Education and Health](industries-people-work-in-trempealeau-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/trempealeau-wi>
+- [Industries People Work In in Tunica Resorts, MS: 9.6% In Education and Health](industries-people-work-in-tunica-resorts-ms.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/tunica-resorts-ms>
+- [Industries People Work In in Union County, IL: 28.5% In Education and Health](industries-people-work-in-union-county-il.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/union-county-il>
+- [Industries People Work In in Utica, NY: 27.3% In Education and Health](industries-people-work-in-utica-ny.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/utica-ny>
+- [Industries People Work In in Ventura County, CA: 21.5% In Education and Health](industries-people-work-in-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ventura-county-ca>
+- [Industries People Work In in Vonore, TN: 14.0% In Education and Health](industries-people-work-in-vonore-tn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/vonore-tn>
+- [Industries People Work In in Waldorf, MD: 20.9% In Education and Health](industries-people-work-in-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/waldorf-md>
+- [Industries People Work In in Warren County, NJ: 23.7% In Education and Health](industries-people-work-in-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/warren-county-nj>
+- [Industries People Work In in Washington County, NE](industries-people-work-in-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/washington-county-ne>
+- [Industries People Work In in Waukegan, IL: 19.1% In Education and Health](industries-people-work-in-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/waukegan-il>
+- [Industries People Work In in Weatherford, OK: 27.1% In Education and Health](industries-people-work-in-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/weatherford-ok>
+- [Industries People Work In in West Brattleboro, VT](industries-people-work-in-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/west-brattleboro-vt>
+- [Industries People Work In in Westbrook, ME: 28.1% In Education and Health](industries-people-work-in-westbrook-me.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/westbrook-me>
+- [Industries People Work In in Wheeler County, TX: 24.8% In Education and Health](industries-people-work-in-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/wheeler-county-tx>
+- [Industries People Work In in Wilbarger County, TX](industries-people-work-in-wilbarger-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/wilbarger-county-tx>
+- [Industries People Work In in Wilmington, NC: 22.0% In Education and Health](industries-people-work-in-wilmington-nc.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/wilmington-nc>
+- [Industries People Work In in Winsted, CT: 30.0% In Education and Health](industries-people-work-in-winsted-ct.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/winsted-ct>
+- [Industries People Work In in Woods Cross, UT: 19.2% In Education and Health](industries-people-work-in-woods-cross-ut.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/woods-cross-ut>
+- [Industries People Work In in Yakima, WA: 24.3% In Education and Health](industries-people-work-in-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/yakima-wa>
+- [Industries People Work In in Yuma County, AZ: 21.1% In Education and Health](industries-people-work-in-yuma-county-az.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/yuma-county-az>
+- [Internet Access at Home in ZIP Code 01852 (Lowell, MA): 11.0% Have No Internet](internet-access-01852.md) — source: <https://www.aptologia.com/us/studies/internet-access/01852>
+- [Internet Access at Home in ZIP Code 02176 (Melrose, MA): 5.3% Have No Internet](internet-access-02176.md) — source: <https://www.aptologia.com/us/studies/internet-access/02176>
+- [Internet Access at Home in ZIP Code 02839 (Mapleville, RI)](internet-access-02839.md) — source: <https://www.aptologia.com/us/studies/internet-access/02839>
+- [Internet Access at Home in ZIP Code 02914 (East Providence, RI)](internet-access-02914.md) — source: <https://www.aptologia.com/us/studies/internet-access/02914>
+- [Internet Access at Home in ZIP Code 03220 (Belmont, NH): 7.8% Have No Internet](internet-access-03220.md) — source: <https://www.aptologia.com/us/studies/internet-access/03220>
+- [Internet Access at Home in ZIP Code 03833 (Exeter, NH): 4.5% Have No Internet](internet-access-03833.md) — source: <https://www.aptologia.com/us/studies/internet-access/03833>
+- [Internet Access at Home in ZIP Code 04072 (Saco, ME): 3.2% Have No Internet](internet-access-04072.md) — source: <https://www.aptologia.com/us/studies/internet-access/04072>
+- [Internet Access at Home in ZIP Code 04444 (Hampden, ME): 5.1% Have No Internet](internet-access-04444.md) — source: <https://www.aptologia.com/us/studies/internet-access/04444>
+- [Internet Access at Home in ZIP Code 05201 (Bennington, VT)](internet-access-05201.md) — source: <https://www.aptologia.com/us/studies/internet-access/05201>
+- [Internet Access at Home in ZIP Code 05641 (Barre, VT): 4.6% Have No Internet](internet-access-05641.md) — source: <https://www.aptologia.com/us/studies/internet-access/05641>
+- [Internet Access at Home in ZIP Code 06037 (Berlin, CT): 5.5% Have No Internet](internet-access-06037.md) — source: <https://www.aptologia.com/us/studies/internet-access/06037>
+- [Internet Access at Home in ZIP Code 06488 (Southbury, CT)](internet-access-06488.md) — source: <https://www.aptologia.com/us/studies/internet-access/06488>
+- [Internet Access at Home in ZIP Code 06897 (Wilton, CT): 1.2% Have No Internet](internet-access-06897.md) — source: <https://www.aptologia.com/us/studies/internet-access/06897>
+- [Internet Access at Home in ZIP Code 07601 (Hackensack, NJ)](internet-access-07601.md) — source: <https://www.aptologia.com/us/studies/internet-access/07601>
+- [Internet Access at Home in ZIP Code 08817 (Edison, NJ): 4.9% Have No Internet](internet-access-08817.md) — source: <https://www.aptologia.com/us/studies/internet-access/08817>
+- [Internet Access at Home in ZIP Code 10468 (Bronx, NY): 7.8% Have No Internet](internet-access-10468.md) — source: <https://www.aptologia.com/us/studies/internet-access/10468>
+- [Internet Access at Home in ZIP Code 11355 (Flushing, NY)](internet-access-11355.md) — source: <https://www.aptologia.com/us/studies/internet-access/11355>
+- [Internet Access at Home in ZIP Code 17112 (Harrisburg, PA)](internet-access-17112.md) — source: <https://www.aptologia.com/us/studies/internet-access/17112>
+- [Internet Access at Home in ZIP Code 19131 (Philadelphia, PA)](internet-access-19131.md) — source: <https://www.aptologia.com/us/studies/internet-access/19131>
+- [Internet Access at Home in ZIP Code 19734 (Townsend, DE)](internet-access-19734.md) — source: <https://www.aptologia.com/us/studies/internet-access/19734>
+- [Internet Access at Home in ZIP Code 19967 (Millville, DE)](internet-access-19967.md) — source: <https://www.aptologia.com/us/studies/internet-access/19967>
+- [Internet Access at Home in ZIP Code 20152 (Chantilly, VA)](internet-access-20152.md) — source: <https://www.aptologia.com/us/studies/internet-access/20152>
+- [Internet Access at Home in ZIP Code 20902 (Silver Spring, MD)](internet-access-20902.md) — source: <https://www.aptologia.com/us/studies/internet-access/20902>
+- [Internet Access at Home in ZIP Code 21234 (Parkville, MD)](internet-access-21234.md) — source: <https://www.aptologia.com/us/studies/internet-access/21234>
+- [Internet Access at Home in ZIP Code 22701 (Culpeper, VA)](internet-access-22701.md) — source: <https://www.aptologia.com/us/studies/internet-access/22701>
+- [Internet Access at Home in ZIP Code 23669 (Hampton, VA): 5.8% Have No Internet](internet-access-23669.md) — source: <https://www.aptologia.com/us/studies/internet-access/23669>
+- [Internet Access at Home in ZIP Code 25419 (Falling Waters, WV)](internet-access-25419.md) — source: <https://www.aptologia.com/us/studies/internet-access/25419>
+- [Internet Access at Home in ZIP Code 26241 (Elkins, WV): 13.6% Have No Internet](internet-access-26241.md) — source: <https://www.aptologia.com/us/studies/internet-access/26241>
+- [Internet Access at Home in ZIP Code 27519 (Cary, NC): 1.7% Have No Internet](internet-access-27519.md) — source: <https://www.aptologia.com/us/studies/internet-access/27519>
+- [Internet Access at Home in ZIP Code 28210 (Charlotte, NC)](internet-access-28210.md) — source: <https://www.aptologia.com/us/studies/internet-access/28210>
+- [Internet Access at Home in ZIP Code 29209 (Columbia, SC)](internet-access-29209.md) — source: <https://www.aptologia.com/us/studies/internet-access/29209>
+- [Internet Access at Home in ZIP Code 29607 (Greenville, SC)](internet-access-29607.md) — source: <https://www.aptologia.com/us/studies/internet-access/29607>
+- [Internet Access at Home in ZIP Code 30019 (Dacula, GA): 1.6% Have No Internet](internet-access-30019.md) — source: <https://www.aptologia.com/us/studies/internet-access/30019>
+- [Internet Access at Home in ZIP Code 30134 (Douglasville, GA)](internet-access-30134.md) — source: <https://www.aptologia.com/us/studies/internet-access/30134>
+- [Internet Access at Home in ZIP Code 31061 (Milledgeville, GA)](internet-access-31061.md) — source: <https://www.aptologia.com/us/studies/internet-access/31061>
+- [Internet Access at Home in ZIP Code 33015 (Hialeah, FL): 2.0% Have No Internet](internet-access-33015.md) — source: <https://www.aptologia.com/us/studies/internet-access/33015>
+- [Internet Access at Home in ZIP Code 33578 (Riverview, FL)](internet-access-33578.md) — source: <https://www.aptologia.com/us/studies/internet-access/33578>
+- [Internet Access at Home in ZIP Code 35404 (Tuscaloosa, AL)](internet-access-35404.md) — source: <https://www.aptologia.com/us/studies/internet-access/35404>
+- [Internet Access at Home in ZIP Code 36330 (Enterprise, AL)](internet-access-36330.md) — source: <https://www.aptologia.com/us/studies/internet-access/36330>
+- [Internet Access at Home in ZIP Code 37115 (Madison, TN)](internet-access-37115.md) — source: <https://www.aptologia.com/us/studies/internet-access/37115>
+- [Internet Access at Home in ZIP Code 37849 (Powell, TN): 8.1% Have No Internet](internet-access-37849.md) — source: <https://www.aptologia.com/us/studies/internet-access/37849>
+- [Internet Access at Home in ZIP Code 38654 (Olive Branch, MS)](internet-access-38654.md) — source: <https://www.aptologia.com/us/studies/internet-access/38654>
+- [Internet Access at Home in ZIP Code 39305 (Meridian, MS)](internet-access-39305.md) — source: <https://www.aptologia.com/us/studies/internet-access/39305>
+- [Internet Access at Home in ZIP Code 39773 (West Point, MS)](internet-access-39773.md) — source: <https://www.aptologia.com/us/studies/internet-access/39773>
+- [Internet Access at Home in ZIP Code 40403 (Berea, KY): 7.7% Have No Internet](internet-access-40403.md) — source: <https://www.aptologia.com/us/studies/internet-access/40403>
+- [Internet Access at Home in ZIP Code 42141 (Glasgow, KY): 8.4% Have No Internet](internet-access-42141.md) — source: <https://www.aptologia.com/us/studies/internet-access/42141>
+- [Internet Access at Home in ZIP Code 43551 (Perrysburg, OH)](internet-access-43551.md) — source: <https://www.aptologia.com/us/studies/internet-access/43551>
+- [Internet Access at Home in ZIP Code 45044 (Middletown, OH)](internet-access-45044.md) — source: <https://www.aptologia.com/us/studies/internet-access/45044>
+- [Internet Access at Home in ZIP Code 46205 (Indianapolis, IN)](internet-access-46205.md) — source: <https://www.aptologia.com/us/studies/internet-access/46205>
+- [Internet Access at Home in ZIP Code 46825 (Fort Wayne, IN)](internet-access-46825.md) — source: <https://www.aptologia.com/us/studies/internet-access/46825>
+- [Internet Access at Home in ZIP Code 48104 (Ann Arbor, MI)](internet-access-48104.md) — source: <https://www.aptologia.com/us/studies/internet-access/48104>
+- [Internet Access at Home in ZIP Code 48439 (Grand Blanc, MI)](internet-access-48439.md) — source: <https://www.aptologia.com/us/studies/internet-access/48439>
+- [Internet Access at Home in ZIP Code 50014 (Ames, IA): 2.1% Have No Internet](internet-access-50014.md) — source: <https://www.aptologia.com/us/studies/internet-access/50014>
+- [Internet Access at Home in ZIP Code 50701 (Waterloo, IA)](internet-access-50701.md) — source: <https://www.aptologia.com/us/studies/internet-access/50701>
+- [Internet Access at Home in ZIP Code 52761 (Muscatine, IA)](internet-access-52761.md) — source: <https://www.aptologia.com/us/studies/internet-access/52761>
+- [Internet Access at Home in ZIP Code 53221 (Milwaukee, WI)](internet-access-53221.md) — source: <https://www.aptologia.com/us/studies/internet-access/53221>
+- [Internet Access at Home in ZIP Code 54701 (Eau Claire, WI)](internet-access-54701.md) — source: <https://www.aptologia.com/us/studies/internet-access/54701>
+- [Internet Access at Home in ZIP Code 55122 (Saint Paul, MN)](internet-access-55122.md) — source: <https://www.aptologia.com/us/studies/internet-access/55122>
+- [Internet Access at Home in ZIP Code 55432 (Minneapolis, MN)](internet-access-55432.md) — source: <https://www.aptologia.com/us/studies/internet-access/55432>
+- [Internet Access at Home in ZIP Code 57049 (North Sioux City, SD)](internet-access-57049.md) — source: <https://www.aptologia.com/us/studies/internet-access/57049>
+- [Internet Access at Home in ZIP Code 57469 (Redfield, SD)](internet-access-57469.md) — source: <https://www.aptologia.com/us/studies/internet-access/57469>
+- [Internet Access at Home in ZIP Code 58053 (Lidgerwood, ND)](internet-access-58053.md) — source: <https://www.aptologia.com/us/studies/internet-access/58053>
+- [Internet Access at Home in ZIP Code 58436 (Ellendale, ND)](internet-access-58436.md) — source: <https://www.aptologia.com/us/studies/internet-access/58436>
+- [Internet Access at Home in ZIP Code 59019 (Columbus, MT)](internet-access-59019.md) — source: <https://www.aptologia.com/us/studies/internet-access/59019>
+- [Internet Access at Home in ZIP Code 59634 (Clancy, MT): 2.1% Have No Internet](internet-access-59634.md) — source: <https://www.aptologia.com/us/studies/internet-access/59634>
+- [Internet Access at Home in ZIP Code 59911 (Bigfork, MT): 7.2% Have No Internet](internet-access-59911.md) — source: <https://www.aptologia.com/us/studies/internet-access/59911>
+- [Internet Access at Home in ZIP Code 60505 (Aurora, IL): 10.6% Have No Internet](internet-access-60505.md) — source: <https://www.aptologia.com/us/studies/internet-access/60505>
+- [Internet Access at Home in ZIP Code 60647 (Chicago, IL): 4.5% Have No Internet](internet-access-60647.md) — source: <https://www.aptologia.com/us/studies/internet-access/60647>
+- [Internet Access at Home in ZIP Code 63130 (Saint Louis, MO)](internet-access-63130.md) — source: <https://www.aptologia.com/us/studies/internet-access/63130>
+- [Internet Access at Home in ZIP Code 64157 (Kansas City, MO)](internet-access-64157.md) — source: <https://www.aptologia.com/us/studies/internet-access/64157>
+- [Internet Access at Home in ZIP Code 66103 (Kansas City, KS)](internet-access-66103.md) — source: <https://www.aptologia.com/us/studies/internet-access/66103>
+- [Internet Access at Home in ZIP Code 67060 (Haysville, KS)](internet-access-67060.md) — source: <https://www.aptologia.com/us/studies/internet-access/67060>
+- [Internet Access at Home in ZIP Code 68028 (Gretna, NE): 3.3% Have No Internet](internet-access-68028.md) — source: <https://www.aptologia.com/us/studies/internet-access/68028>
+- [Internet Access at Home in ZIP Code 68310 (Beatrice, NE)](internet-access-68310.md) — source: <https://www.aptologia.com/us/studies/internet-access/68310>
+- [Internet Access at Home in ZIP Code 69337 (Chadron, NE)](internet-access-69337.md) — source: <https://www.aptologia.com/us/studies/internet-access/69337>
+- [Internet Access at Home in ZIP Code 70461 (Slidell, LA): 3.5% Have No Internet](internet-access-70461.md) — source: <https://www.aptologia.com/us/studies/internet-access/70461>
+- [Internet Access at Home in ZIP Code 71112 (Bossier City, LA)](internet-access-71112.md) — source: <https://www.aptologia.com/us/studies/internet-access/71112>
+- [Internet Access at Home in ZIP Code 72103 (Mabelvale, AR)](internet-access-72103.md) — source: <https://www.aptologia.com/us/studies/internet-access/72103>
+- [Internet Access at Home in ZIP Code 72714 (Bella Vista, AR)](internet-access-72714.md) — source: <https://www.aptologia.com/us/studies/internet-access/72714>
+- [Internet Access at Home in ZIP Code 73109 (Oklahoma City, OK)](internet-access-73109.md) — source: <https://www.aptologia.com/us/studies/internet-access/73109>
+- [Internet Access at Home in ZIP Code 74063 (Sand Springs, OK)](internet-access-74063.md) — source: <https://www.aptologia.com/us/studies/internet-access/74063>
+- [Internet Access at Home in ZIP Code 75071 (Mckinney, TX)](internet-access-75071.md) — source: <https://www.aptologia.com/us/studies/internet-access/75071>
+- [Internet Access at Home in ZIP Code 77494 (Katy, TX): 1.4% Have No Internet](internet-access-77494.md) — source: <https://www.aptologia.com/us/studies/internet-access/77494>
+- [Internet Access at Home in ZIP Code 80004 (Arvada, CO): 5.1% Have No Internet](internet-access-80004.md) — source: <https://www.aptologia.com/us/studies/internet-access/80004>
+- [Internet Access at Home in ZIP Code 80227 (Denver, CO): 5.7% Have No Internet](internet-access-80227.md) — source: <https://www.aptologia.com/us/studies/internet-access/80227>
+- [Internet Access at Home in ZIP Code 80922 (Colorado Springs, CO)](internet-access-80922.md) — source: <https://www.aptologia.com/us/studies/internet-access/80922>
+- [Internet Access at Home in ZIP Code 82644 (Mills, WY): 11.7% Have No Internet](internet-access-82644.md) — source: <https://www.aptologia.com/us/studies/internet-access/82644>
+- [Internet Access at Home in ZIP Code 83318 (Burley, ID): 10.5% Have No Internet](internet-access-83318.md) — source: <https://www.aptologia.com/us/studies/internet-access/83318>
+- [Internet Access at Home in ZIP Code 83647 (Mountain Home, ID)](internet-access-83647.md) — source: <https://www.aptologia.com/us/studies/internet-access/83647>
+- [Internet Access at Home in ZIP Code 84010 (Bountiful, UT)](internet-access-84010.md) — source: <https://www.aptologia.com/us/studies/internet-access/84010>
+- [Internet Access at Home in ZIP Code 84103 (Salt Lake City, UT)](internet-access-84103.md) — source: <https://www.aptologia.com/us/studies/internet-access/84103>
+- [Internet Access at Home in ZIP Code 84721 (Cedar City, UT)](internet-access-84721.md) — source: <https://www.aptologia.com/us/studies/internet-access/84721>
+- [Internet Access at Home in ZIP Code 85210 (Mesa, AZ): 5.1% Have No Internet](internet-access-85210.md) — source: <https://www.aptologia.com/us/studies/internet-access/85210>
+- [Internet Access at Home in ZIP Code 85392 (Avondale, AZ)](internet-access-85392.md) — source: <https://www.aptologia.com/us/studies/internet-access/85392>
+- [Internet Access at Home in ZIP Code 87120 (Albuquerque, NM)](internet-access-87120.md) — source: <https://www.aptologia.com/us/studies/internet-access/87120>
+- [Internet Access at Home in ZIP Code 88008 (Santa Teresa, NM)](internet-access-88008.md) — source: <https://www.aptologia.com/us/studies/internet-access/88008>
+- [Internet Access at Home in ZIP Code 89081 (North Las Vegas, NV)](internet-access-89081.md) — source: <https://www.aptologia.com/us/studies/internet-access/89081>
+- [Internet Access at Home in ZIP Code 89156 (Las Vegas, NV)](internet-access-89156.md) — source: <https://www.aptologia.com/us/studies/internet-access/89156>
+- [Internet Access at Home in ZIP Code 90631 (La Habra, CA)](internet-access-90631.md) — source: <https://www.aptologia.com/us/studies/internet-access/90631>
+- [Internet Access at Home in ZIP Code 92805 (Anaheim, CA): 3.0% Have No Internet](internet-access-92805.md) — source: <https://www.aptologia.com/us/studies/internet-access/92805>
+- [Internet Access at Home in ZIP Code 95823 (Sacramento, CA)](internet-access-95823.md) — source: <https://www.aptologia.com/us/studies/internet-access/95823>
+- [Internet Access at Home in ZIP Code 96760 (Kurtistown, HI)](internet-access-96760.md) — source: <https://www.aptologia.com/us/studies/internet-access/96760>
+- [Internet Access at Home in ZIP Code 97005 (Beaverton, OR)](internet-access-97005.md) — source: <https://www.aptologia.com/us/studies/internet-access/97005>
+- [Internet Access at Home in ZIP Code 97224 (Portland, OR)](internet-access-97224.md) — source: <https://www.aptologia.com/us/studies/internet-access/97224>
+- [Internet Access at Home in ZIP Code 97603 (Klamath Falls, OR)](internet-access-97603.md) — source: <https://www.aptologia.com/us/studies/internet-access/97603>
+- [Internet Access at Home in ZIP Code 98122 (Seattle, WA): 3.2% Have No Internet](internet-access-98122.md) — source: <https://www.aptologia.com/us/studies/internet-access/98122>
+- [Internet Access at Home in ZIP Code 98684 (Vancouver, WA)](internet-access-98684.md) — source: <https://www.aptologia.com/us/studies/internet-access/98684>
+- [Internet Access at Home in ZIP Code 99611 (Kenai, AK): 5.3% Have No Internet](internet-access-99611.md) — source: <https://www.aptologia.com/us/studies/internet-access/99611>
+- [Internet Access at Home in Abbeville, LA: 8.5% Have No Internet](internet-access-abbeville-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/abbeville-la>
+- [Internet Access at Home in Aiea, HI: 7.6% Have No Internet](internet-access-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/aiea-hi>
+- [Internet Access at Home in Alfalfa County, OK: 10.9% Have No Internet](internet-access-alfalfa-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/alfalfa-county-ok>
+- [Internet Access at Home in Amelia County, VA: 12.6% Have No Internet](internet-access-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/amelia-county-va>
