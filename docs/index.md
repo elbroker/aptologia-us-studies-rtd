@@ -8009,3 +8009,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rent Price Distribution in Troy, OH: 4.5% Pay $2,000 or More](rent-price-distribution-troy-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/troy-oh>
 - [Rent Price Distribution in Union City, GA: 14.6% Pay $2,000 or More](rent-price-distribution-union-city-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/union-city-ga>
 - [Rent Price Distribution in Urbana, OH: 0.0% Pay $2,000 or More](rent-price-distribution-urbana-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/urbana-oh>
+- [Rent Price Distribution in Vernal, UT: 2.8% Pay $2,000 or More](rent-price-distribution-vernal-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/vernal-ut>
+- [Rent Price Distribution in Wagoner County, OK: 6.4% Pay $2,000 or More](rent-price-distribution-wagoner-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/wagoner-county-ok>
+- [Rent Price Distribution in Wapello County, IA: 2.7% Pay $2,000 or More](rent-price-distribution-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/wapello-county-ia>
+- [Rent Price Distribution in Washington County, AR: 5.7% Pay $2,000 or More](rent-price-distribution-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/washington-county-ar>
+- [Rent Price Distribution in Washita County, OK: 0.1% Pay $2,000 or More](rent-price-distribution-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/washita-county-ok>
+- [Rent Price Distribution in Wayne County, NC: 1.9% Pay $2,000 or More](rent-price-distribution-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/wayne-county-nc>
+- [Rent Price Distribution in Wentzville, MO: 18.7% Pay $2,000 or More](rent-price-distribution-wentzville-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/wentzville-mo>
+- [Rent Price Distribution in Westerly, RI: 9.3% Pay $2,000 or More](rent-price-distribution-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/westerly-ri>
+- [Rent Price Distribution in White County, TN: 0.5% Pay $2,000 or More](rent-price-distribution-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/white-county-tn>
+- [Rent Price Distribution in Williamson County, IL: 2.3% Pay $2,000 or More](rent-price-distribution-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/williamson-county-il>
+- [Rent Price Distribution in Winnebago County, IL: 4.1% Pay $2,000 or More](rent-price-distribution-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/winnebago-county-il>
+- [Rent Price Distribution in Woodruff County, AR: 2.8% Pay $2,000 or More](rent-price-distribution-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/woodruff-county-ar>
+- [Rent Price Distribution in Yancey County, NC: 2.3% Pay $2,000 or More](rent-price-distribution-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/yancey-county-nc>
+- [Renters and Homeowners in ZIP Code 01020 (Chicopee, MA): 41.6% Rent](renters-and-homeowners-01020.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/01020>
+- [Renters and Homeowners in ZIP Code 01930 (Gloucester, MA): 36.1% Rent](renters-and-homeowners-01930.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/01930>
+- [Renters and Homeowners in ZIP Code 02472 (Watertown, MA): 52.4% Rent](renters-and-homeowners-02472.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/02472>
+- [Renters and Homeowners in ZIP Code 02864 (Cumberland, RI): 23.7% Rent](renters-and-homeowners-02864.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/02864>
+- [Renters and Homeowners in ZIP Code 03033 (Brookline, NH): 4.9% Rent](renters-and-homeowners-03033.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/03033>
+- [Renters and Homeowners in ZIP Code 03254 (Moultonborough, NH): 7.4% Rent](renters-and-homeowners-03254.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/03254>
+- [Renters and Homeowners in ZIP Code 03870 (Rye, NH): 14.3% Rent](renters-and-homeowners-03870.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/03870>
+- [Renters and Homeowners in ZIP Code 04096 (Yarmouth, ME): 19.6% Rent](renters-and-homeowners-04096.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/04096>
+- [Renters and Homeowners in ZIP Code 04730 (Houlton, ME): 27.5% Rent](renters-and-homeowners-04730.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/04730>
+- [Renters and Homeowners in ZIP Code 05363 (Wilmington, VT): 26.0% Rent](renters-and-homeowners-05363.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/05363>
+- [Renters and Homeowners in ZIP Code 05676 (Waterbury, VT): 32.7% Rent](renters-and-homeowners-05676.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/05676>
+- [Renters and Homeowners in ZIP Code 06082 (Enfield, CT): 24.3% Rent](renters-and-homeowners-06082.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/06082>
+- [Renters and Homeowners in ZIP Code 06518 (Hamden, CT): 39.3% Rent](renters-and-homeowners-06518.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/06518>
+- [Renters and Homeowners in ZIP Code 07030 (Hoboken, NJ): 66.2% Rent](renters-and-homeowners-07030.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/07030>
+- [Renters and Homeowners in ZIP Code 07960 (Morristown, NJ): 37.5% Rent](renters-and-homeowners-07960.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/07960>
+- [Renters and Homeowners in ZIP Code 08901 (New Brunswick, NJ): 78.6% Rent](renters-and-homeowners-08901.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/08901>
+- [Renters and Homeowners in ZIP Code 11203 (Brooklyn, NY): 60.4% Rent](renters-and-homeowners-11203.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/11203>
+- [Renters and Homeowners in ZIP Code 11435 (Jamaica, NY): 64.0% Rent](renters-and-homeowners-11435.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/11435>
+- [Renters and Homeowners in ZIP Code 17603 (Lancaster, PA): 38.1% Rent](renters-and-homeowners-17603.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/17603>
+- [Renters and Homeowners in ZIP Code 19146 (Philadelphia, PA): 48.8% Rent](renters-and-homeowners-19146.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/19146>
+- [Renters and Homeowners in ZIP Code 19809 (Wilmington, DE): 25.9% Rent](renters-and-homeowners-19809.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/19809>
+- [Renters and Homeowners in ZIP Code 20003 (Washington, DC): 63.0% Rent](renters-and-homeowners-20003.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/20003>
+- [Renters and Homeowners in ZIP Code 20706 (Lanham, MD): 28.1% Rent](renters-and-homeowners-20706.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/20706>
+- [Renters and Homeowners in ZIP Code 21045 (Columbia, MD): 31.7% Rent](renters-and-homeowners-21045.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/21045>
+- [Renters and Homeowners in ZIP Code 21703 (Frederick, MD): 33.5% Rent](renters-and-homeowners-21703.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/21703>
+- [Renters and Homeowners in ZIP Code 23185 (Williamsburg, VA): 28.3% Rent](renters-and-homeowners-23185.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/23185>
+- [Renters and Homeowners in ZIP Code 24701 (Bluefield, WV): 31.5% Rent](renters-and-homeowners-24701.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/24701>
+- [Renters and Homeowners in ZIP Code 25526 (Hurricane, WV): 19.6% Rent](renters-and-homeowners-25526.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/25526>
+- [Renters and Homeowners in ZIP Code 26505 (Morgantown, WV): 67.5% Rent](renters-and-homeowners-26505.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/26505>
+- [Renters and Homeowners in ZIP Code 27606 (Raleigh, NC): 62.2% Rent](renters-and-homeowners-27606.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/27606>
+- [Renters and Homeowners in ZIP Code 28269 (Charlotte, NC): 39.4% Rent](renters-and-homeowners-28269.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/28269>
+- [Renters and Homeowners in ZIP Code 29405 (North Charleston, SC): 49.4% Rent](renters-and-homeowners-29405.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/29405>
+- [Renters and Homeowners in ZIP Code 29646 (Greenwood, SC): 38.2% Rent](renters-and-homeowners-29646.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/29646>
+- [Renters and Homeowners in ZIP Code 30043 (Lawrenceville, GA): 32.5% Rent](renters-and-homeowners-30043.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/30043>
+- [Renters and Homeowners in ZIP Code 30228 (Hampton, GA): 27.9% Rent](renters-and-homeowners-30228.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/30228>
+- [Renters and Homeowners in ZIP Code 32174 (Ormond Beach, FL): 17.6% Rent](renters-and-homeowners-32174.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/32174>
+- [Renters and Homeowners in ZIP Code 33064 (Pompano Beach, FL): 34.7% Rent](renters-and-homeowners-33064.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/33064>
+- [Renters and Homeowners in ZIP Code 34744 (Kissimmee, FL): 33.5% Rent](renters-and-homeowners-34744.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/34744>
+- [Renters and Homeowners in ZIP Code 35633 (Florence, AL): 17.3% Rent](renters-and-homeowners-35633.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/35633>
+- [Renters and Homeowners in ZIP Code 36582 (Theodore, AL): 20.1% Rent](renters-and-homeowners-36582.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/36582>
+- [Renters and Homeowners in ZIP Code 37206 (Nashville, TN): 49.8% Rent](renters-and-homeowners-37206.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/37206>
+- [Renters and Homeowners in ZIP Code 37934 (Knoxville, TN): 14.1% Rent](renters-and-homeowners-37934.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/37934>
+- [Renters and Homeowners in ZIP Code 38829 (Booneville, MS): 22.5% Rent](renters-and-homeowners-38829.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/38829>
+- [Renters and Homeowners in ZIP Code 39440 (Laurel, MS): 41.7% Rent](renters-and-homeowners-39440.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/39440>
+- [Renters and Homeowners in ZIP Code 40205 (Louisville, KY): 25.6% Rent](renters-and-homeowners-40205.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/40205>
+- [Renters and Homeowners in ZIP Code 40511 (Lexington, KY): 38.9% Rent](renters-and-homeowners-40511.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/40511>
+- [Renters and Homeowners in ZIP Code 43015 (Delaware, OH): 27.7% Rent](renters-and-homeowners-43015.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/43015>
+- [Renters and Homeowners in ZIP Code 44102 (Cleveland, OH): 65.4% Rent](renters-and-homeowners-44102.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/44102>
+- [Renters and Homeowners in ZIP Code 45342 (Miamisburg, OH): 34.9% Rent](renters-and-homeowners-45342.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/45342>
+- [Renters and Homeowners in ZIP Code 46229 (Indianapolis, IN): 38.4% Rent](renters-and-homeowners-46229.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/46229>
+- [Renters and Homeowners in ZIP Code 47274 (Seymour, IN): 33.1% Rent](renters-and-homeowners-47274.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/47274>
+- [Renters and Homeowners in ZIP Code 48174 (Romulus, MI): 25.8% Rent](renters-and-homeowners-48174.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/48174>
+- [Renters and Homeowners in ZIP Code 48911 (Lansing, MI): 45.2% Rent](renters-and-homeowners-48911.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/48911>
+- [Renters and Homeowners in ZIP Code 50138 (Knoxville, IA): 19.1% Rent](renters-and-homeowners-50138.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/50138>
+- [Renters and Homeowners in ZIP Code 51301 (Spencer, IA): 29.7% Rent](renters-and-homeowners-51301.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/51301>
+- [Renters and Homeowners in ZIP Code 53095 (West Bend, WI): 29.0% Rent](renters-and-homeowners-53095.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/53095>
+- [Renters and Homeowners in ZIP Code 53545 (Janesville, WI): 35.3% Rent](renters-and-homeowners-53545.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/53545>
+- [Renters and Homeowners in ZIP Code 54915 (Appleton, WI): 28.1% Rent](renters-and-homeowners-54915.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/54915>
+- [Renters and Homeowners in ZIP Code 55311 (Maple Grove, MN): 13.3% Rent](renters-and-homeowners-55311.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/55311>
+- [Renters and Homeowners in ZIP Code 55902 (Rochester, MN): 27.6% Rent](renters-and-homeowners-55902.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/55902>
+- [Renters and Homeowners in ZIP Code 57104 (Sioux Falls, SD): 54.8% Rent](renters-and-homeowners-57104.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/57104>
+- [Renters and Homeowners in ZIP Code 57642 (Mc Laughlin, SD): 46.7% Rent](renters-and-homeowners-57642.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/57642>
+- [Renters and Homeowners in ZIP Code 58104 (Fargo, ND): 54.6% Rent](renters-and-homeowners-58104.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/58104>
+- [Renters and Homeowners in ZIP Code 58545 (Hazen, ND): 16.2% Rent](renters-and-homeowners-58545.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/58545>
+- [Renters and Homeowners in ZIP Code 59101 (Billings, MT): 43.6% Rent](renters-and-homeowners-59101.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/59101>
+- [Renters and Homeowners in ZIP Code 59725 (Dillon, MT): 36.0% Rent](renters-and-homeowners-59725.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/59725>
+- [Renters and Homeowners in ZIP Code 60014 (Crystal Lake, IL): 20.1% Rent](renters-and-homeowners-60014.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/60014>
+- [Renters and Homeowners in ZIP Code 60609 (Chicago, IL): 57.8% Rent](renters-and-homeowners-60609.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/60609>
+- [Renters and Homeowners in ZIP Code 61265 (Moline, IL): 32.3% Rent](renters-and-homeowners-61265.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/61265>
+- [Renters and Homeowners in ZIP Code 63376 (Saint Peters, MO): 18.7% Rent](renters-and-homeowners-63376.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/63376>
+- [Renters and Homeowners in ZIP Code 65203 (Columbia, MO): 37.9% Rent](renters-and-homeowners-65203.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/65203>
+- [Renters and Homeowners in ZIP Code 66207 (Overland Park, KS): 21.6% Rent](renters-and-homeowners-66207.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/66207>
+- [Renters and Homeowners in ZIP Code 67209 (Wichita, KS): 24.6% Rent](renters-and-homeowners-67209.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/67209>
+- [Renters and Homeowners in ZIP Code 68108 (Omaha, NE): 46.8% Rent](renters-and-homeowners-68108.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/68108>
+- [Renters and Homeowners in ZIP Code 68506 (Lincoln, NE): 35.7% Rent](renters-and-homeowners-68506.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/68506>
+- [Renters and Homeowners in ZIP Code 70065 (Kenner, LA): 34.0% Rent](renters-and-homeowners-70065.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/70065>
+- [Renters and Homeowners in ZIP Code 70570 (Opelousas, LA): 28.8% Rent](renters-and-homeowners-70570.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/70570>
+- [Renters and Homeowners in ZIP Code 71360 (Pineville, LA): 32.3% Rent](renters-and-homeowners-71360.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/71360>
+- [Renters and Homeowners in ZIP Code 72204 (Little Rock, AR): 41.5% Rent](renters-and-homeowners-72204.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/72204>
+- [Renters and Homeowners in ZIP Code 72801 (Russellville, AR): 54.1% Rent](renters-and-homeowners-72801.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/72801>
+- [Renters and Homeowners in ZIP Code 73130 (Oklahoma City, OK): 23.7% Rent](renters-and-homeowners-73130.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/73130>
+- [Renters and Homeowners in ZIP Code 74133 (Tulsa, OK): 49.3% Rent](renters-and-homeowners-74133.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/74133>
+- [Renters and Homeowners in ZIP Code 76063 (Mansfield, TX): 28.4% Rent](renters-and-homeowners-76063.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/76063>
+- [Renters and Homeowners in ZIP Code 78245 (San Antonio, TX): 31.3% Rent](renters-and-homeowners-78245.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/78245>
+- [Renters and Homeowners in ZIP Code 80020 (Broomfield, CO): 33.3% Rent](renters-and-homeowners-80020.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/80020>
+- [Renters and Homeowners in ZIP Code 80260 (Denver, CO): 37.6% Rent](renters-and-homeowners-80260.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/80260>
+- [Renters and Homeowners in ZIP Code 82009 (Cheyenne, WY): 18.8% Rent](renters-and-homeowners-82009.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/82009>
+- [Renters and Homeowners in ZIP Code 82801 (Sheridan, WY): 31.4% Rent](renters-and-homeowners-82801.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/82801>
+- [Renters and Homeowners in ZIP Code 83355 (Wendell, ID): 35.4% Rent](renters-and-homeowners-83355.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/83355>
+- [Renters and Homeowners in ZIP Code 83687 (Nampa, ID): 27.7% Rent](renters-and-homeowners-83687.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/83687>
+- [Renters and Homeowners in ZIP Code 84043 (Lehi, UT): 24.8% Rent](renters-and-homeowners-84043.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/84043>
+- [Renters and Homeowners in ZIP Code 84117 (Salt Lake City, UT): 33.7% Rent](renters-and-homeowners-84117.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/84117>
+- [Renters and Homeowners in ZIP Code 85021 (Phoenix, AZ): 60.6% Rent](renters-and-homeowners-85021.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/85021>
+- [Renters and Homeowners in ZIP Code 85254 (Scottsdale, AZ): 28.0% Rent](renters-and-homeowners-85254.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/85254>
+- [Renters and Homeowners in ZIP Code 85730 (Tucson, AZ): 31.2% Rent](renters-and-homeowners-85730.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/85730>
+- [Renters and Homeowners in ZIP Code 87327 (Zuni, NM): 18.9% Rent](renters-and-homeowners-87327.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/87327>
+- [Renters and Homeowners in ZIP Code 88130 (Portales, NM): 40.6% Rent](renters-and-homeowners-88130.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/88130>
+- [Renters and Homeowners in ZIP Code 89110 (Las Vegas, NV): 45.5% Rent](renters-and-homeowners-89110.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/89110>
+- [Renters and Homeowners in ZIP Code 89431 (Sparks, NV): 54.5% Rent](renters-and-homeowners-89431.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/89431>
+- [Renters and Homeowners in ZIP Code 91710 (Chino, CA): 31.3% Rent](renters-and-homeowners-91710.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/91710>
+- [Renters and Homeowners in ZIP Code 93307 (Bakersfield, CA): 53.0% Rent](renters-and-homeowners-93307.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/93307>
+- [Renters and Homeowners in ZIP Code 96713 (Hana, HI): 42.3% Rent](renters-and-homeowners-96713.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/96713>
+- [Renters and Homeowners in ZIP Code 96778 (Pahoa, HI): 20.2% Rent](renters-and-homeowners-96778.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/96778>
+- [Renters and Homeowners in ZIP Code 97060 (Troutdale, OR): 31.9% Rent](renters-and-homeowners-97060.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/97060>
+- [Renters and Homeowners in ZIP Code 97302 (Salem, OR): 38.5% Rent](renters-and-homeowners-97302.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/97302>
+- [Renters and Homeowners in ZIP Code 98003 (Federal Way, WA): 53.1% Rent](renters-and-homeowners-98003.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/98003>
+- [Renters and Homeowners in ZIP Code 98208 (Everett, WA): 30.5% Rent](renters-and-homeowners-98208.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/98208>
+- [Renters and Homeowners in ZIP Code 99208 (Spokane, WA): 33.2% Rent](renters-and-homeowners-99208.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/99208>
+- [Renters and Homeowners in ZIP Code 99672 (Sterling, AK): 13.1% Rent](renters-and-homeowners-99672.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/99672>
+- [Renters and Homeowners in Ada County, ID: 29.2% Rent](renters-and-homeowners-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/ada-county-id>
+- [Renters and Homeowners in Alachua County, FL: 45.9% Rent](renters-and-homeowners-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/alachua-county-fl>
+- [Renters and Homeowners in Allegheny County, PA: 34.8% Rent](renters-and-homeowners-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/allegheny-county-pa>
+- [Renters and Homeowners in Ammon, ID: 30.9% Rent](renters-and-homeowners-ammon-id.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/ammon-id>
+- [Renters and Homeowners in Apex, NC: 23.5% Rent](renters-and-homeowners-apex-nc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/apex-nc>
+- [Renters and Homeowners in Asbury, IA: 8.4% Rent](renters-and-homeowners-asbury-ia.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/asbury-ia>
+- [Renters and Homeowners in Auburn Hills, MI: 48.7% Rent](renters-and-homeowners-auburn-hills-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/auburn-hills-mi>
+- [Renters and Homeowners in Bainbridge Island, WA: 18.6% Rent](renters-and-homeowners-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/bainbridge-island-wa>
+- [Renters and Homeowners in Barnstable Town, MA: 24.3% Rent](renters-and-homeowners-barnstable-town-ma.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/barnstable-town-ma>
+- [Renters and Homeowners in Bayou Blue, LA: 10.4% Rent](renters-and-homeowners-bayou-blue-la.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/bayou-blue-la>
+- [Renters and Homeowners in Belgrade, MT: 43.9% Rent](renters-and-homeowners-belgrade-mt.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/belgrade-mt>
+- [Renters and Homeowners in Benton County, MO: 16.2% Rent](renters-and-homeowners-benton-county-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/benton-county-mo>
+- [Renters and Homeowners in Bethlehem, PA: 50.1% Rent](renters-and-homeowners-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/bethlehem-pa>
+- [Renters and Homeowners in Blaine County, MT: 34.3% Rent](renters-and-homeowners-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/blaine-county-mt>
+- [Renters and Homeowners in Bond County, IL: 23.4% Rent](renters-and-homeowners-bond-county-il.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/bond-county-il>
+- [Renters and Homeowners in Bowling Green, OH: 65.9% Rent](renters-and-homeowners-bowling-green-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/bowling-green-oh>
+- [Renters and Homeowners in Brewster County, TX: 37.5% Rent](renters-and-homeowners-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/brewster-county-tx>
+- [Renters and Homeowners in Brookline, MA: 53.1% Rent](renters-and-homeowners-brookline-ma.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/brookline-ma>
+- [Renters and Homeowners in Buchanan County, VA: 16.9% Rent](renters-and-homeowners-buchanan-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/buchanan-county-va>
+- [Renters and Homeowners in Burleigh County, ND: 28.8% Rent](renters-and-homeowners-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/burleigh-county-nd>
+- [Renters and Homeowners in Cache, OK: 23.7% Rent](renters-and-homeowners-cache-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/cache-ok>
+- [Renters and Homeowners in Cambria County, PA: 23.6% Rent](renters-and-homeowners-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/cambria-county-pa>
+- [Renters and Homeowners in Cape Coral, FL: 22.8% Rent](renters-and-homeowners-cape-coral-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/cape-coral-fl>
+- [Renters and Homeowners in Carroll County, MD: 15.7% Rent](renters-and-homeowners-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/carroll-county-md>
+- [Renters and Homeowners in Cass County, MO: 24.4% Rent](renters-and-homeowners-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/cass-county-mo>
+- [Renters and Homeowners in Center Point, AL: 38.9% Rent](renters-and-homeowners-center-point-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/center-point-al>
+- [Renters and Homeowners in Charles City, IA: 32.1% Rent](renters-and-homeowners-charles-city-ia.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/charles-city-ia>
+- [Renters and Homeowners in Chenango County, NY: 24.6% Rent](renters-and-homeowners-chenango-county-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/chenango-county-ny>
+- [Renters and Homeowners in Chicopee, MA: 44.3% Rent](renters-and-homeowners-chicopee-ma.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/chicopee-ma>
+- [Renters and Homeowners in Citrus Park, AZ: 4.3% Rent](renters-and-homeowners-citrus-park-az.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/citrus-park-az>
+- [Renters and Homeowners in Claryville, KY: 14.5% Rent](renters-and-homeowners-claryville-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/claryville-ky>
+- [Renters and Homeowners in Clemson, SC: 65.7% Rent](renters-and-homeowners-clemson-sc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/clemson-sc>
+- [Renters and Homeowners in Cobb County, GA: 33.0% Rent](renters-and-homeowners-cobb-county-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/cobb-county-ga>
+- [Renters and Homeowners in Colonial Heights city, VA: 31.9% Rent](renters-and-homeowners-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/colonial-heights-city-va>
+- [Renters and Homeowners in Compo, CT: 10.3% Rent](renters-and-homeowners-compo-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/compo-ct>
+- [Renters and Homeowners in Coralville, IA: 44.1% Rent](renters-and-homeowners-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/coralville-ia>
+- [Renters and Homeowners in Coweta County, GA: 21.6% Rent](renters-and-homeowners-coweta-county-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/coweta-county-ga>
+- [Renters and Homeowners in Crofton, MD: 17.8% Rent](renters-and-homeowners-crofton-md.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/crofton-md>
+- [Renters and Homeowners in Curry County, NM: 37.3% Rent](renters-and-homeowners-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/curry-county-nm>
+- [Renters and Homeowners in Daniels County, MT: 16.9% Rent](renters-and-homeowners-daniels-county-mt.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/daniels-county-mt>
+- [Renters and Homeowners in De Baca County, NM: 28.5% Rent](renters-and-homeowners-de-baca-county-nm.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/de-baca-county-nm>
+- [Renters and Homeowners in Delaware County, NY: 22.7% Rent](renters-and-homeowners-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/delaware-county-ny>
+- [Renters and Homeowners in Deuel County, NE: 18.4% Rent](renters-and-homeowners-deuel-county-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/deuel-county-ne>
+- [Renters and Homeowners in Doniphan County, KS: 18.9% Rent](renters-and-homeowners-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/doniphan-county-ks>
+- [Renters and Homeowners in Drexel Hill, PA: 36.6% Rent](renters-and-homeowners-drexel-hill-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/drexel-hill-pa>
+- [Renters and Homeowners in Duval County, TX: 29.6% Rent](renters-and-homeowners-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/duval-county-tx>
+- [Renters and Homeowners in Eastmont, WA: 11.2% Rent](renters-and-homeowners-eastmont-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/eastmont-wa>
+- [Renters and Homeowners in El Dorado County, CA: 22.8% Rent](renters-and-homeowners-el-dorado-county-ca.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/el-dorado-county-ca>
+- [Renters and Homeowners in Ellis County, OK: 17.9% Rent](renters-and-homeowners-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/ellis-county-ok>
+- [Renters and Homeowners in Erath County, TX: 36.9% Rent](renters-and-homeowners-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/erath-county-tx>
+- [Renters and Homeowners in Evans County, GA: 34.6% Rent](renters-and-homeowners-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/evans-county-ga>
+- [Renters and Homeowners in Fairfield, ME: 38.7% Rent](renters-and-homeowners-fairfield-me.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/fairfield-me>
+- [Renters and Homeowners in Fayette County, AL: 21.6% Rent](renters-and-homeowners-fayette-county-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/fayette-county-al>
+- [Renters and Homeowners in Flagler County, FL: 17.0% Rent](renters-and-homeowners-flagler-county-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/flagler-county-fl>
+- [Renters and Homeowners in Forest Hills, MI: 6.0% Rent](renters-and-homeowners-forest-hills-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/forest-hills-mi>
+- [Renters and Homeowners in Fort Polk North, LA: 97.8% Rent](renters-and-homeowners-fort-polk-north-la.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/fort-polk-north-la>
+- [Renters and Homeowners in Franklin County, IL: 25.9% Rent](renters-and-homeowners-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/franklin-county-il>
+- [Renters and Homeowners in Freeborn County, MN: 20.5% Rent](renters-and-homeowners-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/freeborn-county-mn>
+- [Renters and Homeowners in Gaffney, SC: 49.5% Rent](renters-and-homeowners-gaffney-sc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/gaffney-sc>
+- [Renters and Homeowners in Garland County, AR: 30.6% Rent](renters-and-homeowners-garland-county-ar.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/garland-county-ar>
+- [Renters and Homeowners in Gibson County, TN: 31.2% Rent](renters-and-homeowners-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/gibson-county-tn>
+- [Renters and Homeowners in Glendive, MT: 29.7% Rent](renters-and-homeowners-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/glendive-mt>
+- [Renters and Homeowners in Goshen, IN: 38.5% Rent](renters-and-homeowners-goshen-in.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/goshen-in>
+- [Renters and Homeowners in Grant County, MN: 20.8% Rent](renters-and-homeowners-grant-county-mn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/grant-county-mn>
+- [Renters and Homeowners in Green County, WI: 24.1% Rent](renters-and-homeowners-green-county-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/green-county-wi>
+- [Renters and Homeowners in Greenville, AL: 56.3% Rent](renters-and-homeowners-greenville-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/greenville-al>
+- [Renters and Homeowners in Grove City, OH: 28.6% Rent](renters-and-homeowners-grove-city-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/grove-city-oh>
+- [Renters and Homeowners in Hall County, NE: 38.0% Rent](renters-and-homeowners-hall-county-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hall-county-ne>
+- [Renters and Homeowners in Hancock County, IN: 20.5% Rent](renters-and-homeowners-hancock-county-in.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hancock-county-in>
+- [Renters and Homeowners in Harmon County, OK: 30.3% Rent](renters-and-homeowners-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/harmon-county-ok>
+- [Renters and Homeowners in Haskell, AR: 17.8% Rent](renters-and-homeowners-haskell-ar.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/haskell-ar>
+- [Renters and Homeowners in Heber Springs, AR: 32.4% Rent](renters-and-homeowners-heber-springs-ar.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/heber-springs-ar>
+- [Renters and Homeowners in Henry County, KY: 23.7% Rent](renters-and-homeowners-henry-county-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/henry-county-ky>
+- [Renters and Homeowners in High Ridge, MO: 9.3% Rent](renters-and-homeowners-high-ridge-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/high-ridge-mo>
+- [Renters and Homeowners in Hoffman Estates, IL: 25.8% Rent](renters-and-homeowners-hoffman-estates-il.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hoffman-estates-il>
+- [Renters and Homeowners in Hopkins County, KY: 29.3% Rent](renters-and-homeowners-hopkins-county-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hopkins-county-ky>
+- [Renters and Homeowners in Hudson County, NJ: 69.3% Rent](renters-and-homeowners-hudson-county-nj.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hudson-county-nj>
+- [Renters and Homeowners in Hutchinson County, TX: 16.7% Rent](renters-and-homeowners-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/hutchinson-county-tx>
+- [Renters and Homeowners in Inwood, WV: 15.7% Rent](renters-and-homeowners-inwood-wv.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/inwood-wv>
+- [Renters and Homeowners in Jackson County, AL: 24.9% Rent](renters-and-homeowners-jackson-county-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/jackson-county-al>
+- [Renters and Homeowners in Jamestown, ND: 45.4% Rent](renters-and-homeowners-jamestown-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/jamestown-nd>
+- [Renters and Homeowners in Jefferson County, OK: 29.1% Rent](renters-and-homeowners-jefferson-county-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/jefferson-county-ok>
+- [Renters and Homeowners in Johnson County, IL: 18.0% Rent](renters-and-homeowners-johnson-county-il.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/johnson-county-il>
+- [Renters and Homeowners in Kahaluu-Keauhou, HI: 21.2% Rent](renters-and-homeowners-kahaluu-keauhou-hi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/kahaluu-keauhou-hi>
+- [Renters and Homeowners in Kearny, NJ: 57.1% Rent](renters-and-homeowners-kearny-nj.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/kearny-nj>
+- [Renters and Homeowners in Kernersville, NC: 39.5% Rent](renters-and-homeowners-kernersville-nc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/kernersville-nc>
+- [Renters and Homeowners in Kingsport, TN: 39.9% Rent](renters-and-homeowners-kingsport-tn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/kingsport-tn>
+- [Renters and Homeowners in Knoxville, TN: 53.4% Rent](renters-and-homeowners-knoxville-tn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/knoxville-tn>
+- [Renters and Homeowners in Lafayette County, FL: 22.8% Rent](renters-and-homeowners-lafayette-county-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lafayette-county-fl>
+- [Renters and Homeowners in Lake of the Woods, VA: 4.4% Rent](renters-and-homeowners-lake-of-the-woods-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lake-of-the-woods-va>
+- [Renters and Homeowners in Lancaster, PA: 51.4% Rent](renters-and-homeowners-lancaster-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lancaster-pa>
+- [Renters and Homeowners in Lauderdale County, MS: 34.9% Rent](renters-and-homeowners-lauderdale-county-ms.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lauderdale-county-ms>
+- [Renters and Homeowners in Lea County, NM: 28.8% Rent](renters-and-homeowners-lea-county-nm.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lea-county-nm>
+- [Renters and Homeowners in Leland, NC: 19.4% Rent](renters-and-homeowners-leland-nc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/leland-nc>
+- [Renters and Homeowners in Lewisville, TX: 53.7% Rent](renters-and-homeowners-lewisville-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lewisville-tx>
+- [Renters and Homeowners in Lincoln County, NE: 34.4% Rent](renters-and-homeowners-lincoln-county-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/lincoln-county-ne>
+- [Renters and Homeowners in Little River, SC: 23.4% Rent](renters-and-homeowners-little-river-sc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/little-river-sc>
+- [Renters and Homeowners in Londonderry, NH: 16.2% Rent](renters-and-homeowners-londonderry-nh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/londonderry-nh>
+- [Renters and Homeowners in Love County, OK: 27.0% Rent](renters-and-homeowners-love-county-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/love-county-ok>
+- [Renters and Homeowners in Mableton, GA: 35.4% Rent](renters-and-homeowners-mableton-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mableton-ga>
+- [Renters and Homeowners in Madison, IL: 50.0% Rent](renters-and-homeowners-madison-il.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/madison-il>
+- [Renters and Homeowners in Mandan, ND: 31.0% Rent](renters-and-homeowners-mandan-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mandan-nd>
+- [Renters and Homeowners in Marion County, KY: 22.3% Rent](renters-and-homeowners-marion-county-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/marion-county-ky>
+- [Renters and Homeowners in Martin County, KY: 15.1% Rent](renters-and-homeowners-martin-county-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/martin-county-ky>
+- [Renters and Homeowners in Mayfield, KY: 38.1% Rent](renters-and-homeowners-mayfield-ky.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mayfield-ky>
+- [Renters and Homeowners in McLean County, ND: 15.8% Rent](renters-and-homeowners-mclean-county-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mclean-county-nd>
+- [Renters and Homeowners in Meigs County, OH: 24.6% Rent](renters-and-homeowners-meigs-county-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/meigs-county-oh>
+- [Renters and Homeowners in Meriwether County, GA: 27.0% Rent](renters-and-homeowners-meriwether-county-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/meriwether-county-ga>
+- [Renters and Homeowners in Middletown, DE: 23.2% Rent](renters-and-homeowners-middletown-de.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/middletown-de>
+- [Renters and Homeowners in Mills, WY: 24.9% Rent](renters-and-homeowners-mills-wy.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mills-wy>
+- [Renters and Homeowners in Mississippi County, AR: 40.0% Rent](renters-and-homeowners-mississippi-county-ar.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mississippi-county-ar>
+- [Renters and Homeowners in Monroe County, MI: 18.3% Rent](renters-and-homeowners-monroe-county-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/monroe-county-mi>
+- [Renters and Homeowners in Montgomery County, OH: 37.5% Rent](renters-and-homeowners-montgomery-county-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/montgomery-county-oh>
+- [Renters and Homeowners in Morgan County, MO: 20.3% Rent](renters-and-homeowners-morgan-county-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/morgan-county-mo>
+- [Renters and Homeowners in Mount Pleasant, WI: 23.2% Rent](renters-and-homeowners-mount-pleasant-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/mount-pleasant-wi>
+- [Renters and Homeowners in Muskegon Heights, MI: 55.1% Rent](renters-and-homeowners-muskegon-heights-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/muskegon-heights-mi>
+- [Renters and Homeowners in Needham, MA: 16.9% Rent](renters-and-homeowners-needham-ma.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/needham-ma>
+- [Renters and Homeowners in New Kent County, VA: 7.4% Rent](renters-and-homeowners-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/new-kent-county-va>
+- [Renters and Homeowners in Newton County, AR: 23.5% Rent](renters-and-homeowners-newton-county-ar.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/newton-county-ar>
+- [Renters and Homeowners in Norfolk, NE: 39.1% Rent](renters-and-homeowners-norfolk-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/norfolk-ne>
+- [Renters and Homeowners in North Rock Springs, WY: 0.0% Rent](renters-and-homeowners-north-rock-springs-wy.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/north-rock-springs-wy>
+- [Renters and Homeowners in Norwich, CT: 46.2% Rent](renters-and-homeowners-norwich-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/norwich-ct>
+- [Renters and Homeowners in Oatfield, OR: 14.8% Rent](renters-and-homeowners-oatfield-or.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/oatfield-or>
+- [Renters and Homeowners in Okfuskee County, OK: 31.2% Rent](renters-and-homeowners-okfuskee-county-ok.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/okfuskee-county-ok>
+- [Renters and Homeowners in Orange, CA: 43.3% Rent](renters-and-homeowners-orange-ca.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/orange-ca>
+- [Renters and Homeowners in Oskaloosa, IA: 39.2% Rent](renters-and-homeowners-oskaloosa-ia.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/oskaloosa-ia>
+- [Renters and Homeowners in Oxford, OH: 65.7% Rent](renters-and-homeowners-oxford-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/oxford-oh>
+- [Renters and Homeowners in Park County, WY: 24.7% Rent](renters-and-homeowners-park-county-wy.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/park-county-wy>
+- [Renters and Homeowners in Payson, AZ: 24.3% Rent](renters-and-homeowners-payson-az.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/payson-az>
+- [Renters and Homeowners in Pepper Pike, OH: 4.7% Rent](renters-and-homeowners-pepper-pike-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/pepper-pike-oh>
+- [Renters and Homeowners in Philadelphia County, PA: 48.2% Rent](renters-and-homeowners-philadelphia-county-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/philadelphia-county-pa>
+- [Renters and Homeowners in Pike Creek, DE: 12.5% Rent](renters-and-homeowners-pike-creek-de.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/pike-creek-de>
+- [Renters and Homeowners in Placer County, CA: 25.2% Rent](renters-and-homeowners-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/placer-county-ca>
+- [Renters and Homeowners in Pointe Coupee Parish, LA: 20.0% Rent](renters-and-homeowners-pointe-coupee-parish-la.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/pointe-coupee-parish-la>
+- [Renters and Homeowners in Portage County, OH: 29.9% Rent](renters-and-homeowners-portage-county-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/portage-county-oh>
+- [Renters and Homeowners in Prairie Heights, WA: 3.9% Rent](renters-and-homeowners-prairie-heights-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/prairie-heights-wa>
+- [Renters and Homeowners in Pueblo West, CO: 12.7% Rent](renters-and-homeowners-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/pueblo-west-co>
+- [Renters and Homeowners in Racine County, WI: 29.0% Rent](renters-and-homeowners-racine-county-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/racine-county-wi>
+- [Renters and Homeowners in Rappahannock County, VA: 26.6% Rent](renters-and-homeowners-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/rappahannock-county-va>
+- [Renters and Homeowners in Refugio County, TX: 23.0% Rent](renters-and-homeowners-refugio-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/refugio-county-tx>
+- [Renters and Homeowners in Richmond, CA: 45.3% Rent](renters-and-homeowners-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/richmond-ca>
+- [Renters and Homeowners in Riverton, UT: 15.1% Rent](renters-and-homeowners-riverton-ut.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/riverton-ut>
+- [Renters and Homeowners in Rockland County, NY: 32.1% Rent](renters-and-homeowners-rockland-county-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/rockland-county-ny>
+- [Renters and Homeowners in Routt County, CO: 24.0% Rent](renters-and-homeowners-routt-county-co.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/routt-county-co>
+- [Renters and Homeowners in Saguache County, CO: 23.1% Rent](renters-and-homeowners-saguache-county-co.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/saguache-county-co>
+- [Renters and Homeowners in San Jacinto County, TX: 15.4% Rent](renters-and-homeowners-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/san-jacinto-county-tx>
+- [Renters and Homeowners in Santa Barbara County, CA: 47.6% Rent](renters-and-homeowners-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/santa-barbara-county-ca>
+- [Renters and Homeowners in Schofield Barracks, HI: 100.0% Rent](renters-and-homeowners-schofield-barracks-hi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/schofield-barracks-hi>
+- [Renters and Homeowners in Seaside, OR: 52.0% Rent](renters-and-homeowners-seaside-or.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/seaside-or>
+- [Renters and Homeowners in Shackle Island, TN: 7.0% Rent](renters-and-homeowners-shackle-island-tn.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/shackle-island-tn>
+- [Renters and Homeowners in Shenandoah, LA: 24.2% Rent](renters-and-homeowners-shenandoah-la.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/shenandoah-la>
+- [Renters and Homeowners in Sierra County, NM: 28.2% Rent](renters-and-homeowners-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/sierra-county-nm>
+- [Renters and Homeowners in South Central Connecticut Planning Region, CT](renters-and-homeowners-south-central-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/south-central-connecticut-planning-region-ct>
+- [Renters and Homeowners in Southwood Acres, CT: 12.3% Rent](renters-and-homeowners-southwood-acres-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/southwood-acres-ct>
+- [Renters and Homeowners in Springfield, OR: 45.0% Rent](renters-and-homeowners-springfield-or.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/springfield-or>
+- [Renters and Homeowners in St. Landry Parish, LA: 29.9% Rent](renters-and-homeowners-st-landry-parish-la.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/st-landry-parish-la>
+- [Renters and Homeowners in Starke County, IN: 17.0% Rent](renters-and-homeowners-starke-county-in.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/starke-county-in>
+- [Renters and Homeowners in Stock Island, FL: 72.4% Rent](renters-and-homeowners-stock-island-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/stock-island-fl>
+- [Renters and Homeowners in Sullivan County, MO: 24.9% Rent](renters-and-homeowners-sullivan-county-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/sullivan-county-mo>
+- [Renters and Homeowners in Sunrise Manor, NV: 48.3% Rent](renters-and-homeowners-sunrise-manor-nv.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/sunrise-manor-nv>
+- [Renters and Homeowners in Tamarac, FL: 23.8% Rent](renters-and-homeowners-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tamarac-fl>
+- [Renters and Homeowners in Tempe, AZ: 57.7% Rent](renters-and-homeowners-tempe-az.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tempe-az>
+- [Renters and Homeowners in Three Lakes, WA: 3.8% Rent](renters-and-homeowners-three-lakes-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/three-lakes-wa>
+- [Renters and Homeowners in Tonawanda Town, NY: 26.9% Rent](renters-and-homeowners-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tonawanda-town-ny>
+- [Renters and Homeowners in Tripp County, SD: 31.6% Rent](renters-and-homeowners-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tripp-county-sd>
+- [Renters and Homeowners in Tuskegee, AL: 59.1% Rent](renters-and-homeowners-tuskegee-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tuskegee-al>
+- [Renters and Homeowners in Union Grove, WI: 51.1% Rent](renters-and-homeowners-union-grove-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/union-grove-wi>
+- [Renters and Homeowners in Valley City, ND: 44.5% Rent](renters-and-homeowners-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/valley-city-nd>
+- [Renters and Homeowners in Verona, WI: 32.6% Rent](renters-and-homeowners-verona-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/verona-wi>
+- [Renters and Homeowners in Wahkiakum County, WA: 16.8% Rent](renters-and-homeowners-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wahkiakum-county-wa>
+- [Renters and Homeowners in Waller, TX: 65.6% Rent](renters-and-homeowners-waller-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/waller-tx>
+- [Renters and Homeowners in Warrensburg, MO: 53.8% Rent](renters-and-homeowners-warrensburg-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/warrensburg-mo>
+- [Renters and Homeowners in Washington County, VA: 24.2% Rent](renters-and-homeowners-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/washington-county-va>
+- [Renters and Homeowners in Waverly, NE: 19.0% Rent](renters-and-homeowners-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/waverly-ne>
+- [Renters and Homeowners in Webster, TX: 77.6% Rent](renters-and-homeowners-webster-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/webster-tx>
+- [Renters and Homeowners in West Haven, CT: 49.4% Rent](renters-and-homeowners-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/west-haven-ct>
+- [Renters and Homeowners in Westgate, FL: 63.5% Rent](renters-and-homeowners-westgate-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/westgate-fl>
