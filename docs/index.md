@@ -3555,3 +3555,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in ZIP Code 88201 (Roswell, NM): 26.4% Live Alone](household-size-88201.md) — source: <https://www.aptologia.com/us/studies/household-size/88201>
 - [Household Size in ZIP Code 89113 (Las Vegas, NV): 31.8% Live Alone](household-size-89113.md) — source: <https://www.aptologia.com/us/studies/household-size/89113>
 - [Household Size in ZIP Code 89433 (Sun Valley, NV): 20.2% Live Alone](household-size-89433.md) — source: <https://www.aptologia.com/us/studies/household-size/89433>
+- [Household Size in ZIP Code 91730 (Rancho Cucamonga, CA): 24.5% Live Alone](household-size-91730.md) — source: <https://www.aptologia.com/us/studies/household-size/91730>
+- [Household Size in ZIP Code 93535 (Lancaster, CA): 18.9% Live Alone](household-size-93535.md) — source: <https://www.aptologia.com/us/studies/household-size/93535>
+- [Household Size in ZIP Code 96716 (Hanapepe, HI): 13.8% Live Alone](household-size-96716.md) — source: <https://www.aptologia.com/us/studies/household-size/96716>
+- [Household Size in ZIP Code 96779 (Paia, HI): 16.8% Live Alone](household-size-96779.md) — source: <https://www.aptologia.com/us/studies/household-size/96779>
+- [Household Size in ZIP Code 97062 (Tualatin, OR): 22.5% Live Alone](household-size-97062.md) — source: <https://www.aptologia.com/us/studies/household-size/97062>
+- [Household Size in ZIP Code 97303 (Salem, OR): 24.4% Live Alone](household-size-97303.md) — source: <https://www.aptologia.com/us/studies/household-size/97303>
+- [Household Size in ZIP Code 98004 (Bellevue, WA): 39.7% Live Alone](household-size-98004.md) — source: <https://www.aptologia.com/us/studies/household-size/98004>
+- [Household Size in ZIP Code 98223 (Arlington, WA): 23.9% Live Alone](household-size-98223.md) — source: <https://www.aptologia.com/us/studies/household-size/98223>
+- [Household Size in ZIP Code 99223 (Spokane, WA): 29.9% Live Alone](household-size-99223.md) — source: <https://www.aptologia.com/us/studies/household-size/99223>
+- [Household Size in ZIP Code 99674 (Sutton, AK): 31.6% Live Alone](household-size-99674.md) — source: <https://www.aptologia.com/us/studies/household-size/99674>
+- [Household Size in Adair County, KY: 30.4% Live Alone](household-size-adair-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/adair-county-ky>
+- [Household Size in Alameda County, CA: 25.5% Live Alone](household-size-alameda-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/alameda-county-ca>
+- [Household Size in Allen County, OH: 32.8% Live Alone](household-size-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/allen-county-oh>
+- [Household Size in Anchorage Municipality, AK: 28.5% Live Alone](household-size-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/anchorage-municipality-ak>
+- [Household Size in Appanoose County, IA: 31.9% Live Alone](household-size-appanoose-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/appanoose-county-ia>
+- [Household Size in Asheboro, NC: 40.0% Live Alone](household-size-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/asheboro-nc>
+- [Household Size in Auburn, ME: 34.5% Live Alone](household-size-auburn-me.md) — source: <https://www.aptologia.com/us/studies/household-size/auburn-me>
+- [Household Size in Bailey County, TX: 22.1% Live Alone](household-size-bailey-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/bailey-county-tx>
+- [Household Size in Barnes County, ND: 40.9% Live Alone](household-size-barnes-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/barnes-county-nd>
+- [Household Size in Bay Hill, FL: 8.5% Live Alone](household-size-bay-hill-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/bay-hill-fl>
+- [Household Size in Bee County, TX: 30.2% Live Alone](household-size-bee-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/bee-county-tx>
+- [Household Size in Bennington County, VT: 33.5% Live Alone](household-size-bennington-county-vt.md) — source: <https://www.aptologia.com/us/studies/household-size/bennington-county-vt>
+- [Household Size in Berwyn, IL: 28.2% Live Alone](household-size-berwyn-il.md) — source: <https://www.aptologia.com/us/studies/household-size/berwyn-il>
+- [Household Size in Bishop, CA: 55.7% Live Alone](household-size-bishop-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/bishop-ca>
+- [Household Size in Bluefield, WV: 30.0% Live Alone](household-size-bluefield-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/bluefield-wv>
+- [Household Size in Bosque Farms, NM: 21.5% Live Alone](household-size-bosque-farms-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/bosque-farms-nm>
+- [Household Size in Brandon, MS: 25.6% Live Alone](household-size-brandon-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/brandon-ms>
+- [Household Size in Bristol, CT: 29.3% Live Alone](household-size-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/bristol-ct>
+- [Household Size in Brownsburg, IN: 19.7% Live Alone](household-size-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/household-size/brownsburg-in>
+- [Household Size in Bulloch County, GA: 28.3% Live Alone](household-size-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/bulloch-county-ga>
+- [Household Size in Butte, AK: 19.1% Live Alone](household-size-butte-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/butte-ak>
+- [Household Size in Calhoun County, SC: 31.6% Live Alone](household-size-calhoun-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/calhoun-county-sc>
+- [Household Size in Canadian County, OK: 22.3% Live Alone](household-size-canadian-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/canadian-county-ok>
+- [Household Size in Carnot-Moon, PA: 26.8% Live Alone](household-size-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/carnot-moon-pa>
+- [Household Size in Carver County, MN: 20.9% Live Alone](household-size-carver-county-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/carver-county-mn>
+- [Household Size in Cecil County, MD: 24.6% Live Alone](household-size-cecil-county-md.md) — source: <https://www.aptologia.com/us/studies/household-size/cecil-county-md>
+- [Household Size in Champaign County, IL: 37.7% Live Alone](household-size-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/champaign-county-il>
+- [Household Size in Chautauqua County, KS: 30.6% Live Alone](household-size-chautauqua-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/chautauqua-county-ks>
+- [Household Size in Chesterfield County, SC: 32.7% Live Alone](household-size-chesterfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/chesterfield-county-sc>
+- [Household Size in Chugach Census Area, AK: 28.7% Live Alone](household-size-chugach-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/chugach-census-area-ak>
+- [Household Size in Clarke County, AL: 35.6% Live Alone](household-size-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/clarke-county-al>
+- [Household Size in Clayton, MO: 42.8% Live Alone](household-size-clayton-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/clayton-mo>
+- [Household Size in Clinton County, OH: 30.4% Live Alone](household-size-clinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/clinton-county-oh>
+- [Household Size in Coleytown, CT: 9.8% Live Alone](household-size-coleytown-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/coleytown-ct>
+- [Household Size in Columbiana County, OH: 32.5% Live Alone](household-size-columbiana-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/columbiana-county-oh>
+- [Household Size in Conway, SC: 32.8% Live Alone](household-size-conway-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/conway-sc>
+- [Household Size in Cos Cob, CT: 22.2% Live Alone](household-size-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/cos-cob-ct>
+- [Household Size in Crawford County, KS: 32.0% Live Alone](household-size-crawford-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/crawford-county-ks>
+- [Household Size in Crystal Lake, IL: 20.6% Live Alone](household-size-crystal-lake-il.md) — source: <https://www.aptologia.com/us/studies/household-size/crystal-lake-il>
+- [Household Size in Dacula, GA: 15.5% Live Alone](household-size-dacula-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/dacula-ga>
+- [Household Size in Dauphin County, PA: 31.8% Live Alone](household-size-dauphin-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/dauphin-county-pa>
+- [Household Size in Decatur County, KS: 40.5% Live Alone](household-size-decatur-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/decatur-county-ks>
+- [Household Size in Deltona, FL: 17.7% Live Alone](household-size-deltona-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/deltona-fl>
+- [Household Size in Dewey-Humboldt, AZ: 13.4% Live Alone](household-size-dewey-humboldt-az.md) — source: <https://www.aptologia.com/us/studies/household-size/dewey-humboldt-az>
+- [Household Size in Dorchester County, MD: 33.0% Live Alone](household-size-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/household-size/dorchester-county-md>
+- [Household Size in Dubois County, IN: 26.5% Live Alone](household-size-dubois-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/dubois-county-in>
+- [Household Size in Eagle County, CO: 27.3% Live Alone](household-size-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/eagle-county-co>
+- [Household Size in Eastpointe, MI: 29.1% Live Alone](household-size-eastpointe-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/eastpointe-mi>
+- [Household Size in El Dorado, KS: 35.2% Live Alone](household-size-el-dorado-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/el-dorado-ks>
+- [Household Size in Elkton, VA: 43.6% Live Alone](household-size-elkton-va.md) — source: <https://www.aptologia.com/us/studies/household-size/elkton-va>
+- [Household Size in Englewood, CO: 43.0% Live Alone](household-size-englewood-co.md) — source: <https://www.aptologia.com/us/studies/household-size/englewood-co>
+- [Household Size in Eureka County, NV: 33.1% Live Alone](household-size-eureka-county-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/eureka-county-nv>
+- [Household Size in Fairfield, OH: 33.3% Live Alone](household-size-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/fairfield-oh>
+- [Household Size in Fayette County, GA: 19.8% Live Alone](household-size-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/fayette-county-ga>
+- [Household Size in Flagler County, FL: 24.9% Live Alone](household-size-flagler-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/flagler-county-fl>
+- [Household Size in Forest Hills, TN: 12.1% Live Alone](household-size-forest-hills-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/forest-hills-tn>
+- [Household Size in Fort Wayne, IN: 33.9% Live Alone](household-size-fort-wayne-in.md) — source: <https://www.aptologia.com/us/studies/household-size/fort-wayne-in>
+- [Household Size in Franklin County, NY: 31.2% Live Alone](household-size-franklin-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/franklin-county-ny>
+- [Household Size in Fresno, CA: 25.6% Live Alone](household-size-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/fresno-ca>
+- [Household Size in Galena, IL: 48.8% Live Alone](household-size-galena-il.md) — source: <https://www.aptologia.com/us/studies/household-size/galena-il>
+- [Household Size in Garvin County, OK: 30.0% Live Alone](household-size-garvin-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/garvin-county-ok>
+- [Household Size in Giles County, VA: 31.1% Live Alone](household-size-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/giles-county-va>
+- [Household Size in Gloucester, MA: 33.5% Live Alone](household-size-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/gloucester-ma>
+- [Household Size in Gove County, KS: 34.8% Live Alone](household-size-gove-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/gove-county-ks>
+- [Household Size in Grant County, NM: 38.9% Live Alone](household-size-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/grant-county-nm>
+- [Household Size in Green County, WI: 32.5% Live Alone](household-size-green-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/green-county-wi>
+- [Household Size in Greenville, MS: 41.7% Live Alone](household-size-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/greenville-ms>
+- [Household Size in Guadalupe County, TX: 21.1% Live Alone](household-size-guadalupe-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/guadalupe-county-tx>
+- [Household Size in Hamblen County, TN: 28.0% Live Alone](household-size-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/hamblen-county-tn>
+- [Household Size in Hancock County, ME: 32.1% Live Alone](household-size-hancock-county-me.md) — source: <https://www.aptologia.com/us/studies/household-size/hancock-county-me>
+- [Household Size in Harnett County, NC: 25.2% Live Alone](household-size-harnett-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/harnett-county-nc>
+- [Household Size in Harwich Port, MA: 50.5% Live Alone](household-size-harwich-port-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/harwich-port-ma>
+- [Household Size in Heber, UT: 17.7% Live Alone](household-size-heber-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/heber-ut>
+- [Household Size in Henry County, VA: 35.2% Live Alone](household-size-henry-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/henry-county-va>
+- [Household Size in Highland, UT: 7.4% Live Alone](household-size-highland-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/highland-ut>
+- [Household Size in Holladay, UT: 26.8% Live Alone](household-size-holladay-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/holladay-ut>
+- [Household Size in Hopkins County, KY: 28.7% Live Alone](household-size-hopkins-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/hopkins-county-ky>
+- [Household Size in Hudson County, NJ: 31.4% Live Alone](household-size-hudson-county-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/hudson-county-nj>
+- [Household Size in Hutchinson County, TX: 32.4% Live Alone](household-size-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/hutchinson-county-tx>
+- [Household Size in Iosco County, MI: 38.5% Live Alone](household-size-iosco-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/iosco-county-mi>
+- [Household Size in Jackson County, FL: 33.0% Live Alone](household-size-jackson-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/jackson-county-fl>
+- [Household Size in Jamestown, CA: 59.9% Live Alone](household-size-jamestown-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/jamestown-ca>
+- [Household Size in Jefferson County, OH: 33.5% Live Alone](household-size-jefferson-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/jefferson-county-oh>
+- [Household Size in Johnson County, GA: 35.3% Live Alone](household-size-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/johnson-county-ga>
+- [Household Size in Juniata County, PA: 24.8% Live Alone](household-size-juniata-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/juniata-county-pa>
+- [Household Size in Kearney County, NE: 28.4% Live Alone](household-size-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/kearney-county-ne>
+- [Household Size in Kenton County, KY: 29.8% Live Alone](household-size-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/kenton-county-ky>
+- [Household Size in Kingman, AZ: 29.4% Live Alone](household-size-kingman-az.md) — source: <https://www.aptologia.com/us/studies/household-size/kingman-az>
+- [Household Size in Knox County, IN: 32.9% Live Alone](household-size-knox-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/knox-county-in>
+- [Household Size in Lackawanna County, PA: 33.3% Live Alone](household-size-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/lackawanna-county-pa>
+- [Household Size in Lake County, TN: 39.1% Live Alone](household-size-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/lake-county-tn>
+- [Household Size in Lancaster County, SC: 28.1% Live Alone](household-size-lancaster-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/lancaster-county-sc>
+- [Household Size in Latah County, ID: 27.9% Live Alone](household-size-latah-county-id.md) — source: <https://www.aptologia.com/us/studies/household-size/latah-county-id>
+- [Household Size in Le Claire, IA: 21.5% Live Alone](household-size-le-claire-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/le-claire-ia>
+- [Household Size in Lee's Summit, MO: 24.9% Live Alone](household-size-lees-summit-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/lees-summit-mo>
+- [Household Size in Lewis County, MO: 35.0% Live Alone](household-size-lewis-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/lewis-county-mo>
+- [Household Size in Lincoln County, GA: 20.9% Live Alone](household-size-lincoln-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/lincoln-county-ga>
+- [Household Size in Lino Lakes, MN: 18.5% Live Alone](household-size-lino-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/lino-lakes-mn>
+- [Household Size in Logan County, WV: 28.1% Live Alone](household-size-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/logan-county-wv>
+- [Household Size in Louisburg, NC: 46.6% Live Alone](household-size-louisburg-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/louisburg-nc>
+- [Household Size in Lynnfield, MA: 17.7% Live Alone](household-size-lynnfield-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/lynnfield-ma>
+- [Household Size in Madison County, NY: 29.8% Live Alone](household-size-madison-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/madison-county-ny>
+- [Household Size in Manchester, MO: 27.5% Live Alone](household-size-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/manchester-mo>
+- [Household Size in Marion County, AR: 28.1% Live Alone](household-size-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/marion-county-ar>
+- [Household Size in Marshall County, MN: 32.7% Live Alone](household-size-marshall-county-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/marshall-county-mn>
+- [Household Size in Matanuska-Susitna Borough, AK: 24.0% Live Alone](household-size-matanuska-susitna-borough-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/matanuska-susitna-borough-ak>
+- [Household Size in McIntosh County, OK: 30.1% Live Alone](household-size-mcintosh-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/mcintosh-county-ok>
+- [Household Size in Medford, OR: 30.1% Live Alone](household-size-medford-or.md) — source: <https://www.aptologia.com/us/studies/household-size/medford-or>
+- [Household Size in Mercer County, PA: 33.6% Live Alone](household-size-mercer-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/mercer-county-pa>
+- [Household Size in Middlefield, OH: 49.7% Live Alone](household-size-middlefield-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/middlefield-oh>
+- [Household Size in Miller County, AR: 33.7% Live Alone](household-size-miller-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/miller-county-ar>
+- [Household Size in Minnetrista, MN: 8.9% Live Alone](household-size-minnetrista-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/minnetrista-mn>
+- [Household Size in Mono County, CA: 28.6% Live Alone](household-size-mono-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/mono-county-ca>
+- [Household Size in Montgomery, AL: 36.6% Live Alone](household-size-montgomery-al.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-al>
+- [Household Size in Mooresville, NC: 25.1% Live Alone](household-size-mooresville-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/mooresville-nc>
+- [Household Size in Moss Point, MS: 32.9% Live Alone](household-size-moss-point-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/moss-point-ms>
+- [Household Size in Mundelein, IL: 24.6% Live Alone](household-size-mundelein-il.md) — source: <https://www.aptologia.com/us/studies/household-size/mundelein-il>
+- [Household Size in Narragansett Pier, RI: 46.0% Live Alone](household-size-narragansett-pier-ri.md) — source: <https://www.aptologia.com/us/studies/household-size/narragansett-pier-ri>
+- [Household Size in New Bedford, MA: 36.5% Live Alone](household-size-new-bedford-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/new-bedford-ma>
+- [Household Size in Newark, OH: 32.4% Live Alone](household-size-newark-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/newark-oh>
+- [Household Size in Nicholasville, KY: 27.2% Live Alone](household-size-nicholasville-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/nicholasville-ky>
+- [Household Size in North Braddock, PA: 53.9% Live Alone](household-size-north-braddock-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/north-braddock-pa>
+- [Household Size in Northampton County, PA: 26.1% Live Alone](household-size-northampton-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/northampton-county-pa>
+- [Household Size in Oak Hill, ME: 40.5% Live Alone](household-size-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/household-size/oak-hill-me>
+- [Household Size in Oconomowoc, WI: 28.5% Live Alone](household-size-oconomowoc-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/oconomowoc-wi>
+- [Household Size in Old Town, ME: 33.0% Live Alone](household-size-old-town-me.md) — source: <https://www.aptologia.com/us/studies/household-size/old-town-me>
+- [Household Size in Orangeburg County, SC: 35.3% Live Alone](household-size-orangeburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/orangeburg-county-sc>
+- [Household Size in Otoe County, NE: 30.9% Live Alone](household-size-otoe-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/otoe-county-ne>
+- [Household Size in Pacolet, SC: 45.6% Live Alone](household-size-pacolet-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/pacolet-sc>
+- [Household Size in Park Rapids, MN: 44.9% Live Alone](household-size-park-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/park-rapids-mn>
+- [Household Size in Pawnee County, OK: 26.3% Live Alone](household-size-pawnee-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/pawnee-county-ok>
+- [Household Size in Peoria, IL: 41.3% Live Alone](household-size-peoria-il.md) — source: <https://www.aptologia.com/us/studies/household-size/peoria-il>
+- [Household Size in Phelps County, MO: 28.6% Live Alone](household-size-phelps-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/phelps-county-mo>
+- [Household Size in Pike County, OH: 30.3% Live Alone](household-size-pike-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/pike-county-oh>
+- [Household Size in Plainfield, NJ: 17.9% Live Alone](household-size-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/plainfield-nj>
+- [Household Size in Polk County, GA: 23.4% Live Alone](household-size-polk-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/polk-county-ga>
+- [Household Size in Portage, MI: 30.2% Live Alone](household-size-portage-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/portage-mi>
+- [Household Size in Prairie Grove, AR: 23.7% Live Alone](household-size-prairie-grove-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/prairie-grove-ar>
+- [Household Size in Provo, UT: 14.4% Live Alone](household-size-provo-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/provo-ut>
+- [Household Size in Queens County, NY: 27.1% Live Alone](household-size-queens-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/queens-county-ny>
+- [Household Size in Ransom County, ND: 33.3% Live Alone](household-size-ransom-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/ransom-county-nd>
+- [Household Size in Reidsville, GA: 45.4% Live Alone](household-size-reidsville-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/reidsville-ga>
+- [Household Size in Richmond, CA: 27.4% Live Alone](household-size-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/richmond-ca>
+- [Household Size in Riverview, DE: 10.5% Live Alone](household-size-riverview-de.md) — source: <https://www.aptologia.com/us/studies/household-size/riverview-de>
+- [Household Size in Rockville, CT: 45.1% Live Alone](household-size-rockville-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/rockville-ct>
+- [Household Size in Routt County, CO: 24.1% Live Alone](household-size-routt-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/routt-county-co>
+- [Household Size in Sagadahoc County, ME: 26.5% Live Alone](household-size-sagadahoc-county-me.md) — source: <https://www.aptologia.com/us/studies/household-size/sagadahoc-county-me>
+- [Household Size in San Carlos, AZ: 14.8% Live Alone](household-size-san-carlos-az.md) — source: <https://www.aptologia.com/us/studies/household-size/san-carlos-az>
+- [Household Size in Sangamon County, IL: 36.4% Live Alone](household-size-sangamon-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/sangamon-county-il>
+- [Household Size in Sawyer County, WI: 32.9% Live Alone](household-size-sawyer-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/sawyer-county-wi>
+- [Household Size in Scotts Bluff County, NE: 34.6% Live Alone](household-size-scotts-bluff-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/scotts-bluff-county-ne>
+- [Household Size in Seven Lakes, NC: 12.7% Live Alone](household-size-seven-lakes-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/seven-lakes-nc>
+- [Household Size in Shelby County, IN: 27.9% Live Alone](household-size-shelby-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/shelby-county-in>
+- [Household Size in Shirley, NY: 16.8% Live Alone](household-size-shirley-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/shirley-ny>
+- [Household Size in Solano County, CA: 24.8% Live Alone](household-size-solano-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/solano-county-ca>
+- [Household Size in South Portland, ME: 35.5% Live Alone](household-size-south-portland-me.md) — source: <https://www.aptologia.com/us/studies/household-size/south-portland-me>
+- [Household Size in Spokane Valley, WA: 28.9% Live Alone](household-size-spokane-valley-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/spokane-valley-wa>
+- [Household Size in St. Clair Shores, MI: 38.3% Live Alone](household-size-st-clair-shores-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/st-clair-shores-mi>
+- [Household Size in St. Paul, NE: 33.3% Live Alone](household-size-st-paul-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/st-paul-ne>
+- [Household Size in Stephens County, TX: 33.1% Live Alone](household-size-stephens-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/stephens-county-tx>
+- [Household Size in Stow, OH: 29.1% Live Alone](household-size-stow-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/stow-oh>
+- [Household Size in Sumner County, KS: 34.3% Live Alone](household-size-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/sumner-county-ks>
+- [Household Size in Sweetwater, TN: 42.7% Live Alone](household-size-sweetwater-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/sweetwater-tn>
+- [Household Size in Taylor County, GA: 34.5% Live Alone](household-size-taylor-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/taylor-county-ga>
+- [Household Size in Texas County, OK: 30.6% Live Alone](household-size-texas-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/texas-county-ok>
+- [Household Size in Tippecanoe County, IN: 30.9% Live Alone](household-size-tippecanoe-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/tippecanoe-county-in>
+- [Household Size in Transylvania County, NC: 31.0% Live Alone](household-size-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/transylvania-county-nc>
+- [Household Size in Tulare County, CA: 16.6% Live Alone](household-size-tulare-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/tulare-county-ca>
+- [Household Size in Union County, IA: 37.9% Live Alone](household-size-union-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/union-county-ia>
+- [Household Size in Vail, AZ: 11.1% Live Alone](household-size-vail-az.md) — source: <https://www.aptologia.com/us/studies/household-size/vail-az>
+- [Household Size in Vermilion County, IL: 36.5% Live Alone](household-size-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/vermilion-county-il>
+- [Household Size in Wabash County, IN: 31.9% Live Alone](household-size-wabash-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/wabash-county-in>
+- [Household Size in Waldron, AR: 44.3% Live Alone](household-size-waldron-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/waldron-ar>
+- [Household Size in Warren County, NC: 32.8% Live Alone](household-size-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/warren-county-nc>
+- [Household Size in Washington County, NY: 29.3% Live Alone](household-size-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/washington-county-ny>
+- [Household Size in Waukesha County, WI: 27.0% Live Alone](household-size-waukesha-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/waukesha-county-wi>
+- [Household Size in Weakley County, TN: 27.1% Live Alone](household-size-weakley-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/weakley-county-tn>
+- [Household Size in West Baton Rouge Parish, LA: 30.3% Live Alone](household-size-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/west-baton-rouge-parish-la>
+- [Household Size in West Sand Lake, NY: 7.5% Live Alone](household-size-west-sand-lake-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/west-sand-lake-ny>
+- [Household Size in Weymouth Town, MA: 35.3% Live Alone](household-size-weymouth-town-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/weymouth-town-ma>
+- [Household Size in Whitley County, KY: 26.1% Live Alone](household-size-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/whitley-county-ky>
+- [Household Size in Williamson, WV: 53.7% Live Alone](household-size-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/williamson-wv>
+- [Household Size in Winn Parish, LA: 32.9% Live Alone](household-size-winn-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/winn-parish-la>
+- [Household Size in Woodford County, KY: 24.6% Live Alone](household-size-woodford-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/woodford-county-ky>
+- [Household Size in Wyoming, MI: 28.4% Live Alone](household-size-wyoming-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/wyoming-mi>
+- [Household Size in Youngstown, OH: 41.8% Live Alone](household-size-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/youngstown-oh>
+- [Houses and Apartment Buildings in ZIP Code 01810 (Andover, MA)](houses-and-apartment-buildings-01810.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/01810>
+- [Houses and Apartment Buildings in ZIP Code 02139 (Cambridge, MA)](houses-and-apartment-buildings-02139.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/02139>
+- [Houses and Apartment Buildings in ZIP Code 02825 (Foster, RI)](houses-and-apartment-buildings-02825.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/02825>
+- [Houses and Apartment Buildings in ZIP Code 02903 (Providence, RI)](houses-and-apartment-buildings-02903.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/02903>
+- [Houses and Apartment Buildings in ZIP Code 03077 (Raymond, NH)](houses-and-apartment-buildings-03077.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/03077>
+- [Houses and Apartment Buildings in ZIP Code 03743 (Claremont, NH)](houses-and-apartment-buildings-03743.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/03743>
+- [Houses and Apartment Buildings in ZIP Code 04032 (Freeport, ME)](houses-and-apartment-buildings-04032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/04032>
+- [Houses and Apartment Buildings in ZIP Code 04282 (Turner, ME)](houses-and-apartment-buildings-04282.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/04282>
+- [Houses and Apartment Buildings in ZIP Code 05055 (Norwich, VT)](houses-and-apartment-buildings-05055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/05055>
+- [Houses and Apartment Buildings in ZIP Code 05476 (Richford, VT)](houses-and-apartment-buildings-05476.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/05476>
+- [Houses and Apartment Buildings in ZIP Code 05851 (Lyndonville, VT)](houses-and-apartment-buildings-05851.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/05851>
+- [Houses and Apartment Buildings in ZIP Code 06437 (Guilford, CT)](houses-and-apartment-buildings-06437.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/06437>
+- [Houses and Apartment Buildings in ZIP Code 06824 (Fairfield, CT)](houses-and-apartment-buildings-06824.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/06824>
+- [Houses and Apartment Buildings in ZIP Code 07202 (Elizabeth, NJ)](houses-and-apartment-buildings-07202.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/07202>
+- [Houses and Apartment Buildings in ZIP Code 08618 (Trenton, NJ)](houses-and-apartment-buildings-08618.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/08618>
+- [Houses and Apartment Buildings in ZIP Code 10453 (Bronx, NY)](houses-and-apartment-buildings-10453.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/10453>
+- [Houses and Apartment Buildings in ZIP Code 11225 (Brooklyn, NY)](houses-and-apartment-buildings-11225.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/11225>
+- [Houses and Apartment Buildings in ZIP Code 16001 (Butler, PA)](houses-and-apartment-buildings-16001.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/16001>
+- [Houses and Apartment Buildings in ZIP Code 19083 (Havertown, PA)](houses-and-apartment-buildings-19083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19083>
+- [Houses and Apartment Buildings in ZIP Code 19701 (Bear, DE)](houses-and-apartment-buildings-19701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19701>
+- [Houses and Apartment Buildings in ZIP Code 19952 (Harrington, DE)](houses-and-apartment-buildings-19952.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19952>
+- [Houses and Apartment Buildings in ZIP Code 20032 (Washington, DC)](houses-and-apartment-buildings-20032.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20032>
+- [Houses and Apartment Buildings in ZIP Code 20817 (Bethesda, MD)](houses-and-apartment-buildings-20817.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/20817>
+- [Houses and Apartment Buildings in ZIP Code 21218 (Baltimore, MD)](houses-and-apartment-buildings-21218.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/21218>
+- [Houses and Apartment Buildings in ZIP Code 22201 (Arlington, VA)](houses-and-apartment-buildings-22201.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/22201>
+- [Houses and Apartment Buildings in ZIP Code 23452 (Virginia Beach, VA)](houses-and-apartment-buildings-23452.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/23452>
+- [Houses and Apartment Buildings in ZIP Code 25312 (Charleston, WV)](houses-and-apartment-buildings-25312.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/25312>
+- [Houses and Apartment Buildings in ZIP Code 26062 (Weirton, WV)](houses-and-apartment-buildings-26062.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/26062>
+- [Houses and Apartment Buildings in ZIP Code 27295 (Lexington, NC)](houses-and-apartment-buildings-27295.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/27295>
+- [Houses and Apartment Buildings in ZIP Code 28078 (Huntersville, NC)](houses-and-apartment-buildings-28078.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/28078>
+- [Houses and Apartment Buildings in ZIP Code 29036 (Chapin, SC)](houses-and-apartment-buildings-29036.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29036>
+- [Houses and Apartment Buildings in ZIP Code 29501 (Florence, SC)](houses-and-apartment-buildings-29501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29501>
+- [Houses and Apartment Buildings in ZIP Code 29801 (Aiken, SC)](houses-and-apartment-buildings-29801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/29801>
+- [Houses and Apartment Buildings in ZIP Code 30096 (Duluth, GA)](houses-and-apartment-buildings-30096.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30096>
+- [Houses and Apartment Buildings in ZIP Code 30680 (Winder, GA)](houses-and-apartment-buildings-30680.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/30680>
+- [Houses and Apartment Buildings in ZIP Code 32808 (Orlando, FL)](houses-and-apartment-buildings-32808.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/32808>
+- [Houses and Apartment Buildings in ZIP Code 33319 (Fort Lauderdale, FL)](houses-and-apartment-buildings-33319.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/33319>
+- [Houses and Apartment Buildings in ZIP Code 35205 (Birmingham, AL)](houses-and-apartment-buildings-35205.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/35205>
+- [Houses and Apartment Buildings in ZIP Code 36067 (Prattville, AL)](houses-and-apartment-buildings-36067.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/36067>
+- [Houses and Apartment Buildings in ZIP Code 37055 (Dickson, TN)](houses-and-apartment-buildings-37055.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37055>
+- [Houses and Apartment Buildings in ZIP Code 37604 (Johnson City, TN)](houses-and-apartment-buildings-37604.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/37604>
+- [Houses and Apartment Buildings in ZIP Code 38401 (Columbia, TN)](houses-and-apartment-buildings-38401.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/38401>
+- [Houses and Apartment Buildings in ZIP Code 39194 (Yazoo City, MS)](houses-and-apartment-buildings-39194.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39194>
+- [Houses and Apartment Buildings in ZIP Code 39562 (Moss Point, MS)](houses-and-apartment-buildings-39562.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/39562>
+- [Houses and Apartment Buildings in ZIP Code 40291 (Louisville, KY)](houses-and-apartment-buildings-40291.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/40291>
+- [Houses and Apartment Buildings in ZIP Code 41501 (Pikeville, KY)](houses-and-apartment-buildings-41501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/41501>
+- [Houses and Apartment Buildings in ZIP Code 43207 (Columbus, OH)](houses-and-apartment-buildings-43207.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/43207>
+- [Houses and Apartment Buildings in ZIP Code 44601 (Alliance, OH)](houses-and-apartment-buildings-44601.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/44601>
+- [Houses and Apartment Buildings in ZIP Code 46123 (Avon, IN)](houses-and-apartment-buildings-46123.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46123>
+- [Houses and Apartment Buildings in ZIP Code 46514 (Elkhart, IN)](houses-and-apartment-buildings-46514.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/46514>
+- [Houses and Apartment Buildings in ZIP Code 48035 (Clinton Township, MI)](houses-and-apartment-buildings-48035.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48035>
+- [Houses and Apartment Buildings in ZIP Code 48234 (Detroit, MI)](houses-and-apartment-buildings-48234.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/48234>
+- [Houses and Apartment Buildings in ZIP Code 49505 (Grand Rapids, MI)](houses-and-apartment-buildings-49505.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/49505>
+- [Houses and Apartment Buildings in ZIP Code 50320 (Des Moines, IA)](houses-and-apartment-buildings-50320.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/50320>
+- [Houses and Apartment Buildings in ZIP Code 52405 (Cedar Rapids, IA)](houses-and-apartment-buildings-52405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/52405>
+- [Houses and Apartment Buildings in ZIP Code 53211 (Milwaukee, WI)](houses-and-apartment-buildings-53211.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/53211>
+- [Houses and Apartment Buildings in ZIP Code 54304 (Green Bay, WI)](houses-and-apartment-buildings-54304.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/54304>
+- [Houses and Apartment Buildings in ZIP Code 55105 (Saint Paul, MN)](houses-and-apartment-buildings-55105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/55105>
+- [Houses and Apartment Buildings in ZIP Code 55416 (Minneapolis, MN)](houses-and-apartment-buildings-55416.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/55416>
+- [Houses and Apartment Buildings in ZIP Code 57022 (Dell Rapids, SD)](houses-and-apartment-buildings-57022.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/57022>
+- [Houses and Apartment Buildings in ZIP Code 57362 (Miller, SD)](houses-and-apartment-buildings-57362.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/57362>
+- [Houses and Apartment Buildings in ZIP Code 57783 (Spearfish, SD)](houses-and-apartment-buildings-57783.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/57783>
+- [Houses and Apartment Buildings in ZIP Code 58324 (Cando, ND)](houses-and-apartment-buildings-58324.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/58324>
+- [Houses and Apartment Buildings in ZIP Code 58722 (Burlington, ND)](houses-and-apartment-buildings-58722.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/58722>
+- [Houses and Apartment Buildings in ZIP Code 59422 (Choteau, MT)](houses-and-apartment-buildings-59422.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/59422>
+- [Houses and Apartment Buildings in ZIP Code 59834 (Frenchtown, MT)](houses-and-apartment-buildings-59834.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/59834>
+- [Houses and Apartment Buildings in ZIP Code 60148 (Lombard, IL)](houses-and-apartment-buildings-60148.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/60148>
+- [Houses and Apartment Buildings in ZIP Code 60629 (Chicago, IL)](houses-and-apartment-buildings-60629.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/60629>
+- [Houses and Apartment Buildings in ZIP Code 63090 (Washington, MO)](houses-and-apartment-buildings-63090.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/63090>
+- [Houses and Apartment Buildings in ZIP Code 64083 (Raymore, MO)](houses-and-apartment-buildings-64083.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/64083>
+- [Houses and Apartment Buildings in ZIP Code 66030 (Gardner, KS)](houses-and-apartment-buildings-66030.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/66030>
+- [Houses and Apartment Buildings in ZIP Code 66502 (Manhattan, KS)](houses-and-apartment-buildings-66502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/66502>
+- [Houses and Apartment Buildings in ZIP Code 67501 (Hutchinson, KS)](houses-and-apartment-buildings-67501.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/67501>
+- [Houses and Apartment Buildings in ZIP Code 68132 (Omaha, NE)](houses-and-apartment-buildings-68132.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/68132>
+- [Houses and Apartment Buildings in ZIP Code 68787 (Wayne, NE)](houses-and-apartment-buildings-68787.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/68787>
+- [Houses and Apartment Buildings in ZIP Code 70131 (New Orleans, LA)](houses-and-apartment-buildings-70131.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/70131>
+- [Houses and Apartment Buildings in ZIP Code 70805 (Baton Rouge, LA)](houses-and-apartment-buildings-70805.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/70805>
+- [Houses and Apartment Buildings in ZIP Code 71953 (Mena, AR)](houses-and-apartment-buildings-71953.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/71953>
+- [Houses and Apartment Buildings in ZIP Code 72405 (Jonesboro, AR)](houses-and-apartment-buildings-72405.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/72405>
+- [Houses and Apartment Buildings in ZIP Code 73018 (Chickasha, OK)](houses-and-apartment-buildings-73018.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/73018>
+- [Houses and Apartment Buildings in ZIP Code 73701 (Enid, OK)](houses-and-apartment-buildings-73701.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/73701>
+- [Houses and Apartment Buildings in ZIP Code 74801 (Shawnee, OK)](houses-and-apartment-buildings-74801.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/74801>
+- [Houses and Apartment Buildings in ZIP Code 77386 (Spring, TX)](houses-and-apartment-buildings-77386.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/77386>
+- [Houses and Apartment Buildings in ZIP Code 78641 (Leander, TX)](houses-and-apartment-buildings-78641.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/78641>
+- [Houses and Apartment Buildings in ZIP Code 80129 (Littleton, CO)](houses-and-apartment-buildings-80129.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80129>
+- [Houses and Apartment Buildings in ZIP Code 80631 (Greeley, CO)](houses-and-apartment-buildings-80631.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/80631>
+- [Houses and Apartment Buildings in ZIP Code 82414 (Cody, WY)](houses-and-apartment-buildings-82414.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/82414>
+- [Houses and Apartment Buildings in ZIP Code 82941 (Pinedale, WY)](houses-and-apartment-buildings-82941.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/82941>
+- [Houses and Apartment Buildings in ZIP Code 83442 (Rigby, ID)](houses-and-apartment-buildings-83442.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/83442>
+- [Houses and Apartment Buildings in ZIP Code 83712 (Boise, ID)](houses-and-apartment-buildings-83712.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/83712>
+- [Houses and Apartment Buildings in ZIP Code 84059 (Orem, UT)](houses-and-apartment-buildings-84059.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/84059>
+- [Houses and Apartment Buildings in ZIP Code 84128 (West Valley City, UT)](houses-and-apartment-buildings-84128.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/84128>
+- [Houses and Apartment Buildings in ZIP Code 85037 (Phoenix, AZ)](houses-and-apartment-buildings-85037.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/85037>
+- [Houses and Apartment Buildings in ZIP Code 85295 (Gilbert, AZ)](houses-and-apartment-buildings-85295.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/85295>
+- [Houses and Apartment Buildings in ZIP Code 87015 (Edgewood, NM)](houses-and-apartment-buildings-87015.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/87015>
+- [Houses and Apartment Buildings in ZIP Code 87417 (Kirtland, NM)](houses-and-apartment-buildings-87417.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/87417>
+- [Houses and Apartment Buildings in ZIP Code 88260 (Lovington, NM)](houses-and-apartment-buildings-88260.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/88260>
+- [Houses and Apartment Buildings in ZIP Code 89121 (Las Vegas, NV)](houses-and-apartment-buildings-89121.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/89121>
+- [Houses and Apartment Buildings in ZIP Code 89502 (Reno, NV)](houses-and-apartment-buildings-89502.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/89502>
+- [Houses and Apartment Buildings in ZIP Code 92105 (San Diego, CA)](houses-and-apartment-buildings-92105.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/92105>
+- [Houses and Apartment Buildings in ZIP Code 94112 (San Francisco, CA)](houses-and-apartment-buildings-94112.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/94112>
+- [Houses and Apartment Buildings in ZIP Code 96725 (Holualoa, HI)](houses-and-apartment-buildings-96725.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/96725>
+- [Houses and Apartment Buildings in ZIP Code 96783 (Pepeekeo, HI)](houses-and-apartment-buildings-96783.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/96783>
