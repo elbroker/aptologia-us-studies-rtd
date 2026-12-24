@@ -5949,3 +5949,296 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Household Income in Clay County, MO: $88,468](median-household-income-clay-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/clay-county-mo>
 - [Median Household Income in Cleveland, TN: $58,559](median-household-income-cleveland-tn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/cleveland-tn>
 - [Median Household Income in Cocke County, TN: $48,016](median-household-income-cocke-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/cocke-county-tn>
+- [Median Household Income in Colorado County, TX: $66,377](median-household-income-colorado-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/colorado-county-tx>
+- [Median Household Income in Concho County, TX: $65,795](median-household-income-concho-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/concho-county-tx>
+- [Median Household Income in Corbin, KY: $51,065](median-household-income-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/median-household-income/corbin-ky>
+- [Median Household Income in Cowlitz County, WA: $76,531](median-household-income-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/cowlitz-county-wa>
+- [Median Household Income in Crosby County, TX: $52,188](median-household-income-crosby-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/crosby-county-tx>
+- [Median Household Income in Custer County, CO: $72,674](median-household-income-custer-county-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/custer-county-co>
+- [Median Household Income in Danvers, MA: $125,395](median-household-income-danvers-ma.md) — source: <https://www.aptologia.com/us/studies/median-household-income/danvers-ma>
+- [Median Household Income in De Pere, WI: $84,869](median-household-income-de-pere-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/de-pere-wi>
+- [Median Household Income in Delaware County, IN: $58,127](median-household-income-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/median-household-income/delaware-county-in>
+- [Median Household Income in DeSoto County, MS: $85,297](median-household-income-desoto-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/desoto-county-ms>
+- [Median Household Income in Doffing, TX: $32,318](median-household-income-doffing-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/doffing-tx>
+- [Median Household Income in Downey, CA: $90,699](median-household-income-downey-ca.md) — source: <https://www.aptologia.com/us/studies/median-household-income/downey-ca>
+- [Median Household Income in Duval County, FL: $71,277](median-household-income-duval-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-household-income/duval-county-fl>
+- [Median Household Income in East Prairie, MO: $34,637](median-household-income-east-prairie-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/east-prairie-mo>
+- [Median Household Income in Elkins, WV: $44,217](median-household-income-elkins-wv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/elkins-wv>
+- [Median Household Income in Emmett, ID: $58,750](median-household-income-emmett-id.md) — source: <https://www.aptologia.com/us/studies/median-household-income/emmett-id>
+- [Median Household Income in Estill County, KY: $46,051](median-household-income-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-household-income/estill-county-ky>
+- [Median Household Income in Fairfax, IA: $114,375](median-household-income-fairfax-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/fairfax-ia>
+- [Median Household Income in Farmington, UT: $127,338](median-household-income-farmington-ut.md) — source: <https://www.aptologia.com/us/studies/median-household-income/farmington-ut>
+- [Median Household Income in Firestone, CO: $120,150](median-household-income-firestone-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/firestone-co>
+- [Median Household Income in Fluvanna County, VA: $96,768](median-household-income-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/fluvanna-county-va>
+- [Median Household Income in Fort Myers, FL: $63,732](median-household-income-fort-myers-fl.md) — source: <https://www.aptologia.com/us/studies/median-household-income/fort-myers-fl>
+- [Median Household Income in Franklin County, IA: $59,894](median-household-income-franklin-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/franklin-county-ia>
+- [Median Household Income in Fredericksburg, VA: $86,071](median-household-income-fredericksburg-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/fredericksburg-va>
+- [Median Household Income in Gadsden, AL: $40,345](median-household-income-gadsden-al.md) — source: <https://www.aptologia.com/us/studies/median-household-income/gadsden-al>
+- [Median Household Income in Garfield County, OK: $66,182](median-household-income-garfield-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/garfield-county-ok>
+- [Median Household Income in Gibson City, IL: $42,955](median-household-income-gibson-city-il.md) — source: <https://www.aptologia.com/us/studies/median-household-income/gibson-city-il>
+- [Median Household Income in Glendale, MO: $170,700](median-household-income-glendale-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/glendale-mo>
+- [Median Household Income in Gordon County, GA: $63,650](median-household-income-gordon-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/gordon-county-ga>
+- [Median Household Income in Grant County, AR: $71,549](median-household-income-grant-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/grant-county-ar>
+- [Median Household Income in Greeley County, NE: $63,929](median-household-income-greeley-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-household-income/greeley-county-ne>
+- [Median Household Income in Greenville County, SC: $76,932](median-household-income-greenville-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/greenville-county-sc>
+- [Median Household Income in Grundy County, IA: $87,205](median-household-income-grundy-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/grundy-county-ia>
+- [Median Household Income in Hamburg, AR: $34,234](median-household-income-hamburg-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/hamburg-ar>
+- [Median Household Income in Hancock County, OH: $73,141](median-household-income-hancock-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/hancock-county-oh>
+- [Median Household Income in Harper County, KS: $53,488](median-household-income-harper-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-household-income/harper-county-ks>
+- [Median Household Income in Haskell, AR: $85,758](median-household-income-haskell-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/haskell-ar>
+- [Median Household Income in Heavener, OK: $34,408](median-household-income-heavener-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/heavener-ok>
+- [Median Household Income in Henry County, OH: $80,099](median-household-income-henry-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/henry-county-oh>
+- [Median Household Income in Highland, UT: $186,075](median-household-income-highland-ut.md) — source: <https://www.aptologia.com/us/studies/median-household-income/highland-ut>
+- [Median Household Income in Holladay, UT: $117,043](median-household-income-holladay-ut.md) — source: <https://www.aptologia.com/us/studies/median-household-income/holladay-ut>
+- [Median Household Income in Hoquiam, WA: $49,795](median-household-income-hoquiam-wa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/hoquiam-wa>
+- [Median Household Income in Huerfano County, CO: $52,526](median-household-income-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/huerfano-county-co>
+- [Median Household Income in Ida County, IA: $63,073](median-household-income-ida-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/ida-county-ia>
+- [Median Household Income in Irion County, TX: $70,357](median-household-income-irion-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/irion-county-tx>
+- [Median Household Income in Jackson County, KY: $40,000](median-household-income-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-household-income/jackson-county-ky>
+- [Median Household Income in Jasper County, MO: $60,694](median-household-income-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/jasper-county-mo>
+- [Median Household Income in Jefferson, LA: $57,235](median-household-income-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/median-household-income/jefferson-la>
+- [Median Household Income in Johnston City, IL: $42,465](median-household-income-johnston-city-il.md) — source: <https://www.aptologia.com/us/studies/median-household-income/johnston-city-il>
+- [Median Household Income in Kanabec County, MN: $71,460](median-household-income-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/kanabec-county-mn>
+- [Median Household Income in Kendall County, TX: $114,962](median-household-income-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/kendall-county-tx>
+- [Median Household Income in Keyser, WV: $46,955](median-household-income-keyser-wv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/keyser-wv>
+- [Median Household Income in Kirksville, MO: $50,071](median-household-income-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/kirksville-mo>
+- [Median Household Income in Kula, HI: $100,433](median-household-income-kula-hi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/kula-hi>
+- [Median Household Income in Lafourche Parish, LA: $63,135](median-household-income-lafourche-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lafourche-parish-la>
+- [Median Household Income in Lake St. Louis, MO: $125,693](median-household-income-lake-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lake-st-louis-mo>
+- [Median Household Income in Lane County, OR: $71,544](median-household-income-lane-county-or.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lane-county-or>
+- [Median Household Income in Laurel, MS: $47,661](median-household-income-laurel-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/laurel-ms>
+- [Median Household Income in Leawood, KS: $185,625](median-household-income-leawood-ks.md) — source: <https://www.aptologia.com/us/studies/median-household-income/leawood-ks>
+- [Median Household Income in Lenawee County, MI: $70,518](median-household-income-lenawee-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lenawee-county-mi>
+- [Median Household Income in Lexington, SC: $87,126](median-household-income-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lexington-sc>
+- [Median Household Income in Lincoln Heights, OH: $26,860](median-household-income-lincoln-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lincoln-heights-oh>
+- [Median Household Income in Livingston County, NY: $74,001](median-household-income-livingston-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-household-income/livingston-county-ny>
+- [Median Household Income in Longmont, CO: $90,671](median-household-income-longmont-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/longmont-co>
+- [Median Household Income in Lucas County, IA: $61,793](median-household-income-lucas-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/lucas-county-ia>
+- [Median Household Income in Madawaska, ME: $55,666](median-household-income-madawaska-me.md) — source: <https://www.aptologia.com/us/studies/median-household-income/madawaska-me>
+- [Median Household Income in Mahanoy City, PA: $37,727](median-household-income-mahanoy-city-pa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/mahanoy-city-pa>
+- [Median Household Income in Manti, UT: $62,614](median-household-income-manti-ut.md) — source: <https://www.aptologia.com/us/studies/median-household-income/manti-ut>
+- [Median Household Income in Marion, OH: $47,951](median-household-income-marion-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/marion-oh>
+- [Median Household Income in Martinsville, VA: $46,727](median-household-income-martinsville-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/martinsville-va>
+- [Median Household Income in McCook County, SD: $83,852](median-household-income-mccook-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/mccook-county-sd>
+- [Median Household Income in McNairy County, TN: $53,473](median-household-income-mcnairy-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/mcnairy-county-tn>
+- [Median Household Income in Menasha, WI: $64,698](median-household-income-menasha-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/menasha-wi>
+- [Median Household Income in Metcalfe County, KY: $51,473](median-household-income-metcalfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-household-income/metcalfe-county-ky>
+- [Median Household Income in Milbank, SD: $56,011](median-household-income-milbank-sd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/milbank-sd>
+- [Median Household Income in Minden, LA: $34,294](median-household-income-minden-la.md) — source: <https://www.aptologia.com/us/studies/median-household-income/minden-la>
+- [Median Household Income in Moapa Valley, NV: $89,250](median-household-income-moapa-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/moapa-valley-nv>
+- [Median Household Income in Monroe, UT: $66,172](median-household-income-monroe-ut.md) — source: <https://www.aptologia.com/us/studies/median-household-income/monroe-ut>
+- [Median Household Income in Montpelier, ID: $61,375](median-household-income-montpelier-id.md) — source: <https://www.aptologia.com/us/studies/median-household-income/montpelier-id>
+- [Median Household Income in Morris County, NJ: $137,326](median-household-income-morris-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-household-income/morris-county-nj>
+- [Median Household Income in Mountain Home, ID: $63,125](median-household-income-mountain-home-id.md) — source: <https://www.aptologia.com/us/studies/median-household-income/mountain-home-id>
+- [Median Household Income in Mustang, OK: $87,844](median-household-income-mustang-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/mustang-ok>
+- [Median Household Income in Nelson County, VA: $72,589](median-household-income-nelson-county-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/nelson-county-va>
+- [Median Household Income in New Madrid County, MO: $51,881](median-household-income-new-madrid-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/new-madrid-county-mo>
+- [Median Household Income in Newton County, MO: $66,301](median-household-income-newton-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/newton-county-mo>
+- [Median Household Income in Normal, IL: $64,785](median-household-income-normal-il.md) — source: <https://www.aptologia.com/us/studies/median-household-income/normal-il>
+- [Median Household Income in North Rock Springs, WY: $104,350](median-household-income-north-rock-springs-wy.md) — source: <https://www.aptologia.com/us/studies/median-household-income/north-rock-springs-wy>
+- [Median Household Income in Nowata County, OK: $54,333](median-household-income-nowata-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/nowata-county-ok>
+- [Median Household Income in O'Brien County, IA: $68,356](median-household-income-obrien-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/obrien-county-ia>
+- [Median Household Income in Okfuskee County, OK: $48,363](median-household-income-okfuskee-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/okfuskee-county-ok>
+- [Median Household Income in Opelika, AL: $65,004](median-household-income-opelika-al.md) — source: <https://www.aptologia.com/us/studies/median-household-income/opelika-al>
+- [Median Household Income in Osceola, AR: $46,202](median-household-income-osceola-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/osceola-ar>
+- [Median Household Income in Owings Mills, MD: $96,243](median-household-income-owings-mills-md.md) — source: <https://www.aptologia.com/us/studies/median-household-income/owings-mills-md>
+- [Median Household Income in Paradise, NV: $59,190](median-household-income-paradise-nv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/paradise-nv>
+- [Median Household Income in Pasquotank County, NC: $66,589](median-household-income-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pasquotank-county-nc>
+- [Median Household Income in Pemiscot County, MO: $40,089](median-household-income-pemiscot-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pemiscot-county-mo>
+- [Median Household Income in Person County, NC: $63,300](median-household-income-person-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/person-county-nc>
+- [Median Household Income in Pierce County, ND: $59,365](median-household-income-pierce-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pierce-county-nd>
+- [Median Household Income in Pitcairn, PA: $36,419](median-household-income-pitcairn-pa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pitcairn-pa>
+- [Median Household Income in Plymouth, NC: $34,521](median-household-income-plymouth-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/plymouth-nc>
+- [Median Household Income in Pope County, IL: $60,050](median-household-income-pope-county-il.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pope-county-il>
+- [Median Household Income in Pottstown, PA: $60,828](median-household-income-pottstown-pa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/pottstown-pa>
+- [Median Household Income in Prince George County, VA: $84,897](median-household-income-prince-george-county-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/prince-george-county-va>
+- [Median Household Income in Putnam County, OH: $84,928](median-household-income-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/putnam-county-oh>
+- [Median Household Income in Randolph County, AR: $50,911](median-household-income-randolph-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/randolph-county-ar>
+- [Median Household Income in Red Lake County, MN: $77,188](median-household-income-red-lake-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/red-lake-county-mn>
+- [Median Household Income in Richboro, PA: $159,007](median-household-income-richboro-pa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/richboro-pa>
+- [Median Household Income in Rio Verde, AZ: $131,723](median-household-income-rio-verde-az.md) — source: <https://www.aptologia.com/us/studies/median-household-income/rio-verde-az>
+- [Median Household Income in Rochester, NH: $80,836](median-household-income-rochester-nh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/rochester-nh>
+- [Median Household Income in Romeoville, IL: $106,325](median-household-income-romeoville-il.md) — source: <https://www.aptologia.com/us/studies/median-household-income/romeoville-il>
+- [Median Household Income in Rusk County, WI: $59,944](median-household-income-rusk-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/rusk-county-wi>
+- [Median Household Income in Saline County, KS: $65,422](median-household-income-saline-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-household-income/saline-county-ks>
+- [Median Household Income in San Miguel County, NM: $49,431](median-household-income-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-household-income/san-miguel-county-nm>
+- [Median Household Income in Saraland, AL: $61,509](median-household-income-saraland-al.md) — source: <https://www.aptologia.com/us/studies/median-household-income/saraland-al>
+- [Median Household Income in Scotland County, MO: $68,913](median-household-income-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-household-income/scotland-county-mo>
+- [Median Household Income in Sedgwick County, CO: $52,386](median-household-income-sedgwick-county-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/sedgwick-county-co>
+- [Median Household Income in Sharon, MA: $183,808](median-household-income-sharon-ma.md) — source: <https://www.aptologia.com/us/studies/median-household-income/sharon-ma>
+- [Median Household Income in Sherman County, KS: $61,750](median-household-income-sherman-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-household-income/sherman-county-ks>
+- [Median Household Income in Simpson County, KY: $59,858](median-household-income-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-household-income/simpson-county-ky>
+- [Median Household Income in Snellville, GA: $89,896](median-household-income-snellville-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/snellville-ga>
+- [Median Household Income in South Fulton, GA: $82,324](median-household-income-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/south-fulton-ga>
+- [Median Household Income in Spanish Springs, NV: $127,658](median-household-income-spanish-springs-nv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/spanish-springs-nv>
+- [Median Household Income in St. Andrews, SC: $46,511](median-household-income-st-andrews-sc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/st-andrews-sc>
+- [Median Household Income in St. Lucie County, FL: $71,457](median-household-income-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-household-income/st-lucie-county-fl>
+- [Median Household Income in Staunton city, VA: $65,581](median-household-income-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/staunton-city-va>
+- [Median Household Income in Stone County, MS: $61,413](median-household-income-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/stone-county-ms>
+- [Median Household Income in Summit, AZ: $47,064](median-household-income-summit-az.md) — source: <https://www.aptologia.com/us/studies/median-household-income/summit-az>
+- [Median Household Income in Sussex County, VA: $63,530](median-household-income-sussex-county-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/sussex-county-va>
+- [Median Household Income in Tate County, MS: $69,704](median-household-income-tate-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/tate-county-ms>
+- [Median Household Income in Texarkana, AR: $45,835](median-household-income-texarkana-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/texarkana-ar>
+- [Median Household Income in Tippah County, MS: $52,542](median-household-income-tippah-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/tippah-county-ms>
+- [Median Household Income in Towner County, ND: $67,350](median-household-income-towner-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/towner-county-nd>
+- [Median Household Income in Tuckahoe, VA: $102,264](median-household-income-tuckahoe-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/tuckahoe-va>
+- [Median Household Income in Unicoi County, TN: $52,218](median-household-income-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/unicoi-county-tn>
+- [Median Household Income in Upper Montclair, NJ: over $250,000](median-household-income-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/median-household-income/upper-montclair-nj>
+- [Median Household Income in Van Wert County, OH: $67,917](median-household-income-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/van-wert-county-oh>
+- [Median Household Income in Virginia Beach city, VA: $92,968](median-household-income-virginia-beach-city-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/virginia-beach-city-va>
+- [Median Household Income in Wake Forest, NC: $123,802](median-household-income-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wake-forest-nc>
+- [Median Household Income in Warren County, GA: $44,289](median-household-income-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/warren-county-ga>
+- [Median Household Income in Washington County, MD: $77,747](median-household-income-washington-county-md.md) — source: <https://www.aptologia.com/us/studies/median-household-income/washington-county-md>
+- [Median Household Income in Watford City, ND: $102,260](median-household-income-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/watford-city-nd>
+- [Median Household Income in Waynesboro, MS: $31,684](median-household-income-waynesboro-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/waynesboro-ms>
+- [Median Household Income in Wesley Chapel, NC: $132,188](median-household-income-wesley-chapel-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wesley-chapel-nc>
+- [Median Household Income in West Point, NE: $65,793](median-household-income-west-point-ne.md) — source: <https://www.aptologia.com/us/studies/median-household-income/west-point-ne>
+- [Median Household Income in Wexford County, MI: $61,085](median-household-income-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wexford-county-mi>
+- [Median Household Income in Whitewater, WI: $54,969](median-household-income-whitewater-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/whitewater-wi>
+- [Median Household Income in Williamson, WV: $21,875](median-household-income-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/median-household-income/williamson-wv>
+- [Median Household Income in Winnebago County, WI: $74,925](median-household-income-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/winnebago-county-wi>
+- [Median Household Income in Woodlawn CDP (Baltimore County), MD: $82,466](median-household-income-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodlawn-cdp-baltimore-county-md>
+- [Median Household Income in Wythe County, VA: $57,745](median-household-income-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wythe-county-va>
+- [Median Household Income in Ypsilanti, MI: $46,588](median-household-income-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/ypsilanti-mi>
+- [Median Rent by Number of Bedrooms in ZIP Code 01841 (Lawrence, MA): $1,672](median-rent-by-bedrooms-01841.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01841>
+- [Median Rent by Number of Bedrooms in ZIP Code 02149 (Everett, MA): $2,076](median-rent-by-bedrooms-02149.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02149>
+- [Median Rent by Number of Bedrooms in ZIP Code 02878 (Tiverton, RI): $1,247](median-rent-by-bedrooms-02878.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02878>
+- [Median Rent by Number of Bedrooms in ZIP Code 03063 (Nashua, NH): $1,863](median-rent-by-bedrooms-03063.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03063>
+- [Median Rent by Number of Bedrooms in ZIP Code 03820 (Dover, NH): $1,607](median-rent-by-bedrooms-03820.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03820>
+- [Median Rent by Number of Bedrooms in ZIP Code 04101 (Portland, ME): $1,566](median-rent-by-bedrooms-04101.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04101>
+- [Median Rent by Number of Bedrooms in ZIP Code 04938 (Farmington, ME): $914](median-rent-by-bedrooms-04938.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04938>
+- [Median Rent by Number of Bedrooms in ZIP Code 06010 (Bristol, CT): $1,342](median-rent-by-bedrooms-06010.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06010>
+- [Median Rent by Number of Bedrooms in ZIP Code 06473 (North Haven, CT): $1,720](median-rent-by-bedrooms-06473.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06473>
+- [Median Rent by Number of Bedrooms in ZIP Code 06854 (Norwalk, CT): $2,049](median-rent-by-bedrooms-06854.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06854>
+- [Median Rent by Number of Bedrooms in ZIP Code 07410 (Fair Lawn, NJ): $1,917](median-rent-by-bedrooms-07410.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07410>
+- [Median Rent by Number of Bedrooms in ZIP Code 08759 (Manchester Township, NJ)](median-rent-by-bedrooms-08759.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08759>
+- [Median Rent by Number of Bedrooms in ZIP Code 10463 (Bronx, NY): $1,672](median-rent-by-bedrooms-10463.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10463>
+- [Median Rent by Number of Bedrooms in ZIP Code 11235 (Brooklyn, NY): $1,691](median-rent-by-bedrooms-11235.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11235>
+- [Median Rent by Number of Bedrooms in ZIP Code 17050 (Mechanicsburg, PA)](median-rent-by-bedrooms-17050.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17050>
+- [Median Rent by Number of Bedrooms in ZIP Code 19121 (Philadelphia, PA): $1,187](median-rent-by-bedrooms-19121.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19121>
+- [Median Rent by Number of Bedrooms in ZIP Code 19713 (Newark, DE): $1,325](median-rent-by-bedrooms-19713.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19713>
+- [Median Rent by Number of Bedrooms in ZIP Code 20006 (Washington, DC): $1,951](median-rent-by-bedrooms-20006.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20006>
+- [Median Rent by Number of Bedrooms in ZIP Code 20723 (Laurel, MD): $2,111](median-rent-by-bedrooms-20723.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20723>
+- [Median Rent by Number of Bedrooms in ZIP Code 21075 (Elkridge, MD): $2,183](median-rent-by-bedrooms-21075.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21075>
+- [Median Rent by Number of Bedrooms in ZIP Code 21771 (Mount Airy, MD): $2,252](median-rent-by-bedrooms-21771.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21771>
+- [Median Rent by Number of Bedrooms in ZIP Code 23223 (Richmond, VA): $1,287](median-rent-by-bedrooms-23223.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23223>
+- [Median Rent by Number of Bedrooms in ZIP Code 24901 (Lewisburg, WV): $971](median-rent-by-bedrooms-24901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/24901>
+- [Median Rent by Number of Bedrooms in ZIP Code 25550 (Point Pleasant, WV): $631](median-rent-by-bedrooms-25550.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25550>
+- [Median Rent by Number of Bedrooms in ZIP Code 26651 (Summersville, WV): $633](median-rent-by-bedrooms-26651.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26651>
+- [Median Rent by Number of Bedrooms in ZIP Code 27613 (Raleigh, NC): $1,628](median-rent-by-bedrooms-27613.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27613>
+- [Median Rent by Number of Bedrooms in ZIP Code 28306 (Fayetteville, NC): $1,150](median-rent-by-bedrooms-28306.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28306>
+- [Median Rent by Number of Bedrooms in ZIP Code 29412 (Charleston, SC): $1,881](median-rent-by-bedrooms-29412.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29412>
+- [Median Rent by Number of Bedrooms in ZIP Code 29651 (Greer, SC): $1,071](median-rent-by-bedrooms-29651.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29651>
+- [Median Rent by Number of Bedrooms in ZIP Code 30046 (Lawrenceville, GA)](median-rent-by-bedrooms-30046.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30046>
+- [Median Rent by Number of Bedrooms in ZIP Code 30252 (Mcdonough, GA): $1,995](median-rent-by-bedrooms-30252.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30252>
+- [Median Rent by Number of Bedrooms in ZIP Code 32225 (Jacksonville, FL): $1,729](median-rent-by-bedrooms-32225.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/32225>
+- [Median Rent by Number of Bedrooms in ZIP Code 33125 (Miami, FL): $1,535](median-rent-by-bedrooms-33125.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33125>
+- [Median Rent by Number of Bedrooms in ZIP Code 34953 (Port Saint Lucie, FL)](median-rent-by-bedrooms-34953.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/34953>
+- [Median Rent by Number of Bedrooms in ZIP Code 35674 (Tuscumbia, AL): $792](median-rent-by-bedrooms-35674.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35674>
+- [Median Rent by Number of Bedrooms in ZIP Code 36609 (Mobile, AL): $1,087](median-rent-by-bedrooms-36609.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36609>
+- [Median Rent by Number of Bedrooms in ZIP Code 37211 (Nashville, TN): $1,515](median-rent-by-bedrooms-37211.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37211>
+- [Median Rent by Number of Bedrooms in ZIP Code 38017 (Collierville, TN): $1,609](median-rent-by-bedrooms-38017.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38017>
+- [Median Rent by Number of Bedrooms in ZIP Code 38901 (Grenada, MS): $811](median-rent-by-bedrooms-38901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38901>
+- [Median Rent by Number of Bedrooms in ZIP Code 39465 (Petal, MS): $1,001](median-rent-by-bedrooms-39465.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39465>
+- [Median Rent by Number of Bedrooms in ZIP Code 40211 (Louisville, KY): $952](median-rent-by-bedrooms-40211.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40211>
+- [Median Rent by Number of Bedrooms in ZIP Code 40601 (Frankfort, KY): $966](median-rent-by-bedrooms-40601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40601>
+- [Median Rent by Number of Bedrooms in ZIP Code 43026 (Hilliard, OH): $1,480](median-rent-by-bedrooms-43026.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43026>
+- [Median Rent by Number of Bedrooms in ZIP Code 44111 (Cleveland, OH): $969](median-rent-by-bedrooms-44111.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44111>
+- [Median Rent by Number of Bedrooms in ZIP Code 45424 (Dayton, OH): $1,152](median-rent-by-bedrooms-45424.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45424>
+- [Median Rent by Number of Bedrooms in ZIP Code 46237 (Indianapolis, IN): $1,279](median-rent-by-bedrooms-46237.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46237>
+- [Median Rent by Number of Bedrooms in ZIP Code 47374 (Richmond, IN): $820](median-rent-by-bedrooms-47374.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47374>
+- [Median Rent by Number of Bedrooms in ZIP Code 48183 (Trenton, MI): $1,097](median-rent-by-bedrooms-48183.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48183>
+- [Median Rent by Number of Bedrooms in ZIP Code 49120 (Niles, MI): $906](median-rent-by-bedrooms-49120.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/49120>
+- [Median Rent by Number of Bedrooms in ZIP Code 50219 (Pella, IA): $1,026](median-rent-by-bedrooms-50219.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50219>
+- [Median Rent by Number of Bedrooms in ZIP Code 52001 (Dubuque, IA): $924](median-rent-by-bedrooms-52001.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52001>
+- [Median Rent by Number of Bedrooms in ZIP Code 53140 (Kenosha, WI): $1,084](median-rent-by-bedrooms-53140.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53140>
+- [Median Rent by Number of Bedrooms in ZIP Code 53590 (Sun Prairie, WI): $1,427](median-rent-by-bedrooms-53590.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53590>
+- [Median Rent by Number of Bedrooms in ZIP Code 54956 (Neenah, WI): $1,058](median-rent-by-bedrooms-54956.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54956>
+- [Median Rent by Number of Bedrooms in ZIP Code 55330 (Elk River, MN): $1,385](median-rent-by-bedrooms-55330.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55330>
+- [Median Rent by Number of Bedrooms in ZIP Code 55987 (Winona, MN): $899](median-rent-by-bedrooms-55987.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55987>
+- [Median Rent by Number of Bedrooms in ZIP Code 57703 (Rapid City, SD): $1,385](median-rent-by-bedrooms-57703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57703>
+- [Median Rent by Number of Bedrooms in ZIP Code 59101 (Billings, MT): $972](median-rent-by-bedrooms-59101.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59101>
+- [Median Rent by Number of Bedrooms in ZIP Code 59901 (Kalispell, MT): $1,117](median-rent-by-bedrooms-59901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59901>
+- [Median Rent by Number of Bedrooms in ZIP Code 60540 (Naperville, IL): $1,980](median-rent-by-bedrooms-60540.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60540>
+- [Median Rent by Number of Bedrooms in ZIP Code 60651 (Chicago, IL): $1,264](median-rent-by-bedrooms-60651.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60651>
+- [Median Rent by Number of Bedrooms in ZIP Code 63146 (Saint Louis, MO): $1,359](median-rent-by-bedrooms-63146.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63146>
+- [Median Rent by Number of Bedrooms in ZIP Code 64804 (Joplin, MO): $947](median-rent-by-bedrooms-64804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64804>
+- [Median Rent by Number of Bedrooms in ZIP Code 66104 (Kansas City, KS): $1,114](median-rent-by-bedrooms-66104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66104>
+- [Median Rent by Number of Bedrooms in ZIP Code 67114 (Newton, KS): $915](median-rent-by-bedrooms-67114.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67114>
+- [Median Rent by Number of Bedrooms in ZIP Code 68066 (Wahoo, NE): $901](median-rent-by-bedrooms-68066.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68066>
+- [Median Rent by Number of Bedrooms in ZIP Code 68434 (Seward, NE): $1,035](median-rent-by-bedrooms-68434.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68434>
+- [Median Rent by Number of Bedrooms in ZIP Code 69361 (Scottsbluff, NE): $952](median-rent-by-bedrooms-69361.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/69361>
+- [Median Rent by Number of Bedrooms in ZIP Code 70501 (Lafayette, LA): $936](median-rent-by-bedrooms-70501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70501>
+- [Median Rent by Number of Bedrooms in ZIP Code 71202 (Monroe, LA): $853](median-rent-by-bedrooms-71202.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71202>
+- [Median Rent by Number of Bedrooms in ZIP Code 72113 (Maumelle, AR): $1,159](median-rent-by-bedrooms-72113.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72113>
+- [Median Rent by Number of Bedrooms in ZIP Code 72719 (Centerton, AR): $1,452](median-rent-by-bedrooms-72719.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72719>
+- [Median Rent by Number of Bedrooms in ZIP Code 73114 (Oklahoma City, OK)](median-rent-by-bedrooms-73114.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73114>
+- [Median Rent by Number of Bedrooms in ZIP Code 74075 (Stillwater, OK): $940](median-rent-by-bedrooms-74075.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74075>
+- [Median Rent by Number of Bedrooms in ZIP Code 75126 (Forney, TX): $2,076](median-rent-by-bedrooms-75126.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75126>
+- [Median Rent by Number of Bedrooms in ZIP Code 77573 (League City, TX): $1,692](median-rent-by-bedrooms-77573.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77573>
+- [Median Rent by Number of Bedrooms in ZIP Code 80011 (Aurora, CO): $1,607](median-rent-by-bedrooms-80011.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80011>
+- [Median Rent by Number of Bedrooms in ZIP Code 80229 (Denver, CO): $1,769](median-rent-by-bedrooms-80229.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80229>
+- [Median Rent by Number of Bedrooms in ZIP Code 81001 (Pueblo, CO): $1,082](median-rent-by-bedrooms-81001.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/81001>
+- [Median Rent by Number of Bedrooms in ZIP Code 83263 (Preston, ID): $810](median-rent-by-bedrooms-83263.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83263>
+- [Median Rent by Number of Bedrooms in ZIP Code 83661 (Payette, ID): $845](median-rent-by-bedrooms-83661.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83661>
+- [Median Rent by Number of Bedrooms in ZIP Code 84041 (Layton, UT): $1,490](median-rent-by-bedrooms-84041.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84041>
+- [Median Rent by Number of Bedrooms in ZIP Code 84115 (Salt Lake City, UT)](median-rent-by-bedrooms-84115.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84115>
+- [Median Rent by Number of Bedrooms in ZIP Code 85017 (Phoenix, AZ): $1,299](median-rent-by-bedrooms-85017.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85017>
+- [Median Rent by Number of Bedrooms in ZIP Code 85251 (Scottsdale, AZ): $1,867](median-rent-by-bedrooms-85251.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85251>
+- [Median Rent by Number of Bedrooms in ZIP Code 85719 (Tucson, AZ): $1,146](median-rent-by-bedrooms-85719.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85719>
+- [Median Rent by Number of Bedrooms in ZIP Code 87413 (Bloomfield, NM): $1,020](median-rent-by-bedrooms-87413.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87413>
+- [Median Rent by Number of Bedrooms in ZIP Code 88345 (Ruidoso, NM): $917](median-rent-by-bedrooms-88345.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88345>
+- [Median Rent by Number of Bedrooms in ZIP Code 89123 (Las Vegas, NV): $1,737](median-rent-by-bedrooms-89123.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89123>
+- [Median Rent by Number of Bedrooms in ZIP Code 89503 (Reno, NV): $1,438](median-rent-by-bedrooms-89503.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89503>
+- [Median Rent by Number of Bedrooms in ZIP Code 92126 (San Diego, CA): $2,711](median-rent-by-bedrooms-92126.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92126>
+- [Median Rent by Number of Bedrooms in ZIP Code 94513 (Brentwood, CA): $2,657](median-rent-by-bedrooms-94513.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/94513>
+- [Median Rent by Number of Bedrooms in ZIP Code 96749 (Keaau, HI): $1,290](median-rent-by-bedrooms-96749.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96749>
+- [Median Rent by Number of Bedrooms in ZIP Code 97015 (Clackamas, OR): $1,835](median-rent-by-bedrooms-97015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97015>
+- [Median Rent by Number of Bedrooms in ZIP Code 97236 (Portland, OR): $1,635](median-rent-by-bedrooms-97236.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97236>
+- [Median Rent by Number of Bedrooms in ZIP Code 97756 (Redmond, OR): $1,620](median-rent-by-bedrooms-97756.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97756>
+- [Median Rent by Number of Bedrooms in ZIP Code 98168 (Seattle, WA): $1,821](median-rent-by-bedrooms-98168.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98168>
+- [Median Rent by Number of Bedrooms in ZIP Code 98926 (Ellensburg, WA): $1,338](median-rent-by-bedrooms-98926.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98926>
+- [Median Rent by Number of Bedrooms in ZIP Code 99705 (North Pole, AK): $1,506](median-rent-by-bedrooms-99705.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99705>
+- [Median Rent by Number of Bedrooms in Adams County, WI: $828](median-rent-by-bedrooms-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adams-county-wi>
+- [Median Rent by Number of Bedrooms in Alva, OK: $877](median-rent-by-bedrooms-alva-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alva-ok>
+- [Median Rent by Number of Bedrooms in Anoka County, MN: $1,464](median-rent-by-bedrooms-anoka-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/anoka-county-mn>
+- [Median Rent by Number of Bedrooms in Atlantic, IA: $764](median-rent-by-bedrooms-atlantic-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/atlantic-ia>
+- [Median Rent by Number of Bedrooms in Barnstable County, MA: $1,678](median-rent-by-bedrooms-barnstable-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/barnstable-county-ma>
+- [Median Rent by Number of Bedrooms in Baylor County, TX: $581](median-rent-by-bedrooms-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/baylor-county-tx>
+- [Median Rent by Number of Bedrooms in Bell County, KY: $592](median-rent-by-bedrooms-bell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bell-county-ky>
+- [Median Rent by Number of Bedrooms in Benzie County, MI: $1,026](median-rent-by-bedrooms-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/benzie-county-mi>
+- [Median Rent by Number of Bedrooms in Big Horn County, WY: $823](median-rent-by-bedrooms-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/big-horn-county-wy>
+- [Median Rent by Number of Bedrooms in Bluffton, SC: $2,256](median-rent-by-bedrooms-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bluffton-sc>
+- [Median Rent by Number of Bedrooms in Boulder, CO: $2,018](median-rent-by-bedrooms-boulder-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boulder-co>
+- [Median Rent by Number of Bedrooms in Braxton County, WV: $606](median-rent-by-bedrooms-braxton-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/braxton-county-wv>
+- [Median Rent by Number of Bedrooms in Brookings County, SD: $901](median-rent-by-bedrooms-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brookings-county-sd>
+- [Median Rent by Number of Bedrooms in Bryn Mawr, PA: $2,173](median-rent-by-bedrooms-bryn-mawr-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bryn-mawr-pa>
+- [Median Rent by Number of Bedrooms in Burnet County, TX: $1,319](median-rent-by-bedrooms-burnet-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burnet-county-tx>
+- [Median Rent by Number of Bedrooms in Calera, AL: $1,601](median-rent-by-bedrooms-calera-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/calera-al>
+- [Median Rent by Number of Bedrooms in Carmel, IN: $1,712](median-rent-by-bedrooms-carmel-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carmel-in>
+- [Median Rent by Number of Bedrooms in Carthage, MO: $975](median-rent-by-bedrooms-carthage-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carthage-mo>
+- [Median Rent by Number of Bedrooms in Cedar County, IA: $879](median-rent-by-bedrooms-cedar-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cedar-county-ia>
+- [Median Rent by Number of Bedrooms in Chantilly, VA: $2,312](median-rent-by-bedrooms-chantilly-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chantilly-va>
+- [Median Rent by Number of Bedrooms in Chelsea, MI: $1,619](median-rent-by-bedrooms-chelsea-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chelsea-mi>
+- [Median Rent by Number of Bedrooms in Chicopee, MA: $1,157](median-rent-by-bedrooms-chicopee-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chicopee-ma>
+- [Median Rent by Number of Bedrooms in Clallam County, WA: $1,152](median-rent-by-bedrooms-clallam-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clallam-county-wa>
+- [Median Rent by Number of Bedrooms in Clay County, IN: $873](median-rent-by-bedrooms-clay-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-in>
+- [Median Rent by Number of Bedrooms in Cliffside Park, NJ: $1,837](median-rent-by-bedrooms-cliffside-park-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cliffside-park-nj>
+- [Median Rent by Number of Bedrooms in Coffee County, GA: $710](median-rent-by-bedrooms-coffee-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/coffee-county-ga>
+- [Median Rent by Number of Bedrooms in Columbia, MD: $2,042](median-rent-by-bedrooms-columbia-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/columbia-md>
+- [Median Rent by Number of Bedrooms in Conway, SC: $866](median-rent-by-bedrooms-conway-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/conway-sc>
+- [Median Rent by Number of Bedrooms in Cottage Grove, MN: $1,783](median-rent-by-bedrooms-cottage-grove-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cottage-grove-mn>
+- [Median Rent by Number of Bedrooms in Crawfordsville, IN: $857](median-rent-by-bedrooms-crawfordsville-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crawfordsville-in>
+- [Median Rent by Number of Bedrooms in Cumberland County, VA: $877](median-rent-by-bedrooms-cumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cumberland-county-va>
+- [Median Rent by Number of Bedrooms in De Soto Parish, LA: $687](median-rent-by-bedrooms-de-soto-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/de-soto-parish-la>
+- [Median Rent by Number of Bedrooms in Delaware County, OK: $913](median-rent-by-bedrooms-delaware-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/delaware-county-ok>
+- [Median Rent by Number of Bedrooms in Dooly County, GA: $758](median-rent-by-bedrooms-dooly-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dooly-county-ga>
+- [Median Rent by Number of Bedrooms in Dublin, OH: $1,686](median-rent-by-bedrooms-dublin-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dublin-oh>
+- [Median Rent by Number of Bedrooms in East Baton Rouge Parish, LA: $1,147](median-rent-by-bedrooms-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-baton-rouge-parish-la>
+- [Median Rent by Number of Bedrooms in Edgewater, NJ: $2,579](median-rent-by-bedrooms-edgewater-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/edgewater-nj>
+- [Median Rent by Number of Bedrooms in Elk River, MN: $1,283](median-rent-by-bedrooms-elk-river-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elk-river-mn>
+- [Median Rent by Number of Bedrooms in Enterprise, NV: $1,934](median-rent-by-bedrooms-enterprise-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/enterprise-nv>
+- [Median Rent by Number of Bedrooms in Evansville, IN: $975](median-rent-by-bedrooms-evansville-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/evansville-in>
+- [Median Rent by Number of Bedrooms in Farmingdale, NY: $2,520](median-rent-by-bedrooms-farmingdale-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farmingdale-ny>
+- [Median Rent by Number of Bedrooms in Fillmore County, MN: $797](median-rent-by-bedrooms-fillmore-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fillmore-county-mn>
+- [Median Rent by Number of Bedrooms in Fond du Lac, WI: $913](median-rent-by-bedrooms-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fond-du-lac-wi>
