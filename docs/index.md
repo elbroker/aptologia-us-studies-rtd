@@ -5052,3 +5052,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Languages Spoken at Home in Ames, IA: 86.0% Speak Only English](languages-spoken-at-home-ames-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ames-ia>
 - [Languages Spoken at Home in Antioch, CA: 62.3% Speak Only English](languages-spoken-at-home-antioch-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/antioch-ca>
 - [Languages Spoken at Home in Arvada, CO: 90.5% Speak Only English](languages-spoken-at-home-arvada-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/arvada-co>
+- [Languages Spoken at Home in Auburn Hills, MI: 77.2% Speak Only English](languages-spoken-at-home-auburn-hills-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/auburn-hills-mi>
+- [Languages Spoken at Home in Baker County, OR: 97.7% Speak Only English](languages-spoken-at-home-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/baker-county-or>
+- [Languages Spoken at Home in Barry County, MO: 90.6% Speak Only English](languages-spoken-at-home-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/barry-county-mo>
+- [Languages Spoken at Home in Beatrice, NE: 94.9% Speak Only English](languages-spoken-at-home-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/beatrice-ne>
+- [Languages Spoken at Home in Bellevue, NE: 85.4% Speak Only English](languages-spoken-at-home-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/bellevue-ne>
+- [Languages Spoken at Home in Berkeley, CA: 69.3% Speak Only English](languages-spoken-at-home-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/berkeley-ca>
+- [Languages Spoken at Home in Billings County, ND: 98.2% Speak Only English](languages-spoken-at-home-billings-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/billings-county-nd>
+- [Languages Spoken at Home in Blue Springs, MO: 95.1% Speak Only English](languages-spoken-at-home-blue-springs-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/blue-springs-mo>
+- [Languages Spoken at Home in Boston, MA: 64.4% Speak Only English](languages-spoken-at-home-boston-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/boston-ma>
+- [Languages Spoken at Home in Brandon, FL: 70.3% Speak Only English](languages-spoken-at-home-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brandon-fl>
+- [Languages Spoken at Home in Brockton, MA: 53.5% Speak Only English](languages-spoken-at-home-brockton-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brockton-ma>
+- [Languages Spoken at Home in Brunswick, ME: 92.9% Speak Only English](languages-spoken-at-home-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/brunswick-me>
+- [Languages Spoken at Home in Burleson County, TX: 84.1% Speak Only English](languages-spoken-at-home-burleson-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/burleson-county-tx>
+- [Languages Spoken at Home in Caldwell County, KY: 97.7% Speak Only English](languages-spoken-at-home-caldwell-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/caldwell-county-ky>
+- [Languages Spoken at Home in Camden, DE: 75.2% Speak Only English](languages-spoken-at-home-camden-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/camden-de>
+- [Languages Spoken at Home in Caribou County, ID: 96.7% Speak Only English](languages-spoken-at-home-caribou-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/caribou-county-id>
+- [Languages Spoken at Home in Carson County, TX: 95.9% Speak Only English](languages-spoken-at-home-carson-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/carson-county-tx>
+- [Languages Spoken at Home in Catawba County, NC: 87.2% Speak Only English](languages-spoken-at-home-catawba-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/catawba-county-nc>
+- [Languages Spoken at Home in Chalmette, LA: 86.0% Speak Only English](languages-spoken-at-home-chalmette-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chalmette-la>
+- [Languages Spoken at Home in Chatham County, GA: 88.6% Speak Only English](languages-spoken-at-home-chatham-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chatham-county-ga>
+- [Languages Spoken at Home in Chester, PA: 91.2% Speak Only English](languages-spoken-at-home-chester-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chester-pa>
+- [Languages Spoken at Home in Chubbuck, ID: 91.4% Speak Only English](languages-spoken-at-home-chubbuck-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/chubbuck-id>
+- [Languages Spoken at Home in Clarke County, GA: 84.3% Speak Only English](languages-spoken-at-home-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clarke-county-ga>
+- [Languages Spoken at Home in Clear Lake, IA: 98.4% Speak Only English](languages-spoken-at-home-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clear-lake-ia>
+- [Languages Spoken at Home in Clive, IA: 81.2% Speak Only English](languages-spoken-at-home-clive-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/clive-ia>
+- [Languages Spoken at Home in Collierville, TN: 84.3% Speak Only English](languages-spoken-at-home-collierville-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/collierville-tn>
+- [Languages Spoken at Home in Comal County, TX: 84.8% Speak Only English](languages-spoken-at-home-comal-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/comal-county-tx>
+- [Languages Spoken at Home in Copiah County, MS: 96.2% Speak Only English](languages-spoken-at-home-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/copiah-county-ms>
+- [Languages Spoken at Home in Cozad, NE: 87.2% Speak Only English](languages-spoken-at-home-cozad-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cozad-ne>
+- [Languages Spoken at Home in Crouch Mesa, NM: 68.3% Speak Only English](languages-spoken-at-home-crouch-mesa-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/crouch-mesa-nm>
+- [Languages Spoken at Home in Cut Bank, MT: 93.9% Speak Only English](languages-spoken-at-home-cut-bank-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/cut-bank-mt>
+- [Languages Spoken at Home in Dauphin County, PA: 85.2% Speak Only English](languages-spoken-at-home-dauphin-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dauphin-county-pa>
+- [Languages Spoken at Home in Decatur County, KS: 97.3% Speak Only English](languages-spoken-at-home-decatur-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/decatur-county-ks>
+- [Languages Spoken at Home in Denali Borough, AK: 89.5% Speak Only English](languages-spoken-at-home-denali-borough-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/denali-borough-ak>
+- [Languages Spoken at Home in Dickinson, ND: 91.0% Speak Only English](languages-spoken-at-home-dickinson-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dickinson-nd>
+- [Languages Spoken at Home in Douglas County, MO: 99.2% Speak Only English](languages-spoken-at-home-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/douglas-county-mo>
+- [Languages Spoken at Home in Dunn County, WI: 95.6% Speak Only English](languages-spoken-at-home-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/dunn-county-wi>
+- [Languages Spoken at Home in East Missoula, MT: 99.1% Speak Only English](languages-spoken-at-home-east-missoula-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/east-missoula-mt>
+- [Languages Spoken at Home in Eielson AFB, AK: 89.4% Speak Only English](languages-spoken-at-home-eielson-afb-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/eielson-afb-ak>
+- [Languages Spoken at Home in Ellis County, KS: 93.8% Speak Only English](languages-spoken-at-home-ellis-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ellis-county-ks>
+- [Languages Spoken at Home in Erie County, PA: 93.1% Speak Only English](languages-spoken-at-home-erie-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/erie-county-pa>
+- [Languages Spoken at Home in Ewa Beach, HI: 64.7% Speak Only English](languages-spoken-at-home-ewa-beach-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ewa-beach-hi>
+- [Languages Spoken at Home in Faribault County, MN: 94.8% Speak Only English](languages-spoken-at-home-faribault-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/faribault-county-mn>
+- [Languages Spoken at Home in Ferguson, MO: 97.2% Speak Only English](languages-spoken-at-home-ferguson-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ferguson-mo>
+- [Languages Spoken at Home in Floyd County, VA: 96.5% Speak Only English](languages-spoken-at-home-floyd-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/floyd-county-va>
+- [Languages Spoken at Home in Fort Payne, AL: 78.5% Speak Only English](languages-spoken-at-home-fort-payne-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/fort-payne-al>
+- [Languages Spoken at Home in Franklin County, KS: 96.7% Speak Only English](languages-spoken-at-home-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/franklin-county-ks>
+- [Languages Spoken at Home in Freestone County, TX: 88.0% Speak Only English](languages-spoken-at-home-freestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/freestone-county-tx>
+- [Languages Spoken at Home in Gainesville, GA: 63.0% Speak Only English](languages-spoken-at-home-gainesville-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/gainesville-ga>
+- [Languages Spoken at Home in Garrison, ND: 94.1% Speak Only English](languages-spoken-at-home-garrison-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/garrison-nd>
+- [Languages Spoken at Home in Gillette, WY: 90.7% Speak Only English](languages-spoken-at-home-gillette-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/gillette-wy>
+- [Languages Spoken at Home in Golden Valley County, MT: 91.0% Speak Only English](languages-spoken-at-home-golden-valley-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/golden-valley-county-mt>
+- [Languages Spoken at Home in Grand County, UT: 89.3% Speak Only English](languages-spoken-at-home-grand-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/grand-county-ut>
+- [Languages Spoken at Home in Gray County, TX: 77.0% Speak Only English](languages-spoken-at-home-gray-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/gray-county-tx>
+- [Languages Spoken at Home in Greenfield, IN: 94.5% Speak Only English](languages-spoken-at-home-greenfield-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/greenfield-in>
+- [Languages Spoken at Home in Grimes County, TX: 79.0% Speak Only English](languages-spoken-at-home-grimes-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/grimes-county-tx>
+- [Languages Spoken at Home in Halifax County, VA: 96.1% Speak Only English](languages-spoken-at-home-halifax-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/halifax-county-va>
+- [Languages Spoken at Home in Hancock County, IN: 96.0% Speak Only English](languages-spoken-at-home-hancock-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/hancock-county-in>
+- [Languages Spoken at Home in Harmon County, OK: 82.7% Speak Only English](languages-spoken-at-home-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/harmon-county-ok>
+- [Languages Spoken at Home in Harvey, ND: 97.5% Speak Only English](languages-spoken-at-home-harvey-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/harvey-nd>
+- [Languages Spoken at Home in Helena Valley Southeast, MT](languages-spoken-at-home-helena-valley-southeast-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/helena-valley-southeast-mt>
+- [Languages Spoken at Home in Hershey, PA: 83.8% Speak Only English](languages-spoken-at-home-hershey-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/hershey-pa>
+- [Languages Spoken at Home in Hilo, HI: 77.3% Speak Only English](languages-spoken-at-home-hilo-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/hilo-hi>
+- [Languages Spoken at Home in Honolulu County, HI: 74.0% Speak Only English](languages-spoken-at-home-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/honolulu-county-hi>
+- [Languages Spoken at Home in Howard County, IA: 90.4% Speak Only English](languages-spoken-at-home-howard-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/howard-county-ia>
+- [Languages Spoken at Home in Hurricane, WV: 98.9% Speak Only English](languages-spoken-at-home-hurricane-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/hurricane-wv>
+- [Languages Spoken at Home in Iowa City, IA: 81.8% Speak Only English](languages-spoken-at-home-iowa-city-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/iowa-city-ia>
+- [Languages Spoken at Home in Jackson County, IL: 90.2% Speak Only English](languages-spoken-at-home-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/jackson-county-il>
+- [Languages Spoken at Home in Jasper County, IL: 98.1% Speak Only English](languages-spoken-at-home-jasper-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/jasper-county-il>
+- [Languages Spoken at Home in Jefferson Davis County, MS](languages-spoken-at-home-jefferson-davis-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/jefferson-davis-county-ms>
+- [Languages Spoken at Home in Johnson, VT: 94.1% Speak Only English](languages-spoken-at-home-johnson-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/johnson-vt>
+- [Languages Spoken at Home in Kandiyohi County, MN: 85.7% Speak Only English](languages-spoken-at-home-kandiyohi-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/kandiyohi-county-mn>
+- [Languages Spoken at Home in Kennebunk, ME: 94.6% Speak Only English](languages-spoken-at-home-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/kennebunk-me>
+- [Languages Spoken at Home in Kimball, NE: 96.4% Speak Only English](languages-spoken-at-home-kimball-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/kimball-ne>
+- [Languages Spoken at Home in Kittitas County, WA: 92.2% Speak Only English](languages-spoken-at-home-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/kittitas-county-wa>
+- [Languages Spoken at Home in La Grande, OR: 93.6% Speak Only English](languages-spoken-at-home-la-grande-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/la-grande-or>
+- [Languages Spoken at Home in Lake County, IN: 84.9% Speak Only English](languages-spoken-at-home-lake-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lake-county-in>
+- [Languages Spoken at Home in Lancaster, NH: 97.6% Speak Only English](languages-spoken-at-home-lancaster-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lancaster-nh>
+- [Languages Spoken at Home in Lauderdale County, TN: 97.0% Speak Only English](languages-spoken-at-home-lauderdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lauderdale-county-tn>
+- [Languages Spoken at Home in Leake County, MS: 90.0% Speak Only English](languages-spoken-at-home-leake-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/leake-county-ms>
+- [Languages Spoken at Home in Lemmon Valley, NV: 83.8% Speak Only English](languages-spoken-at-home-lemmon-valley-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lemmon-valley-nv>
+- [Languages Spoken at Home in Lexington, SC: 86.9% Speak Only English](languages-spoken-at-home-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lexington-sc>
+- [Languages Spoken at Home in Lincoln, DE: 90.7% Speak Only English](languages-spoken-at-home-lincoln-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lincoln-de>
+- [Languages Spoken at Home in Lochearn, MD: 85.7% Speak Only English](languages-spoken-at-home-lochearn-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lochearn-md>
+- [Languages Spoken at Home in Los Angeles County, CA: 44.9% Speak Only English](languages-spoken-at-home-los-angeles-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/los-angeles-county-ca>
+- [Languages Spoken at Home in Lyman, WY: 97.8% Speak Only English](languages-spoken-at-home-lyman-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/lyman-wy>
+- [Languages Spoken at Home in Madison County, MO: 97.4% Speak Only English](languages-spoken-at-home-madison-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/madison-county-mo>
+- [Languages Spoken at Home in Manassas Park city, VA: 44.5% Speak Only English](languages-spoken-at-home-manassas-park-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/manassas-park-city-va>
+- [Languages Spoken at Home in Marion County, GA: 89.7% Speak Only English](languages-spoken-at-home-marion-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/marion-county-ga>
+- [Languages Spoken at Home in Marshalltown, IA: 65.6% Speak Only English](languages-spoken-at-home-marshalltown-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/marshalltown-ia>
+- [Languages Spoken at Home in Maysville, KY: 97.6% Speak Only English](languages-spoken-at-home-maysville-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/maysville-ky>
+- [Languages Spoken at Home in McLennan County, TX: 80.4% Speak Only English](languages-spoken-at-home-mclennan-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/mclennan-county-tx>
+- [Languages Spoken at Home in Memphis, TN: 88.5% Speak Only English](languages-spoken-at-home-memphis-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/memphis-tn>
+- [Languages Spoken at Home in Metcalfe County, KY: 97.8% Speak Only English](languages-spoken-at-home-metcalfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/metcalfe-county-ky>
+- [Languages Spoken at Home in Milford, DE: 75.1% Speak Only English](languages-spoken-at-home-milford-de.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/milford-de>
+- [Languages Spoken at Home in Miner County, SD: 98.7% Speak Only English](languages-spoken-at-home-miner-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/miner-county-sd>
+- [Languages Spoken at Home in Moffat County, CO: 90.0% Speak Only English](languages-spoken-at-home-moffat-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/moffat-county-co>
+- [Languages Spoken at Home in Monterey County, CA: 43.7% Speak Only English](languages-spoken-at-home-monterey-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/monterey-county-ca>
+- [Languages Spoken at Home in Mooresville, NC: 88.7% Speak Only English](languages-spoken-at-home-mooresville-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/mooresville-nc>
+- [Languages Spoken at Home in Moss Point, MS: 95.5% Speak Only English](languages-spoken-at-home-moss-point-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/moss-point-ms>
+- [Languages Spoken at Home in Muscatine County, IA: 85.9% Speak Only English](languages-spoken-at-home-muscatine-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/muscatine-county-ia>
+- [Languages Spoken at Home in Needham, MA: 80.4% Speak Only English](languages-spoken-at-home-needham-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/needham-ma>
+- [Languages Spoken at Home in New London, NH: 94.5% Speak Only English](languages-spoken-at-home-new-london-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/new-london-nh>
+- [Languages Spoken at Home in Newton County, MO: 92.5% Speak Only English](languages-spoken-at-home-newton-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/newton-county-mo>
+- [Languages Spoken at Home in Norristown, PA: 71.2% Speak Only English](languages-spoken-at-home-norristown-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/norristown-pa>
+- [Languages Spoken at Home in Northampton County, NC: 97.0% Speak Only English](languages-spoken-at-home-northampton-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/northampton-county-nc>
+- [Languages Spoken at Home in Oak Hill, ME: 93.5% Speak Only English](languages-spoken-at-home-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/oak-hill-me>
+- [Languages Spoken at Home in Offutt AFB, NE: 90.9% Speak Only English](languages-spoken-at-home-offutt-afb-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/offutt-afb-ne>
+- [Languages Spoken at Home in Oneida County, NY: 86.9% Speak Only English](languages-spoken-at-home-oneida-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/oneida-county-ny>
+- [Languages Spoken at Home in Osage County, KS: 97.9% Speak Only English](languages-spoken-at-home-osage-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/osage-county-ks>
+- [Languages Spoken at Home in Owatonna, MN: 93.4% Speak Only English](languages-spoken-at-home-owatonna-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/owatonna-mn>
+- [Languages Spoken at Home in Paragould, AR: 97.2% Speak Only English](languages-spoken-at-home-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/paragould-ar>
+- [Languages Spoken at Home in Pawnee County, NE: 91.3% Speak Only English](languages-spoken-at-home-pawnee-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/pawnee-county-ne>
+- [Languages Spoken at Home in Pepin County, WI: 93.9% Speak Only English](languages-spoken-at-home-pepin-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/pepin-county-wi>
+- [Languages Spoken at Home in Philadelphia, PA: 75.6% Speak Only English](languages-spoken-at-home-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/philadelphia-pa>
+- [Languages Spoken at Home in Pinal County, AZ: 81.4% Speak Only English](languages-spoken-at-home-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/pinal-county-az>
+- [Languages Spoken at Home in Pleasant Grove, UT: 86.3% Speak Only English](languages-spoken-at-home-pleasant-grove-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/pleasant-grove-ut>
+- [Languages Spoken at Home in Ponca City, OK: 93.3% Speak Only English](languages-spoken-at-home-ponca-city-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ponca-city-ok>
+- [Languages Spoken at Home in Potter County, PA: 96.1% Speak Only English](languages-spoken-at-home-potter-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/potter-county-pa>
+- [Languages Spoken at Home in Prince of Wales-Hyder Census Area, AK](languages-spoken-at-home-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/prince-of-wales-hyder-census-area-ak>
+- [Languages Spoken at Home in Puyallup, WA: 86.4% Speak Only English](languages-spoken-at-home-puyallup-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/puyallup-wa>
+- [Languages Spoken at Home in Randolph County, NC: 86.5% Speak Only English](languages-spoken-at-home-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/randolph-county-nc>
+- [Languages Spoken at Home in Redwood County, MN: 94.8% Speak Only English](languages-spoken-at-home-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/redwood-county-mn>
+- [Languages Spoken at Home in Richmond city, VA: 87.9% Speak Only English](languages-spoken-at-home-richmond-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/richmond-city-va>
+- [Languages Spoken at Home in Roane County, WV: 98.9% Speak Only English](languages-spoken-at-home-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/roane-county-wv>
+- [Languages Spoken at Home in Roger Mills County, OK: 96.1% Speak Only English](languages-spoken-at-home-roger-mills-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/roger-mills-county-ok>
+- [Languages Spoken at Home in Ruidoso, NM: 84.9% Speak Only English](languages-spoken-at-home-ruidoso-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ruidoso-nm>
+- [Languages Spoken at Home in Salinas, CA: 26.6% Speak Only English](languages-spoken-at-home-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/salinas-ca>
+- [Languages Spoken at Home in San Miguel County, CO: 85.8% Speak Only English](languages-spoken-at-home-san-miguel-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/san-miguel-county-co>
+- [Languages Spoken at Home in Santaquin, UT: 88.1% Speak Only English](languages-spoken-at-home-santaquin-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/santaquin-ut>
+- [Languages Spoken at Home in Scott County, IL: 97.8% Speak Only English](languages-spoken-at-home-scott-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/scott-county-il>
+- [Languages Spoken at Home in Sequatchie County, TN: 96.3% Speak Only English](languages-spoken-at-home-sequatchie-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/sequatchie-county-tn>
+- [Languages Spoken at Home in Shelby County, MO: 97.9% Speak Only English](languages-spoken-at-home-shelby-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/shelby-county-mo>
+- [Languages Spoken at Home in Shoshone County, ID: 97.9% Speak Only English](languages-spoken-at-home-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/shoshone-county-id>
+- [Languages Spoken at Home in Skokie, IL: 52.2% Speak Only English](languages-spoken-at-home-skokie-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/skokie-il>
+- [Languages Spoken at Home in South Barre, VT: 100.0% Speak Only English](languages-spoken-at-home-south-barre-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/south-barre-vt>
+- [Languages Spoken at Home in Sparks, NV: 74.3% Speak Only English](languages-spoken-at-home-sparks-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/sparks-nv>
+- [Languages Spoken at Home in St. Charles, MO: 91.5% Speak Only English](languages-spoken-at-home-st-charles-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/st-charles-mo>
+- [Languages Spoken at Home in St. Mary's County, MD: 92.7% Speak Only English](languages-spoken-at-home-st-marys-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/st-marys-county-md>
+- [Languages Spoken at Home in Steele Creek, AK: 96.9% Speak Only English](languages-spoken-at-home-steele-creek-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/steele-creek-ak>
+- [Languages Spoken at Home in Streamwood, IL: 44.8% Speak Only English](languages-spoken-at-home-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/streamwood-il>
+- [Languages Spoken at Home in Sun City, AZ: 93.6% Speak Only English](languages-spoken-at-home-sun-city-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/sun-city-az>
+- [Languages Spoken at Home in Syracuse, UT: 90.7% Speak Only English](languages-spoken-at-home-syracuse-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/syracuse-ut>
+- [Languages Spoken at Home in Tea, SD: 98.8% Speak Only English](languages-spoken-at-home-tea-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tea-sd>
+- [Languages Spoken at Home in Thornton, CO: 74.1% Speak Only English](languages-spoken-at-home-thornton-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/thornton-co>
+- [Languages Spoken at Home in Tooele County, UT: 86.7% Speak Only English](languages-spoken-at-home-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tooele-county-ut>
+- [Languages Spoken at Home in Troy, MI: 65.6% Speak Only English](languages-spoken-at-home-troy-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/troy-mi>
+- [Languages Spoken at Home in Tysons, VA: 50.4% Speak Only English](languages-spoken-at-home-tysons-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tysons-va>
+- [Languages Spoken at Home in Upton County, TX: 60.7% Speak Only English](languages-spoken-at-home-upton-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/upton-county-tx>
+- [Languages Spoken at Home in Ventura County, CA: 61.6% Speak Only English](languages-spoken-at-home-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ventura-county-ca>
+- [Languages Spoken at Home in Wagner, SD: 92.2% Speak Only English](languages-spoken-at-home-wagner-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wagner-sd>
+- [Languages Spoken at Home in Wallowa County, OR: 96.0% Speak Only English](languages-spoken-at-home-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wallowa-county-or>
+- [Languages Spoken at Home in Wasatch County, UT: 84.6% Speak Only English](languages-spoken-at-home-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wasatch-county-ut>
+- [Languages Spoken at Home in Washington, DC: 80.9% Speak Only English](languages-spoken-at-home-washington-dc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-dc>
+- [Languages Spoken at Home in Wayne County, IL: 93.2% Speak Only English](languages-spoken-at-home-wayne-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-il>
+- [Languages Spoken at Home in Welch, WV: 90.2% Speak Only English](languages-spoken-at-home-welch-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/welch-wv>
+- [Languages Spoken at Home in West New York, NJ: 20.7% Speak Only English](languages-spoken-at-home-west-new-york-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-new-york-nj>
+- [Languages Spoken at Home in Wheat Ridge, CO: 89.1% Speak Only English](languages-spoken-at-home-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wheat-ridge-co>
+- [Languages Spoken at Home in Wichita Falls, TX: 85.0% Speak Only English](languages-spoken-at-home-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wichita-falls-tx>
+- [Languages Spoken at Home in Wilson County, KS: 97.4% Speak Only English](languages-spoken-at-home-wilson-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilson-county-ks>
+- [Languages Spoken at Home in Winthrop, ME: 95.5% Speak Only English](languages-spoken-at-home-winthrop-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winthrop-me>
+- [Languages Spoken at Home in Worcester County, MD: 93.7% Speak Only English](languages-spoken-at-home-worcester-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/worcester-county-md>
+- [Languages Spoken at Home in Yazoo County, MS: 94.4% Speak Only English](languages-spoken-at-home-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yazoo-county-ms>
+- [Median Age in ZIP Code 01108 (Springfield, MA): 33.3 years](median-age-01108.md) — source: <https://www.aptologia.com/us/studies/median-age/01108>
+- [Median Age in ZIP Code 02062 (Norwood, MA): 39.0 years](median-age-02062.md) — source: <https://www.aptologia.com/us/studies/median-age/02062>
+- [Median Age in ZIP Code 02720 (Fall River, MA): 40.2 years](median-age-02720.md) — source: <https://www.aptologia.com/us/studies/median-age/02720>
+- [Median Age in ZIP Code 02861 (Pawtucket, RI): 37.8 years](median-age-02861.md) — source: <https://www.aptologia.com/us/studies/median-age/02861>
+- [Median Age in ZIP Code 02919 (Johnston, RI): 44.5 years](median-age-02919.md) — source: <https://www.aptologia.com/us/studies/median-age/02919>
+- [Median Age in ZIP Code 03242 (Henniker, NH): 31.1 years](median-age-03242.md) — source: <https://www.aptologia.com/us/studies/median-age/03242>
+- [Median Age in ZIP Code 03848 (Kingston, NH): 55.5 years](median-age-03848.md) — source: <https://www.aptologia.com/us/studies/median-age/03848>
+- [Median Age in ZIP Code 04084 (Standish, ME): 38.2 years](median-age-04084.md) — source: <https://www.aptologia.com/us/studies/median-age/04084>
+- [Median Age in ZIP Code 04530 (Bath, ME): 47.0 years](median-age-04530.md) — source: <https://www.aptologia.com/us/studies/median-age/04530>
+- [Median Age in ZIP Code 05261 (Pownal, VT): 45.8 years](median-age-05261.md) — source: <https://www.aptologia.com/us/studies/median-age/05261>
+- [Median Age in ZIP Code 05661 (Morrisville, VT): 47.8 years](median-age-05661.md) — source: <https://www.aptologia.com/us/studies/median-age/05661>
+- [Median Age in ZIP Code 06053 (New Britain, CT): 32.8 years](median-age-06053.md) — source: <https://www.aptologia.com/us/studies/median-age/06053>
+- [Median Age in ZIP Code 06512 (New Haven, CT): 46.3 years](median-age-06512.md) — source: <https://www.aptologia.com/us/studies/median-age/06512>
+- [Median Age in ZIP Code 07003 (Bloomfield, NJ): 37.5 years](median-age-07003.md) — source: <https://www.aptologia.com/us/studies/median-age/07003>
+- [Median Age in ZIP Code 07728 (Freehold, NJ): 41.7 years](median-age-07728.md) — source: <https://www.aptologia.com/us/studies/median-age/07728>
+- [Median Age in ZIP Code 08844 (Hillsborough, NJ): 42.1 years](median-age-08844.md) — source: <https://www.aptologia.com/us/studies/median-age/08844>
+- [Median Age in ZIP Code 10701 (Yonkers, NY): 35.5 years](median-age-10701.md) — source: <https://www.aptologia.com/us/studies/median-age/10701>
+- [Median Age in ZIP Code 11375 (Forest Hills, NY): 44.5 years](median-age-11375.md) — source: <https://www.aptologia.com/us/studies/median-age/11375>
+- [Median Age in ZIP Code 17404 (York, PA): 39.6 years](median-age-17404.md) — source: <https://www.aptologia.com/us/studies/median-age/17404>
+- [Median Age in ZIP Code 19139 (Philadelphia, PA): 33.7 years](median-age-19139.md) — source: <https://www.aptologia.com/us/studies/median-age/19139>
+- [Median Age in ZIP Code 19802 (Wilmington, DE): 36.8 years](median-age-19802.md) — source: <https://www.aptologia.com/us/studies/median-age/19802>
+- [Median Age in ZIP Code 19968 (Milton, DE): 53.8 years](median-age-19968.md) — source: <https://www.aptologia.com/us/studies/median-age/19968>
+- [Median Age in ZIP Code 20111 (Manassas, VA): 35.7 years](median-age-20111.md) — source: <https://www.aptologia.com/us/studies/median-age/20111>
+- [Median Age in ZIP Code 20877 (Gaithersburg, MD): 36.8 years](median-age-20877.md) — source: <https://www.aptologia.com/us/studies/median-age/20877>
+- [Median Age in ZIP Code 21227 (Halethorpe, MD): 36.2 years](median-age-21227.md) — source: <https://www.aptologia.com/us/studies/median-age/21227>
+- [Median Age in ZIP Code 22405 (Fredericksburg, VA): 37.3 years](median-age-22405.md) — source: <https://www.aptologia.com/us/studies/median-age/22405>
+- [Median Age in ZIP Code 23464 (Virginia Beach, VA): 38.0 years](median-age-23464.md) — source: <https://www.aptologia.com/us/studies/median-age/23464>
+- [Median Age in ZIP Code 25405 (Martinsburg, WV): 43.2 years](median-age-25405.md) — source: <https://www.aptologia.com/us/studies/median-age/25405>
+- [Median Age in ZIP Code 26164 (Ravenswood, WV): 46.7 years](median-age-26164.md) — source: <https://www.aptologia.com/us/studies/median-age/26164>
+- [Median Age in ZIP Code 27410 (Greensboro, NC): 41.8 years](median-age-27410.md) — source: <https://www.aptologia.com/us/studies/median-age/27410>
+- [Median Age in ZIP Code 28117 (Mooresville, NC): 44.5 years](median-age-28117.md) — source: <https://www.aptologia.com/us/studies/median-age/28117>
+- [Median Age in ZIP Code 29150 (Sumter, SC): 38.8 years](median-age-29150.md) — source: <https://www.aptologia.com/us/studies/median-age/29150>
+- [Median Age in ZIP Code 29577 (Myrtle Beach, SC): 44.9 years](median-age-29577.md) — source: <https://www.aptologia.com/us/studies/median-age/29577>
+- [Median Age in ZIP Code 29926 (Hilton Head Island, SC): 57.9 years](median-age-29926.md) — source: <https://www.aptologia.com/us/studies/median-age/29926>
+- [Median Age in ZIP Code 30120 (Cartersville, GA): 36.7 years](median-age-30120.md) — source: <https://www.aptologia.com/us/studies/median-age/30120>
+- [Median Age in ZIP Code 30815 (Hephzibah, GA): 36.7 years](median-age-30815.md) — source: <https://www.aptologia.com/us/studies/median-age/30815>
+- [Median Age in ZIP Code 32837 (Orlando, FL): 41.9 years](median-age-32837.md) — source: <https://www.aptologia.com/us/studies/median-age/32837>
+- [Median Age in ZIP Code 33458 (Jupiter, FL): 41.4 years](median-age-33458.md) — source: <https://www.aptologia.com/us/studies/median-age/33458>
+- [Median Age in ZIP Code 35235 (Birmingham, AL): 39.6 years](median-age-35235.md) — source: <https://www.aptologia.com/us/studies/median-age/35235>
+- [Median Age in ZIP Code 36207 (Anniston, AL): 44.4 years](median-age-36207.md) — source: <https://www.aptologia.com/us/studies/median-age/36207>
+- [Median Age in ZIP Code 37076 (Hermitage, TN): 37.7 years](median-age-37076.md) — source: <https://www.aptologia.com/us/studies/median-age/37076>
+- [Median Age in ZIP Code 37801 (Maryville, TN): 44.6 years](median-age-37801.md) — source: <https://www.aptologia.com/us/studies/median-age/37801>
+- [Median Age in ZIP Code 38632 (Hernando, MS): 40.0 years](median-age-38632.md) — source: <https://www.aptologia.com/us/studies/median-age/38632>
+- [Median Age in ZIP Code 39212 (Jackson, MS): 36.6 years](median-age-39212.md) — source: <https://www.aptologia.com/us/studies/median-age/39212>
+- [Median Age in ZIP Code 39648 (Mccomb, MS): 36.7 years](median-age-39648.md) — source: <https://www.aptologia.com/us/studies/median-age/39648>
+- [Median Age in ZIP Code 40353 (Mount Sterling, KY): 41.7 years](median-age-40353.md) — source: <https://www.aptologia.com/us/studies/median-age/40353>
+- [Median Age in ZIP Code 42101 (Bowling Green, KY): 28.1 years](median-age-42101.md) — source: <https://www.aptologia.com/us/studies/median-age/42101>
+- [Median Age in ZIP Code 43230 (Columbus, OH): 37.2 years](median-age-43230.md) — source: <https://www.aptologia.com/us/studies/median-age/43230>
+- [Median Age in ZIP Code 45013 (Hamilton, OH): 37.4 years](median-age-45013.md) — source: <https://www.aptologia.com/us/studies/median-age/45013>
+- [Median Age in ZIP Code 46168 (Plainfield, IN): 38.0 years](median-age-46168.md) — source: <https://www.aptologia.com/us/studies/median-age/46168>
+- [Median Age in ZIP Code 46628 (South Bend, IN): 37.4 years](median-age-46628.md) — source: <https://www.aptologia.com/us/studies/median-age/46628>
+- [Median Age in ZIP Code 48066 (Roseville, MI): 41.0 years](median-age-48066.md) — source: <https://www.aptologia.com/us/studies/median-age/48066>
+- [Median Age in ZIP Code 48313 (Sterling Heights, MI): 41.3 years](median-age-48313.md) — source: <https://www.aptologia.com/us/studies/median-age/48313>
+- [Median Age in ZIP Code 49855 (Marquette, MI): 35.7 years](median-age-49855.md) — source: <https://www.aptologia.com/us/studies/median-age/49855>
+- [Median Age in ZIP Code 50501 (Fort Dodge, IA): 38.8 years](median-age-50501.md) — source: <https://www.aptologia.com/us/studies/median-age/50501>
+- [Median Age in ZIP Code 52632 (Keokuk, IA): 42.7 years](median-age-52632.md) — source: <https://www.aptologia.com/us/studies/median-age/52632>
+- [Median Age in ZIP Code 53217 (Milwaukee, WI): 40.8 years](median-age-53217.md) — source: <https://www.aptologia.com/us/studies/median-age/53217>
+- [Median Age in ZIP Code 54481 (Stevens Point, WI): 30.1 years](median-age-54481.md) — source: <https://www.aptologia.com/us/studies/median-age/54481>
+- [Median Age in ZIP Code 55116 (Saint Paul, MN): 42.3 years](median-age-55116.md) — source: <https://www.aptologia.com/us/studies/median-age/55116>
+- [Median Age in ZIP Code 55423 (Minneapolis, MN): 39.4 years](median-age-55423.md) — source: <https://www.aptologia.com/us/studies/median-age/55423>
+- [Median Age in ZIP Code 57032 (Harrisburg, SD): 31.5 years](median-age-57032.md) — source: <https://www.aptologia.com/us/studies/median-age/57032>
+- [Median Age in ZIP Code 57430 (Britton, SD): 45.0 years](median-age-57430.md) — source: <https://www.aptologia.com/us/studies/median-age/57430>
+- [Median Age in ZIP Code 58042 (Harwood, ND): 42.6 years](median-age-58042.md) — source: <https://www.aptologia.com/us/studies/median-age/58042>
+- [Median Age in ZIP Code 58367 (Rolla, ND): 40.5 years](median-age-58367.md) — source: <https://www.aptologia.com/us/studies/median-age/58367>
+- [Median Age in ZIP Code 58785 (Surrey, ND): 35.2 years](median-age-58785.md) — source: <https://www.aptologia.com/us/studies/median-age/58785>
+- [Median Age in ZIP Code 59521 (Box Elder, MT): 30.2 years](median-age-59521.md) — source: <https://www.aptologia.com/us/studies/median-age/59521>
+- [Median Age in ZIP Code 59865 (Saint Ignatius, MT): 38.3 years](median-age-59865.md) — source: <https://www.aptologia.com/us/studies/median-age/59865>
+- [Median Age in ZIP Code 60435 (Joliet, IL): 37.8 years](median-age-60435.md) — source: <https://www.aptologia.com/us/studies/median-age/60435>
+- [Median Age in ZIP Code 60639 (Chicago, IL): 36.1 years](median-age-60639.md) — source: <https://www.aptologia.com/us/studies/median-age/60639>
+- [Median Age in ZIP Code 63121 (Saint Louis, MO): 33.2 years](median-age-63121.md) — source: <https://www.aptologia.com/us/studies/median-age/63121>
+- [Median Age in ZIP Code 64133 (Kansas City, MO): 39.7 years](median-age-64133.md) — source: <https://www.aptologia.com/us/studies/median-age/64133>
+- [Median Age in ZIP Code 66061 (Olathe, KS): 37.3 years](median-age-66061.md) — source: <https://www.aptologia.com/us/studies/median-age/66061>
+- [Median Age in ZIP Code 66801 (Emporia, KS): 32.2 years](median-age-66801.md) — source: <https://www.aptologia.com/us/studies/median-age/66801>
+- [Median Age in ZIP Code 67901 (Liberal, KS): 30.6 years](median-age-67901.md) — source: <https://www.aptologia.com/us/studies/median-age/67901>
+- [Median Age in ZIP Code 68138 (Omaha, NE): 34.2 years](median-age-68138.md) — source: <https://www.aptologia.com/us/studies/median-age/68138>
+- [Median Age in ZIP Code 68901 (Hastings, NE): 38.0 years](median-age-68901.md) — source: <https://www.aptologia.com/us/studies/median-age/68901>
+- [Median Age in ZIP Code 70433 (Covington, LA): 41.2 years](median-age-70433.md) — source: <https://www.aptologia.com/us/studies/median-age/70433>
+- [Median Age in ZIP Code 70816 (Baton Rouge, LA): 32.5 years](median-age-70816.md) — source: <https://www.aptologia.com/us/studies/median-age/70816>
+- [Median Age in ZIP Code 72023 (Cabot, AR): 37.2 years](median-age-72023.md) — source: <https://www.aptologia.com/us/studies/median-age/72023>
+- [Median Age in ZIP Code 72653 (Mountain Home, AR): 51.3 years](median-age-72653.md) — source: <https://www.aptologia.com/us/studies/median-age/72653>
+- [Median Age in ZIP Code 73064 (Mustang, OK): 39.5 years](median-age-73064.md) — source: <https://www.aptologia.com/us/studies/median-age/73064>
+- [Median Age in ZIP Code 74014 (Broken Arrow, OK): 38.0 years](median-age-74014.md) — source: <https://www.aptologia.com/us/studies/median-age/74014>
+- [Median Age in ZIP Code 75043 (Garland, TX): 36.3 years](median-age-75043.md) — source: <https://www.aptologia.com/us/studies/median-age/75043>
+- [Median Age in ZIP Code 77449 (Katy, TX): 33.6 years](median-age-77449.md) — source: <https://www.aptologia.com/us/studies/median-age/77449>
+- [Median Age in ZIP Code 79912 (El Paso, TX): 33.6 years](median-age-79912.md) — source: <https://www.aptologia.com/us/studies/median-age/79912>
+- [Median Age in ZIP Code 80210 (Denver, CO): 35.7 years](median-age-80210.md) — source: <https://www.aptologia.com/us/studies/median-age/80210>
+- [Median Age in ZIP Code 80910 (Colorado Springs, CO): 31.9 years](median-age-80910.md) — source: <https://www.aptologia.com/us/studies/median-age/80910>
+- [Median Age in ZIP Code 82414 (Cody, WY): 48.6 years](median-age-82414.md) — source: <https://www.aptologia.com/us/studies/median-age/82414>
+- [Median Age in ZIP Code 82839 (Ranchester, WY): 41.4 years](median-age-82839.md) — source: <https://www.aptologia.com/us/studies/median-age/82839>
+- [Median Age in ZIP Code 83336 (Heyburn, ID): 36.4 years](median-age-83336.md) — source: <https://www.aptologia.com/us/studies/median-age/83336>
+- [Median Age in ZIP Code 83661 (Payette, ID): 38.4 years](median-age-83661.md) — source: <https://www.aptologia.com/us/studies/median-age/83661>
+- [Median Age in ZIP Code 84025 (Farmington, UT): 32.6 years](median-age-84025.md) — source: <https://www.aptologia.com/us/studies/median-age/84025>
+- [Median Age in ZIP Code 84107 (Salt Lake City, UT): 35.7 years](median-age-84107.md) — source: <https://www.aptologia.com/us/studies/median-age/84107>
+- [Median Age in ZIP Code 84790 (Saint George, UT): 38.4 years](median-age-84790.md) — source: <https://www.aptologia.com/us/studies/median-age/84790>
+- [Median Age in ZIP Code 85226 (Chandler, AZ): 36.2 years](median-age-85226.md) — source: <https://www.aptologia.com/us/studies/median-age/85226>
+- [Median Age in ZIP Code 85706 (Tucson, AZ): 30.0 years](median-age-85706.md) — source: <https://www.aptologia.com/us/studies/median-age/85706>
+- [Median Age in ZIP Code 87124 (Rio Rancho, NM): 40.9 years](median-age-87124.md) — source: <https://www.aptologia.com/us/studies/median-age/87124>
+- [Median Age in ZIP Code 88030 (Deming, NM): 35.9 years](median-age-88030.md) — source: <https://www.aptologia.com/us/studies/median-age/88030>
+- [Median Age in ZIP Code 89103 (Las Vegas, NV): 40.5 years](median-age-89103.md) — source: <https://www.aptologia.com/us/studies/median-age/89103>
+- [Median Age in ZIP Code 89179 (Las Vegas, NV): 36.4 years](median-age-89179.md) — source: <https://www.aptologia.com/us/studies/median-age/89179>
+- [Median Age in ZIP Code 91331 (Pacoima, CA): 35.4 years](median-age-91331.md) — source: <https://www.aptologia.com/us/studies/median-age/91331>
+- [Median Age in ZIP Code 93065 (Simi Valley, CA): 41.5 years](median-age-93065.md) — source: <https://www.aptologia.com/us/studies/median-age/93065>
+- [Median Age in ZIP Code 96705 (Eleele, HI): 39.6 years](median-age-96705.md) — source: <https://www.aptologia.com/us/studies/median-age/96705>
+- [Median Age in ZIP Code 96760 (Kurtistown, HI): 37.6 years](median-age-96760.md) — source: <https://www.aptologia.com/us/studies/median-age/96760>
+- [Median Age in ZIP Code 96826 (Honolulu, HI): 44.2 years](median-age-96826.md) — source: <https://www.aptologia.com/us/studies/median-age/96826>
+- [Median Age in ZIP Code 97214 (Portland, OR): 36.8 years](median-age-97214.md) — source: <https://www.aptologia.com/us/studies/median-age/97214>
+- [Median Age in ZIP Code 97502 (Central Point, OR): 43.3 years](median-age-97502.md) — source: <https://www.aptologia.com/us/studies/median-age/97502>
+- [Median Age in ZIP Code 98103 (Seattle, WA): 34.5 years](median-age-98103.md) — source: <https://www.aptologia.com/us/studies/median-age/98103>
+- [Median Age in ZIP Code 98604 (Battle Ground, WA): 39.6 years](median-age-98604.md) — source: <https://www.aptologia.com/us/studies/median-age/98604>
+- [Median Age in ZIP Code 99559 (Bethel, AK): 31.2 years](median-age-99559.md) — source: <https://www.aptologia.com/us/studies/median-age/99559>
+- [Median Age in ZIP Code 99694 (Houston, AK): 36.9 years](median-age-99694.md) — source: <https://www.aptologia.com/us/studies/median-age/99694>
+- [Median Age in Abilene, TX: 32.8 years](median-age-abilene-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/abilene-tx>
+- [Median Age in Ainsworth, NE: 48.2 years](median-age-ainsworth-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/ainsworth-ne>
+- [Median Age in Alfalfa County, OK: 44.6 years](median-age-alfalfa-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/alfalfa-county-ok>
+- [Median Age in Amargosa Valley, NV: 39.8 years](median-age-amargosa-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/amargosa-valley-nv>
+- [Median Age in Anniston, AL: 42.8 years](median-age-anniston-al.md) — source: <https://www.aptologia.com/us/studies/median-age/anniston-al>
+- [Median Age in Arlington, TX: 33.7 years](median-age-arlington-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/arlington-tx>
+- [Median Age in Atascocita, TX: 35.1 years](median-age-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/atascocita-tx>
+- [Median Age in Aurora, MN: 57.4 years](median-age-aurora-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/aurora-mn>
+- [Median Age in Ballard County, KY: 45.0 years](median-age-ballard-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/ballard-county-ky>
+- [Median Age in Bartlett, TN: 41.2 years](median-age-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/bartlett-tn>
+- [Median Age in Beatrice, NE: 41.9 years](median-age-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/beatrice-ne>
+- [Median Age in Belleville, IL: 39.1 years](median-age-belleville-il.md) — source: <https://www.aptologia.com/us/studies/median-age/belleville-il>
+- [Median Age in Berea, KY: 33.2 years](median-age-berea-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/berea-ky>
+- [Median Age in Beverly, MA: 39.0 years](median-age-beverly-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/beverly-ma>
+- [Median Age in Bolivar County, MS: 37.5 years](median-age-bolivar-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/bolivar-county-ms>
+- [Median Age in Boulder County, CO: 37.7 years](median-age-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/boulder-county-co>
+- [Median Age in Brandon, VT: 50.5 years](median-age-brandon-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/brandon-vt>
+- [Median Age in Bristol, VT: 51.0 years](median-age-bristol-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/bristol-vt>
+- [Median Age in Browns Lake, WI: 53.1 years](median-age-browns-lake-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/browns-lake-wi>
+- [Median Age in Bullhead City, AZ: 56.0 years](median-age-bullhead-city-az.md) — source: <https://www.aptologia.com/us/studies/median-age/bullhead-city-az>
+- [Median Age in Butte, AK: 42.2 years](median-age-butte-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/butte-ak>
+- [Median Age in Calhoun County, MI: 40.2 years](median-age-calhoun-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/calhoun-county-mi>
+- [Median Age in Campbell County, VA: 43.6 years](median-age-campbell-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/campbell-county-va>
+- [Median Age in Caribou County, ID: 38.5 years](median-age-caribou-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/caribou-county-id>
+- [Median Age in Carrollton, GA: 28.3 years](median-age-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/carrollton-ga>
